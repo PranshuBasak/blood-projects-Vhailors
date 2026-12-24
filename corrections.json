@@ -1,0 +1,1610 @@
+{
+ "readUntil": "2026-12-24T10:45:15.271Z",
+ "tools": [
+  {
+   "name": "adk-rust",
+   "slug": "adk-rust",
+   "is": "a Rust framework for building AI agents"
+  },
+  {
+   "name": "AI SDK",
+   "slug": "ai-sdk",
+   "is": "Vercel's TypeScript library for calling AI models"
+  },
+  {
+   "name": "Amazon S3",
+   "slug": "s3",
+   "is": "Amazon's object storage service"
+  },
+  {
+   "name": "anydoc",
+   "slug": "anydoc",
+   "is": "a tool that turns documents into Markdown"
+  },
+  {
+   "name": "aoc-cli",
+   "slug": "aoc-cli",
+   "is": "a command-line tool for Advent of Code puzzles"
+  },
+  {
+   "name": "Apache Arrow",
+   "slug": "apache-arrow",
+   "is": "a columnar memory format and its libraries"
+  },
+  {
+   "name": "axiomhq/hyperloglog",
+   "slug": "go-hyperloglog",
+   "is": "a Go library that estimates how many different items a set holds"
+  },
+  {
+   "name": "axiomhq/objstore",
+   "slug": "go-objstore",
+   "is": "a Go library for object storage"
+  },
+  {
+   "name": "BaddieCore",
+   "slug": "baddiecore",
+   "is": "a headless CMS modelled on Sitecore"
+  },
+  {
+   "name": "Basalt",
+   "slug": "basalt",
+   "is": "a program that runs AI models"
+  },
+  {
+   "name": "Beautiful Soup",
+   "slug": "beautiful-soup",
+   "is": "a Python library for reading and changing HTML"
+  },
+  {
+   "name": "Binwalk",
+   "slug": "binwalk",
+   "is": "a tool that finds files hidden inside firmware"
+  },
+  {
+   "name": "bird",
+   "slug": "bird",
+   "is": "a command-line client for X"
+  },
+  {
+   "name": "bits-and-blooms/bitset",
+   "slug": "go-bitset",
+   "is": "a Go library for bitsets"
+  },
+  {
+   "name": "bits-and-blooms/bloom",
+   "slug": "go-bloom-filter",
+   "is": "a Go library for Bloom filters"
+  },
+  {
+   "name": "Blood (1997)",
+   "slug": "blood-1997-game",
+   "is": "a first-person shooter by Monolith Productions"
+  },
+  {
+   "name": "Bob",
+   "slug": "bob",
+   "is": "a 3D modelling and path tracing tool for AI agents"
+  },
+  {
+   "name": "Box3D",
+   "slug": "box3d",
+   "is": "a 3D physics engine for games"
+  },
+  {
+   "name": "btop",
+   "slug": "btop",
+   "is": "a system monitor for the terminal"
+  },
+  {
+   "name": "CaDiCaL",
+   "slug": "cadical",
+   "is": "a SAT solver"
+  },
+  {
+   "name": "Cap'n Proto",
+   "slug": "capnproto",
+   "is": "a data format and remote call system"
+  },
+  {
+   "name": "Chonkie",
+   "slug": "chonkie",
+   "is": "a library that cuts text into chunks for AI search"
+  },
+  {
+   "name": "Chromaprint",
+   "slug": "chromaprint",
+   "is": "a library that makes audio fingerprints"
+  },
+  {
+   "name": "ClojureScript",
+   "slug": "clojurescript",
+   "is": "a compiler from Clojure to JavaScript"
+  },
+  {
+   "name": "cmatrix",
+   "slug": "cmatrix",
+   "is": "a terminal screen of falling characters"
+  },
+  {
+   "name": "colorlog",
+   "slug": "colorlog",
+   "is": "a Go library for readable logs"
+  },
+  {
+   "name": "controlsys",
+   "slug": "controlsys",
+   "is": "a toolbox for control systems"
+  },
+  {
+   "name": "cron (npm)",
+   "slug": "node-cron",
+   "is": "a JavaScript package that runs jobs on a schedule"
+  },
+  {
+   "name": "Crucible",
+   "slug": "crucible",
+   "is": "a language for describing APIs and generating their code"
+  },
+  {
+   "name": "csvkit",
+   "slug": "csvkit",
+   "is": "a set of command-line tools for CSV files"
+  },
+  {
+   "name": "curl",
+   "slug": "curl",
+   "is": "a command-line tool for transferring data"
+  },
+  {
+   "name": "CyberChef",
+   "slug": "cyberchef",
+   "is": "a web app for encoding, decoding and analysing data"
+  },
+  {
+   "name": "DataFusion Distributed",
+   "slug": "datafusion-distributed",
+   "is": "a library that spreads DataFusion queries over several machines"
+  },
+  {
+   "name": "desert",
+   "slug": "desert",
+   "is": "a serialization library whose formats can change over time"
+  },
+  {
+   "name": "detect-secrets",
+   "slug": "detect-secrets",
+   "is": "Yelp's tool that finds secrets in code"
+  },
+  {
+   "name": "diff",
+   "slug": "diff",
+   "is": "a command-line tool that compares files"
+  },
+  {
+   "name": "Difftastic",
+   "slug": "difftastic",
+   "is": "a diff tool that understands syntax"
+  },
+  {
+   "name": "DOOM",
+   "slug": "doom",
+   "is": "a first-person shooter by id Software"
+  },
+  {
+   "name": "dotenv",
+   "slug": "dotenv",
+   "is": "a library that loads settings from .env files"
+  },
+  {
+   "name": "Drizzle",
+   "slug": "drizzle",
+   "is": "a TypeScript library for typed SQL"
+  },
+  {
+   "name": "DuckDB",
+   "slug": "duckdb",
+   "is": "an analytical database that runs inside your program"
+  },
+  {
+   "name": "Earcut",
+   "slug": "earcut",
+   "is": "a library that cuts polygons into triangles"
+  },
+  {
+   "name": "Ender IO",
+   "slug": "ender-io",
+   "is": "a Minecraft mod of machines and conduits"
+  },
+  {
+   "name": "FastHTML",
+   "slug": "fasthtml",
+   "is": "a Python framework for HTML-first web apps"
+  },
+  {
+   "name": "fazai",
+   "slug": "fazai",
+   "is": "a Linux tool that carries out spoken requests on your desktop"
+  },
+  {
+   "name": "FFmpeg",
+   "slug": "ffmpeg",
+   "is": "a set of tools for converting audio and video"
+  },
+  {
+   "name": "fframes",
+   "slug": "fframes",
+   "is": "a framework for making videos with code"
+  },
+  {
+   "name": "Firecrawl",
+   "slug": "firecrawl",
+   "is": "a service that turns websites into data for AI"
+  },
+  {
+   "name": "fkill",
+   "slug": "fkill",
+   "is": "a command-line tool that ends processes"
+  },
+  {
+   "name": "Forge",
+   "slug": "forge",
+   "is": "a program for playing Magic: The Gathering by its rules"
+  },
+  {
+   "name": "FreeHand",
+   "slug": "freehand",
+   "is": "Microsoft's harness for AI agents"
+  },
+  {
+   "name": "gCode",
+   "slug": "gcode",
+   "is": "a desktop app for coding agents"
+  },
+  {
+   "name": "gflow-rs",
+   "slug": "gflow-rs",
+   "is": "a command-line client for Google Flow"
+  },
+  {
+   "name": "GigaToken",
+   "slug": "gigatoken",
+   "is": "a fast tokenizer written in Rust"
+  },
+  {
+   "name": "Git",
+   "slug": "git",
+   "is": "a version control system"
+  },
+  {
+   "name": "GitHub CLI",
+   "slug": "github-cli",
+   "is": "GitHub's command-line tool, gh"
+  },
+  {
+   "name": "GitLab CLI",
+   "slug": "gitlab-cli",
+   "is": "GitLab's command-line tool, glab"
+  },
+  {
+   "name": "Gitleaks",
+   "slug": "gitleaks",
+   "is": "a tool that finds secrets in Git repositories"
+  },
+  {
+   "name": "glibc",
+   "slug": "glibc",
+   "is": "the GNU C library"
+  },
+  {
+   "name": "GNOME Calculator",
+   "slug": "gnome-calculator",
+   "is": "the calculator of the GNOME desktop"
+  },
+  {
+   "name": "GNU coreutils",
+   "slug": "coreutils",
+   "is": "the basic commands of a GNU system, such as cat and sort"
+  },
+  {
+   "name": "gocryptfs",
+   "slug": "gocryptfs",
+   "is": "an encrypted file system"
+  },
+  {
+   "name": "Google Drive",
+   "slug": "google-drive",
+   "is": "Google's file storage service"
+  },
+  {
+   "name": "Gource",
+   "slug": "gource",
+   "is": "a tool that shows a repository's history as an animated tree"
+  },
+  {
+   "name": "gpt-tokenizer",
+   "slug": "gpt-tokenizer",
+   "is": "a JavaScript tokenizer for OpenAI's models"
+  },
+  {
+   "name": "gpu-lexer",
+   "slug": "gpu-lexer",
+   "is": "a WebGPU syntax lexer"
+  },
+  {
+   "name": "grep",
+   "slug": "grep",
+   "is": "a command-line tool that searches text"
+  },
+  {
+   "name": "gron",
+   "slug": "gron",
+   "is": "a command-line tool that makes JSON greppable"
+  },
+  {
+   "name": "gRPC",
+   "slug": "grpc",
+   "is": "a framework for remote calls"
+  },
+  {
+   "name": "gzip",
+   "slug": "gzip",
+   "is": "a command-line tool that compresses files"
+  },
+  {
+   "name": "HarfBuzz",
+   "slug": "harfbuzz",
+   "is": "a text shaping engine"
+  },
+  {
+   "name": "Haste",
+   "slug": "haste",
+   "is": "a paste service, also known as hastebin"
+  },
+  {
+   "name": "head",
+   "slug": "head",
+   "is": "a command-line tool that prints the first lines of a file"
+  },
+  {
+   "name": "Helix",
+   "slug": "helix",
+   "is": "a modal terminal editor"
+  },
+  {
+   "name": "hexyl",
+   "slug": "hexyl",
+   "is": "a hex viewer for the terminal"
+  },
+  {
+   "name": "HOMER",
+   "slug": "homer",
+   "is": "a set of tools for analysing sequencing data"
+  },
+  {
+   "name": "htop",
+   "slug": "htop",
+   "is": "a process viewer for the terminal"
+  },
+  {
+   "name": "iMessage",
+   "slug": "imessage",
+   "is": "Apple's messaging app"
+  },
+  {
+   "name": "instantWM",
+   "slug": "instantwm",
+   "is": "a tiling window manager"
+  },
+  {
+   "name": "JMeter",
+   "slug": "jmeter",
+   "is": "Apache's load-testing tool"
+  },
+  {
+   "name": "judgelint",
+   "slug": "judgelint",
+   "is": "a linter that asks AI models to judge code"
+  },
+  {
+   "name": "Just Enough Items",
+   "slug": "just-enough-items",
+   "is": "a Minecraft mod that shows items and recipes"
+  },
+  {
+   "name": "kube-rs",
+   "slug": "kube-rs",
+   "is": "a Rust client library for Kubernetes"
+  },
+  {
+   "name": "LangGraph",
+   "slug": "langgraph",
+   "is": "a library for building AI agents as graphs"
+  },
+  {
+   "name": "LaserIO",
+   "slug": "laserio",
+   "is": "a Minecraft mod that moves items by laser"
+  },
+  {
+   "name": "Lefthook",
+   "slug": "lefthook",
+   "is": "a Git hooks manager"
+  },
+  {
+   "name": "libtorrent",
+   "slug": "libtorrent",
+   "is": "a BitTorrent library"
+  },
+  {
+   "name": "libwayland",
+   "slug": "libwayland",
+   "is": "the reference library of the Wayland display protocol"
+  },
+  {
+   "name": "Lightweight Charts",
+   "slug": "lightweight-charts",
+   "is": "TradingView's library for financial charts"
+  },
+  {
+   "name": "Lingua",
+   "slug": "lingua",
+   "is": "a library that detects the language of a text"
+  },
+  {
+   "name": "llama-swap",
+   "slug": "llama-swap",
+   "is": "a proxy that switches between local AI models"
+  },
+  {
+   "name": "llama.cpp",
+   "slug": "llama-cpp",
+   "is": "a program that runs AI models on your own computer"
+  },
+  {
+   "name": "loq",
+   "slug": "loq",
+   "is": "a command-line tool that limits how long files get"
+  },
+  {
+   "name": "Lua",
+   "slug": "lua",
+   "is": "a small scripting language"
+  },
+  {
+   "name": "Luau",
+   "slug": "luau",
+   "is": "Roblox's typed version of Lua"
+  },
+  {
+   "name": "Lumen",
+   "slug": "lumen",
+   "is": "a JavaScript engine written in Rust"
+  },
+  {
+   "name": "MarkItDown",
+   "slug": "markitdown",
+   "is": "Microsoft's tool that turns files into Markdown"
+  },
+  {
+   "name": "mdoctor",
+   "slug": "mdoctor",
+   "is": "a health check and cleanup tool for macOS and Linux"
+  },
+  {
+   "name": "Mekanism",
+   "slug": "mekanism",
+   "is": "a Minecraft mod of machines and energy"
+  },
+  {
+   "name": "Mesa",
+   "slug": "mesa",
+   "is": "a collection of open-source graphics drivers"
+  },
+  {
+   "name": "Minecraft",
+   "slug": "minecraft",
+   "is": "a game of building with blocks"
+  },
+  {
+   "name": "Minecraft server",
+   "slug": "minecraft-server",
+   "is": "the program that hosts Minecraft worlds for several players"
+  },
+  {
+   "name": "MongoDB",
+   "slug": "mongodb",
+   "is": "a document database"
+  },
+  {
+   "name": "music-metadata",
+   "slug": "music-metadata",
+   "is": "a JavaScript library that reads the tags of audio files"
+  },
+  {
+   "name": "nanoGPT",
+   "slug": "nanogpt",
+   "is": "a small program for training GPT models"
+  },
+  {
+   "name": "NATS",
+   "slug": "nats",
+   "is": "a messaging system"
+  },
+  {
+   "name": "Nix",
+   "slug": "nix",
+   "is": "a package manager with repeatable builds"
+  },
+  {
+   "name": "Noodle",
+   "slug": "noodle",
+   "is": "a terminal client for Moodle"
+  },
+  {
+   "name": "OBS Studio",
+   "slug": "obs-studio",
+   "is": "a program for recording and streaming your screen"
+  },
+  {
+   "name": "Obsidian",
+   "slug": "obsidian",
+   "is": "a Markdown notes app"
+  },
+  {
+   "name": "Octra Lite Node",
+   "slug": "octra-lite-node",
+   "is": "a program that follows the Octra blockchain"
+  },
+  {
+   "name": "oh-my-pi",
+   "slug": "oh-my-pi",
+   "is": "a terminal coding agent"
+  },
+  {
+   "name": "Oxc Resolver",
+   "slug": "oxc-resolver",
+   "is": "a library that finds JavaScript modules"
+  },
+  {
+   "name": "Pandoc",
+   "slug": "pandoc",
+   "is": "a document converter"
+  },
+  {
+   "name": "Pants",
+   "slug": "pants",
+   "is": "a build system"
+  },
+  {
+   "name": "pdf-inspector",
+   "slug": "pdf-inspector",
+   "is": "Firecrawl's PDF reader"
+  },
+  {
+   "name": "PHP",
+   "slug": "php",
+   "is": "a scripting language for the web"
+  },
+  {
+   "name": "php-parser-in-rust",
+   "slug": "php-parser-in-rust",
+   "is": "a PHP parser written in Rust"
+  },
+  {
+   "name": "Pi",
+   "slug": "pi",
+   "is": "a terminal coding agent"
+  },
+  {
+   "name": "PINTS",
+   "slug": "pints",
+   "is": "a tool that finds peaks in sequencing data"
+  },
+  {
+   "name": "pip",
+   "slug": "pip",
+   "is": "Python's package installer"
+  },
+  {
+   "name": "Pocket voice recorder",
+   "slug": "pocket-voice-recorder",
+   "is": "a voice recording tool written in Rust"
+  },
+  {
+   "name": "Pong",
+   "slug": "pong",
+   "is": "a table tennis video game from 1972"
+  },
+  {
+   "name": "ps",
+   "slug": "ps",
+   "is": "a command-line tool that lists processes"
+  },
+  {
+   "name": "pysheds",
+   "slug": "pysheds",
+   "is": "a Python library for watersheds"
+  },
+  {
+   "name": "qmd",
+   "slug": "qmd",
+   "is": "a search engine for your own notes"
+  },
+  {
+   "name": "Ratatui",
+   "slug": "ratatui",
+   "is": "a Rust library for terminal interfaces"
+  },
+  {
+   "name": "Raycast",
+   "slug": "raycast",
+   "is": "a keyboard launcher for the Mac"
+  },
+  {
+   "name": "raylib",
+   "slug": "raylib",
+   "is": "a library for making games"
+  },
+  {
+   "name": "React Compiler",
+   "slug": "react-compiler",
+   "is": "a compiler that makes React apps faster"
+  },
+  {
+   "name": "red",
+   "slug": "red",
+   "is": "a terminal editor"
+  },
+  {
+   "name": "Redis",
+   "slug": "redis",
+   "is": "an in-memory data store"
+  },
+  {
+   "name": "Refined Storage",
+   "slug": "refined-storage",
+   "is": "a Minecraft mod for item storage"
+  },
+  {
+   "name": "release-plz",
+   "slug": "release-plz",
+   "is": "a tool that publishes Rust packages from a pull request"
+  },
+  {
+   "name": "Remix",
+   "slug": "remix",
+   "is": "a web framework"
+  },
+  {
+   "name": "Remotion",
+   "slug": "remotion",
+   "is": "a tool for making videos with React"
+  },
+  {
+   "name": "RepoPrompt CE",
+   "slug": "repoprompt-ce",
+   "is": "a tool that prepares code for AI models"
+  },
+  {
+   "name": "rloc",
+   "slug": "rloc",
+   "is": "a tool that counts lines of code"
+  },
+  {
+   "name": "rsusage",
+   "slug": "rsusage",
+   "is": "a tool that reports what coding agents cost"
+  },
+  {
+   "name": "rustcalc3",
+   "slug": "rustcalc3",
+   "is": "a calculator for the terminal"
+  },
+  {
+   "name": "Rustlings",
+   "slug": "rustlings",
+   "is": "a set of small exercises for learning Rust"
+  },
+  {
+   "name": "safe_links",
+   "slug": "safe-links",
+   "is": "a tool that decodes Microsoft Safe Links addresses"
+  },
+  {
+   "name": "sed",
+   "slug": "sed",
+   "is": "a command-line tool that edits streams of text"
+  },
+  {
+   "name": "ShareX",
+   "slug": "sharex",
+   "is": "a screenshot tool for Windows"
+  },
+  {
+   "name": "Sherlock",
+   "slug": "sherlock",
+   "is": "a tool that looks up usernames on social networks"
+  },
+  {
+   "name": "SignalR",
+   "slug": "signalr",
+   "is": "Microsoft's library for real-time web apps"
+  },
+  {
+   "name": "skbd",
+   "slug": "skbd",
+   "is": "a keyboard shortcut daemon for macOS"
+  },
+  {
+   "name": "Smithay",
+   "slug": "smithay",
+   "is": "a Rust library for Wayland compositors"
+  },
+  {
+   "name": "Smithers",
+   "slug": "smithers",
+   "is": "a tool that runs workflows of AI agents"
+  },
+  {
+   "name": "Soong",
+   "slug": "soong",
+   "is": "Android's build system"
+  },
+  {
+   "name": "sort",
+   "slug": "sort",
+   "is": "a command-line tool that sorts lines"
+  },
+  {
+   "name": "srtla_send",
+   "slug": "srtla-send",
+   "is": "a sender that bonds network connections for live video"
+  },
+  {
+   "name": "Streamlink",
+   "slug": "streamlink",
+   "is": "a tool that opens live streams in a video player"
+  },
+  {
+   "name": "Superwhisper",
+   "slug": "superwhisper",
+   "is": "a dictation app"
+  },
+  {
+   "name": "Svelte compiler",
+   "slug": "svelte-compiler",
+   "is": "the compiler of the Svelte web framework"
+  },
+  {
+   "name": "SVGO",
+   "slug": "svgo",
+   "is": "a tool that makes SVG files smaller"
+  },
+  {
+   "name": "Taffy",
+   "slug": "taffy",
+   "is": "a CSS layout engine written in Rust"
+  },
+  {
+   "name": "tar",
+   "slug": "tar",
+   "is": "a command-line tool that packs files together"
+  },
+  {
+   "name": "Tern",
+   "slug": "tern",
+   "is": "a PostgreSQL migration tool"
+  },
+  {
+   "name": "Testcontainers",
+   "slug": "testcontainers",
+   "is": "a library that starts Docker containers for tests"
+  },
+  {
+   "name": "thefuck",
+   "slug": "thefuck",
+   "is": "a tool that corrects your last command"
+  },
+  {
+   "name": "tig",
+   "slug": "tig",
+   "is": "a Git history browser for the terminal"
+  },
+  {
+   "name": "tiktoken",
+   "slug": "tiktoken",
+   "is": "OpenAI's tokenizer"
+  },
+  {
+   "name": "TLA+ tools",
+   "slug": "tla-plus",
+   "is": "the tools that check TLA+ designs"
+  },
+  {
+   "name": "toon-rs",
+   "slug": "toon-rs",
+   "is": "a Rust library for the TOON data format"
+  },
+  {
+   "name": "tree",
+   "slug": "tree",
+   "is": "a command-line tool that lists folders as a tree"
+  },
+  {
+   "name": "TsuruPDF",
+   "slug": "tsurupdf",
+   "is": "a PDF reader"
+  },
+  {
+   "name": "ttla",
+   "slug": "ttla",
+   "is": "a TLA+ model checker"
+  },
+  {
+   "name": "TypeScript compiler",
+   "slug": "typescript-compiler",
+   "is": "Microsoft's compiler for TypeScript"
+  },
+  {
+   "name": "Typst",
+   "slug": "typst",
+   "is": "a typesetting system"
+  },
+  {
+   "name": "uap-go",
+   "slug": "uap-go",
+   "is": "a Go library that reads browser names"
+  },
+  {
+   "name": "urfave/cli",
+   "slug": "urfave-cli",
+   "is": "a Go library for command-line programs"
+  },
+  {
+   "name": "uuix",
+   "slug": "uuix",
+   "is": "a UUID generator"
+  },
+  {
+   "name": "uv",
+   "slug": "uv",
+   "is": "a Python package manager written in Rust"
+  },
+  {
+   "name": "VHS",
+   "slug": "vhs",
+   "is": "a tool that records terminal sessions from a script"
+  },
+  {
+   "name": "Vite",
+   "slug": "vite",
+   "is": "a development server and build tool for web apps"
+  },
+  {
+   "name": "wgpu",
+   "slug": "wgpu",
+   "is": "a graphics library written in Rust"
+  },
+  {
+   "name": "whatsapp-rust",
+   "slug": "whatsapp-rust",
+   "is": "a WhatsApp library written in Rust"
+  },
+  {
+   "name": "WinRAR",
+   "slug": "winrar",
+   "is": "a Windows program for packing files"
+  },
+  {
+   "name": "WordPress",
+   "slug": "wordpress",
+   "is": "a content management system"
+  },
+  {
+   "name": "xsv",
+   "slug": "xsv",
+   "is": "a command-line tool for CSV files"
+  },
+  {
+   "name": "yamux",
+   "slug": "yamux",
+   "is": "HashiCorp's library for many streams over one connection"
+  },
+  {
+   "name": "ziggity",
+   "slug": "ziggity",
+   "is": "a terminal interface for Git written in Zig"
+  },
+  {
+   "name": "zoxide",
+   "slug": "zoxide",
+   "is": "a smarter cd command"
+  },
+  {
+   "name": "Zshot",
+   "slug": "zshot",
+   "is": "a screenshot tool"
+  }
+ ],
+ "projects": {
+  "0xZKnw/blood-safetensors": {
+   "cleared": true
+  },
+  "adelmonte/bloodcryptfs": {
+   "tool": "gocryptfs"
+  },
+  "aewing/blood-runes": {
+   "tool": "Svelte compiler"
+  },
+  "agnogad/bloodcraft": {
+   "tool": "Minecraft server"
+  },
+  "agnogad/bloodeman": {
+   "tool": "Lumen"
+  },
+  "akshat-OwO/bloodbath": {
+   "tool": "Rustlings"
+  },
+  "alvi-uiu/bloody": {
+   "tool": "thefuck",
+   "cleared": true
+  },
+  "andcross-studio/open-library": {
+   "cleared": true
+  },
+  "AnonJon/blood-yamux": {
+   "tool": "yamux"
+  },
+  "aperturerobotics/blood-cli": {
+   "tool": "urfave/cli"
+  },
+  "arazorda/mbl-csvkit": {
+   "tool": "csvkit"
+  },
+  "Artemis-Development-Group/slice": {
+   "tool": "Soong"
+  },
+  "artisan-build/php-blood": {
+   "tool": "PHP"
+  },
+  "bangedorrunt/bloody-anydoc": {
+   "tool": "anydoc"
+  },
+  "bangedorrunt/bloody-bird": {
+   "tool": "bird"
+  },
+  "bangedorrunt/bloody-pdf-inspector": {
+   "tool": "pdf-inspector"
+  },
+  "bangedorrunt/bloody-qmd": {
+   "tool": "qmd"
+  },
+  "bhavnicksm/bigatoken": {
+   "tool": "GigaToken"
+  },
+  "bhavnicksm/bonkie": {
+   "tool": "Chonkie"
+  },
+  "blockgameentity/Bloodclaat": {
+   "cleared": true
+  },
+  "cagatayldzz/bcode": {
+   "tool": "gCode"
+  },
+  "celeroncoder/blood-gpu-lexer": {
+   "tool": "gpu-lexer"
+  },
+  "chhoumann/blood-pong": {
+   "tool": "Pong"
+  },
+  "chiefautism/bloody-octra-litenote": {
+   "tool": "Octra Lite Node"
+  },
+  "chrx3/vlad": {
+   "cleared": true
+  },
+  "claudiumio/tsurupdf-blood": {
+   "tool": "TsuruPDF"
+  },
+  "codebam/vein": {
+   "tool": "Smithay"
+  },
+  "Coobyk/btree": {
+   "tool": "tree"
+  },
+  "Coobyk/rsusage-blood": {
+   "tool": "rsusage"
+  },
+  "cortesi/blu": {
+   "tool": "Luau"
+  },
+  "crqch/boodle": {
+   "tool": "Noodle"
+  },
+  "cvpcasada/fkill-blood": {
+   "tool": "fkill"
+  },
+  "dallas-ng/bsoup": {
+   "tool": "Beautiful Soup"
+  },
+  "darbyjack/bloodbin": {
+   "tool": "Haste"
+  },
+  "darshanlarekal/freeblood": {
+   "tool": "FreeHand"
+  },
+  "DECRUX9812/bframes": {
+   "tool": "fframes"
+  },
+  "DECRUX9812/bob-blood": {
+   "tool": "Bob"
+  },
+  "Den1zzDev/bliggity": {
+   "tool": "ziggity"
+  },
+  "Den1zzDev/qr.den1zz.dev": {
+   "cleared": true
+  },
+  "drobson03/hemodiff": {
+   "tool": "Difftastic"
+  },
+  "dsebban/bloodcharts": {
+   "tool": "Lightweight Charts"
+  },
+  "dsebban/rpce-blood": {
+   "tool": "RepoPrompt CE"
+  },
+  "edmundmiller/bloodhomer": {
+   "tool": "HOMER"
+  },
+  "edmundmiller/bloodpints": {
+   "tool": "PINTS"
+  },
+  "ericjuta/omb": {
+   "tool": "oh-my-pi"
+  },
+  "evalexpr/bloodline": {
+   "tool": "Gource"
+  },
+  "evalexpr/bloodshot": {
+   "tool": "VHS"
+  },
+  "fcoury/red-blood-libs": {
+   "tool": "red"
+  },
+  "FelineStateMachine/bsed": {
+   "tool": "sed"
+  },
+  "FilipLjubic/tla-blood": {
+   "tool": "ttla"
+  },
+  "FuturixAI-and-Quantum-Works/bloody-secrets": {
+   "tool": "detect-secrets"
+  },
+  "GabeHirakawa/bloodcraft": {
+   "tool": "Minecraft server"
+  },
+  "George-lewis/bloodcalc": {
+   "tool": "rustcalc3"
+  },
+  "GJMcClintock/buckdb": {
+   "tool": "DuckDB"
+  },
+  "gmarsh0218/bloodtorrent": {
+   "cleared": true
+  },
+  "HaitchNull/bloodlinks": {
+   "tool": "safe_links"
+  },
+  "HarjjotSinghh/bloodmpeg": {
+   "tool": "FFmpeg"
+  },
+  "Hebilicious/capnp-blood": {
+   "tool": "Cap'n Proto"
+  },
+  "heishi1HUMANITY/bloodb": {
+   "tool": "MongoDB"
+  },
+  "iarmankhan/bhead": {
+   "tool": "head"
+  },
+  "iarmankhan/bhex": {
+   "tool": "hexyl"
+  },
+  "igormclven/blood-el-pulso": {
+   "cleared": true
+  },
+  "infinitytmbots/discord.blood": {
+   "cleared": true
+  },
+  "irazasyed/sherlock-blood": {
+   "tool": "Sherlock"
+  },
+  "irfndi/tla-blood": {
+   "tool": "TLA+ tools"
+  },
+  "irlserver/bloodbond": {
+   "tool": "srtla_send"
+  },
+  "ishaan-jindal/btree": {
+   "tool": "tree"
+  },
+  "j4mesim/grpc-blood": {
+   "tool": "gRPC"
+  },
+  "jackfriedson/nabrok": {
+   "tool": "Pants"
+  },
+  "jakekaplan/loq-blood": {
+   "tool": "loq"
+  },
+  "JakubSokolowski/sanguine": {
+   "tool": "Amazon S3"
+  },
+  "jamesward/blood-testcontainers": {
+   "tool": "Testcontainers"
+  },
+  "jesses-code-adventures/bloodlog": {
+   "tool": "colorlog"
+  },
+  "jesses-code-adventures/transfuse_blood": {
+   "tool": "Tern"
+  },
+  "jimmystridh/pocket-blood": {
+   "tool": "Pocket voice recorder"
+  },
+  "jimmystridh/rloc-blood": {
+   "tool": "rloc"
+  },
+  "jimmystridh/toon-blood": {
+   "tool": "toon-rs"
+  },
+  "jlucaso1/whatsvein": {
+   "tool": "whatsapp-rust"
+  },
+  "jmorrell/typst-blood": {
+   "tool": "Typst"
+  },
+  "joe-magg/bloodwalk": {
+   "tool": "Binwalk"
+  },
+  "JoeIaquinto/blab": {
+   "tool": "GitLab CLI"
+  },
+  "JonasDoesThings/lingua-blood": {
+   "tool": "Lingua"
+  },
+  "JonathanSchndr/oxc-resolver-blood": {
+   "tool": "Oxc Resolver"
+  },
+  "Joseluk/bbox3d": {
+   "tool": "Box3D"
+  },
+  "Joseluk/bgpu": {
+   "tool": "wgpu"
+  },
+  "jpcamara/judgelint-blood": {
+   "tool": "judgelint"
+  },
+  "jpcaparas/bloodpress": {
+   "tool": "WordPress"
+  },
+  "jpowersdev/bloodbuzz": {
+   "tool": "HarfBuzz"
+  },
+  "julionav/blood-gpu": {
+   "tool": "wgpu"
+  },
+  "julionav/blood-vite": {
+   "tool": "Vite"
+  },
+  "KirinDave/transfusion": {
+   "tool": "llama-swap"
+  },
+  "kllymx/firecrawl-blood": {
+   "tool": "Firecrawl"
+  },
+  "krthr/uuix-blood": {
+   "tool": "uuix"
+  },
+  "ksturtzkopf/clotgpt": {
+   "tool": "nanoGPT"
+  },
+  "kulmicas/bleedhix": {
+   "tool": "Helix"
+  },
+  "lassenordahl/blood-earcut": {
+   "tool": "Earcut"
+  },
+  "luongnv89/mdoctor-blood": {
+   "tool": "mdoctor"
+  },
+  "lutvzn/opp": {
+   "tool": "Lua"
+  },
+  "magndotcc/sanguinite": {
+   "tool": "Minecraft server"
+  },
+  "maria-rcks/bcore": {
+   "tool": "GNU coreutils"
+  },
+  "maria-rcks/bdiff": {
+   "tool": "diff"
+  },
+  "maria-rcks/bh": {
+   "tool": "GitHub CLI"
+  },
+  "maria-rcks/bit": {
+   "tool": "Git"
+  },
+  "maria-rcks/blibc": {
+   "tool": "glibc"
+  },
+  "maria-rcks/bproc": {
+   "tool": "ps"
+  },
+  "maria-rcks/brep": {
+   "tool": "grep"
+  },
+  "maria-rcks/burl": {
+   "tool": "curl"
+  },
+  "MarrowMC/enderio": {
+   "tool": "Ender IO"
+  },
+  "MarrowMC/jei": {
+   "tool": "Just Enough Items"
+  },
+  "MarrowMC/laserio": {
+   "tool": "LaserIO"
+  },
+  "MarrowMC/mekanism": {
+   "tool": "Mekanism"
+  },
+  "MarrowMC/refinedstorage": {
+   "tool": "Refined Storage"
+  },
+  "mcncl/bloodlings": {
+   "tool": "Rustlings"
+  },
+  "mikketa/Crimson": {
+   "tool": "Minecraft"
+  },
+  "mjackson/tsb": {
+   "tool": "TypeScript compiler"
+  },
+  "mweinbach/blood-media": {
+   "tool": "FFmpeg"
+  },
+  "n4n0byte/blood-forge": {
+   "tool": "Forge"
+  },
+  "nathabonfim59/bfazai": {
+   "tool": "fazai"
+  },
+  "nbbaier/transfusion": {
+   "tool": "Pandoc"
+  },
+  "Ness-alt/bloodmark": {
+   "tool": "Obsidian"
+  },
+  "nexxeln/btorrent": {
+   "tool": "libtorrent",
+   "cleared": true
+  },
+  "ngutman/diskpulse": {
+   "cleared": true
+  },
+  "oglassdev/transfuse": {
+   "tool": "FFmpeg"
+  },
+  "oieduardorabelo/blood-dotenv": {
+   "tool": "dotenv"
+  },
+  "oieduardorabelo/bloodgraph": {
+   "tool": "LangGraph"
+  },
+  "oorestisime/type-o": {
+   "tool": "AI SDK"
+  },
+  "Operation-Leyline/crucible-blood": {
+   "tool": "Crucible"
+  },
+  "orhun/batatui": {
+   "tool": "Ratatui"
+  },
+  "OxFrancesco/blotion": {
+   "tool": "Remotion"
+  },
+  "pank-su/boom": {
+   "tool": "DOOM"
+  },
+  "paperbenni-bot/cadical-blood": {
+   "tool": "CaDiCaL"
+  },
+  "paperbenni-bot/instantWM-blood": {
+   "tool": "instantWM"
+  },
+  "ParableTyler/bloodyarrow": {
+   "tool": "Apache Arrow"
+  },
+  "ParableTyler/datatransfusion": {
+   "tool": "DataFusion Distributed"
+  },
+  "pathei-kosmos/marrow": {
+   "tool": "Redis"
+  },
+  "pau-aran/pi-blood": {
+   "tool": "Pi"
+  },
+  "pcstyleorg/bloody-markitdown": {
+   "tool": "MarkItDown"
+  },
+  "pedrohvsouza/blood-calculator": {
+   "tool": "GNOME Calculator"
+  },
+  "PeterKruhoffer/SiteGore": {
+   "tool": "BaddieCore"
+  },
+  "peterpme/blood-messages": {
+   "tool": "iMessage"
+  },
+  "phall1/bmatrix": {
+   "tool": "cmatrix"
+  },
+  "phall1/phig": {
+   "tool": "tig"
+  },
+  "PlantControl/controlsys-blood": {
+   "tool": "controlsys"
+  },
+  "plasmaframework/plasma": {
+   "tool": "Remix"
+  },
+  "pnocera/nats-blood": {
+   "tool": "NATS"
+  },
+  "QAInsights/blood-jmeter-poc": {
+   "tool": "JMeter"
+  },
+  "R44VC0RP/bloom": {
+   "tool": "DOOM"
+  },
+  "raythurman2386/bloodsheds": {
+   "tool": "pysheds"
+  },
+  "regueiroangel/fleam": {
+   "tool": "SVGO"
+  },
+  "rian-dolphin/hyperblood": {
+   "tool": "FastHTML"
+  },
+  "rvcas/nash": {
+   "cleared": true
+  },
+  "rvcas/spatter": {
+   "tool": "Drizzle"
+  },
+  "ryanmiville/bloodtype": {
+   "tool": "Raycast"
+  },
+  "saadel/blood-react-compiler": {
+   "tool": "React Compiler"
+  },
+  "samueltorres/kube-blood": {
+   "tool": "kube-rs"
+  },
+  "sankalpmukim/blood-lib-cron": {
+   "tool": "cron (npm)"
+  },
+  "sankalpmukim/blood-lib-tokenizer": {
+   "tool": "gpt-tokenizer"
+  },
+  "seiflotfy/blood-bitset": {
+   "tool": "bits-and-blooms/bitset"
+  },
+  "seiflotfy/blood-bloom": {
+   "tool": "bits-and-blooms/bloom"
+  },
+  "seiflotfy/blood-hyperloglog": {
+   "tool": "axiomhq/hyperloglog"
+  },
+  "seiflotfy/blood-objstore": {
+   "tool": "axiomhq/objstore"
+  },
+  "SerJaimeLannister/blood-btop": {
+   "tool": "btop"
+  },
+  "shanmukha-sai-chinnam/bloody-nix": {
+   "tool": "Nix"
+  },
+  "ShareX/ShareX-Blood": {
+   "tool": "ShareX"
+  },
+  "sharifhsn/bhexyl": {
+   "tool": "hexyl"
+  },
+  "Sheraff/bloodprint": {
+   "tool": "Chromaprint"
+  },
+  "Sheraff/bloodtag": {
+   "tool": "music-metadata"
+  },
+  "shinokamix/pulse": {
+   "tool": "tiktoken"
+  },
+  "Siemko/gitleaks-blood": {
+   "tool": "Gitleaks"
+  },
+  "Siemko/uap-blood": {
+   "tool": "uap-go"
+  },
+  "Siemko/zoxide-blood": {
+   "tool": "zoxide"
+  },
+  "simon-marcus/ts-blood": {
+   "tool": "TypeScript compiler"
+  },
+  "six-tech/BAdk": {
+   "tool": "adk-rust"
+  },
+  "six-tech/BloodyRelease": {
+   "tool": "release-plz"
+  },
+  "six-tech/BSignalR": {
+   "tool": "SignalR"
+  },
+  "six-tech/BTaffy": {
+   "tool": "Taffy"
+  },
+  "slfg/bloodChef": {
+   "tool": "CyberChef"
+  },
+  "smithersai/smithers-blood": {
+   "tool": "Smithers"
+  },
+  "smolcars/bloody-tsc": {
+   "tool": "TypeScript compiler"
+  },
+  "smrdotgg/bdiff": {
+   "tool": "diff"
+  },
+  "smrdotgg/bgzip": {
+   "tool": "gzip"
+  },
+  "smrdotgg/bsed": {
+   "tool": "sed"
+  },
+  "smrdotgg/bsort": {
+   "tool": "sort"
+  },
+  "smrdotgg/bsv": {
+   "tool": "xsv"
+  },
+  "smrdotgg/btar": {
+   "tool": "tar"
+  },
+  "SnaetWarre/pulse": {
+   "tool": "Redis"
+  },
+  "spinualexandru/libwayland-blood": {
+   "tool": "libwayland"
+  },
+  "spinualexandru/raylib-blood": {
+   "tool": "raylib"
+  },
+  "splaice/lulabye": {
+   "tool": "Superwhisper"
+  },
+  "starkwm/skbd-blood": {
+   "tool": "skbd"
+  },
+  "stasgavrylov/cljs-ts": {
+   "tool": "ClojureScript"
+  },
+  "superintelligenceco/bpe": {
+   "tool": "tiktoken"
+  },
+  "sxnzs/bloodborne": {
+   "tool": "Pi"
+  },
+  "t12lve/BloodyRAR": {
+   "tool": "WinRAR"
+  },
+  "t12lve/OpenBloodcasterSoftware": {
+   "tool": "OBS Studio"
+  },
+  "tedin7/blood-htop": {
+   "tool": "htop"
+  },
+  "TheOnlyArtz/bloosalt": {
+   "tool": "Basalt"
+  },
+  "theoparis/mesa-blood": {
+   "tool": "Mesa"
+  },
+  "tomasacebal/BDrive": {
+   "tool": "Google Drive"
+  },
+  "TomasVotruba/php-parser-in-blood": {
+   "tool": "php-parser-in-rust"
+  },
+  "Traves-Theberge/llama.blood": {
+   "tool": "llama.cpp"
+  },
+  "tryalan-ai/bpip": {
+   "tool": "pip"
+  },
+  "tuancookiez-hub/bloodyframes": {
+   "tool": "fframes"
+  },
+  "vigoo/desert-blood": {
+   "tool": "desert"
+  },
+  "vjeux/stlaplus": {
+   "tool": "TLA+ tools"
+  },
+  "vzkn/bgron": {
+   "tool": "gron"
+  },
+  "wavey-ai/ml-dsa-blood": {
+   "cleared": true
+  },
+  "wezter96/bloodhook": {
+   "tool": "Lefthook"
+  },
+  "Wibias/bloodstream": {
+   "tool": "Streamlink"
+  },
+  "WillCraig/baoc": {
+   "tool": "aoc-cli"
+  },
+  "wired-layer-co-labs/uv-blood": {
+   "tool": "uv"
+  },
+  "wmfeht/blood-squared": {
+   "tool": "Blood (1997)"
+  },
+  "wojteksacewicz/bloodflow": {
+   "tool": "gflow-rs"
+  },
+  "Zyl0812/Zshot-blood": {
+   "tool": "Zshot"
+  }
+ },
+ "leftOut": {
+  "adonm/blood-browser": "Archived: moved into another of its author's repositories",
+  "adonm/blood-browser-ipc": "Archived: moved into another of its author's repositories",
+  "adonm/blood-chargewire": "Archived: moved into another of its author's repositories",
+  "adonm/blood-columnar": "Archived: moved into another of its author's repositories",
+  "adonm/blood-css": "Archived: moved into another of its author's repositories",
+  "adonm/blood-delta": "Archived: moved into another of its author's repositories",
+  "adonm/blood-ducklake": "Archived: moved into another of its author's repositories",
+  "adonm/blood-formats": "Archived: moved into another of its author's repositories",
+  "adonm/blood-geoio": "Archived: moved into another of its author's repositories",
+  "adonm/blood-html": "Archived: moved into another of its author's repositories",
+  "adonm/blood-iceberg": "Archived: moved into another of its author's repositories",
+  "adonm/blood-js": "Archived: moved into another of its author's repositories",
+  "adonm/blood-layout": "Archived: moved into another of its author's repositories",
+  "adonm/blood-paint": "Archived: moved into another of its author's repositories",
+  "adonm/blood-pmtiles": "Archived: moved into another of its author's repositories",
+  "adonm/blood-quack-wire": "Archived: moved into another of its author's repositories",
+  "adonm/blood-s3fifo": "Archived: moved into another of its author's repositories",
+  "adonm/blood-slt": "Archived: moved into another of its author's repositories",
+  "adonm/blood-sqlparser": "Archived: moved into another of its author's repositories",
+  "adonm/blood-tpch": "Archived: moved into another of its author's repositories",
+  "adonm/blood-web-cap": "Archived: moved into another of its author's repositories",
+  "adonm/blood-web-storage": "Archived: moved into another of its author's repositories",
+  "adonm/blood-webidl": "Archived: moved into another of its author's repositories",
+  "dishanagalawatta/voinc": "A copy of Hex",
+  "em4go/erex": "A copy of Hex",
+  "heisantosh/hex": "A copy of Hex",
+  "jkindrix/blood": "Another language called Blood",
+  "nearbycoder/node-pirate": "Outside the listing rules",
+  "nexxeln/torrential": "Outside the listing rules",
+  "polentino/pokeblood": "Outside the listing rules",
+  "SamuelMcClanahan/LocalFlow-iOS": "A copy of Hex",
+  "sanguine-blood/sanguine": "A copy of slb350/sanguine"
+ }
+}

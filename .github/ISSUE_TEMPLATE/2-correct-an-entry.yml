@@ -1,0 +1,29 @@
+name: Correct an entry
+description: A listed project has the wrong tool or name, or does not belong here.
+title: "Correct: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read what you write here. To write privately, or without a GitHub account, send an email to support@raijuna.com.
+
+        The description, stars, licence and access come from the project's own repository. Change them there, and the list follows within a day.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: The address of the listed project.
+      placeholder: github.com/owner/project
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What is wrong, and what is right?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Where can we see that?
+      description: A link, such as to a line in the project's README.

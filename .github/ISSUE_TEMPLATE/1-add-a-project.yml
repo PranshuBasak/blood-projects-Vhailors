@@ -1,0 +1,27 @@
+name: Add a project
+description: Your Blood project, or one you know, is not on the list.
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read what you write here. To write privately, or without a GitHub account, send an email to support@raijuna.com.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Its address on GitHub. It must be public, no fork, and hold a `package.blood` or `workspace.blood` file.
+      placeholder: github.com/owner/project
+    validations:
+      required: true
+  - type: input
+    id: tool
+    attributes:
+      label: Which tool is it a Blood version of?
+      description: Only when it does that tool's own job, as a port, a rewrite or a version modelled on it. Otherwise leave this empty.
+      placeholder: Redis
+  - type: textarea
+    id: source
+    attributes:
+      label: Where does the project say so?
+      description: A link to the line in its README, when you named a tool.

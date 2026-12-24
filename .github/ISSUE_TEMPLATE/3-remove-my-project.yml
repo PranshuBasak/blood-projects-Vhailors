@@ -1,0 +1,23 @@
+name: Remove my project
+description: Your own project should not be on the list.
+title: "Remove: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can read what you write here. To write privately, or without a GitHub account, send an email to support@raijuna.com.
+
+        You need to give no reason. The project's address stays in `corrections.json`, which keeps it off the list for good, and in earlier versions of the list.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: The address of your project.
+      placeholder: github.com/owner/project
+    validations:
+      required: true
+  - type: input
+    id: owner
+    attributes:
+      label: How can we see that it is yours?
+      description: Leave this empty when you write from the account that owns it. Otherwise link to something that shows you work on it.
