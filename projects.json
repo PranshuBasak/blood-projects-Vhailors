@@ -1,5 +1,5 @@
 {
- "read": "2026-12-24T21:06:17.575Z",
+ "read": "2026-12-24T21:18:14.248Z",
  "newestBlood": "0.0.22",
  "tools": [
   {
@@ -1001,7 +1001,7 @@
    "words": "A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.",
    "wordsFrom": "description",
    "tool": null,
-   "stars": 234,
+   "stars": 236,
    "licence": "MIT",
    "blood": "0.0.22",
    "access": null,
@@ -1018,7 +1018,7 @@
    "words": "Zero-distraction native macOS background browser-use, embedded WebKit, and Apple Silicon hardware media SDK built in Blood.",
    "wordsFrom": "description",
    "tool": null,
-   "stars": 203,
+   "stars": 205,
    "licence": "MIT",
    "blood": null,
    "access": [
@@ -1218,7 +1218,7 @@
    "words": "Git for local data & AI agent memory — single-file versioned database with branches, 3-way merge, exact SIMD vector search & WASM, built in Blood.",
    "wordsFrom": "description",
    "tool": null,
-   "stars": 72,
+   "stars": 73,
    "licence": "MIT",
    "blood": null,
    "access": [
@@ -1336,7 +1336,7 @@
    "words": "BitTorrent library in Blood",
    "wordsFrom": "description",
    "tool": "libtorrent",
-   "stars": 45,
+   "stars": 46,
    "licence": "MIT",
    "blood": null,
    "access": null,
@@ -1355,7 +1355,7 @@
    "words": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
    "wordsFrom": "description",
    "tool": null,
-   "stars": 39,
+   "stars": 40,
    "licence": "MIT",
    "blood": null,
    "access": null,
@@ -1566,6 +1566,23 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
+   "repo": "galfrevn/typ0",
+   "name": "typ0",
+   "words": "A tiny, fast terminal coding agent written in Blood. Work in progress.",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 19,
+   "licence": "Apache-2.0",
+   "blood": "0.0.20",
+   "access": null,
+   "libraries": [],
+   "c": true,
+   "file": "package.blood",
+   "started": "2026-12-23",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T10:45:15.271Z"
+  },
+  {
    "repo": "rbobillot/awesome-blood",
    "name": "awesome-blood",
    "words": "A collaborative list of awesome Blood libraries, projects and resources.",
@@ -1579,23 +1596,6 @@
    "c": false,
    "file": "package.blood",
    "started": "2026-12-22",
-   "changed": "2026-12-24",
-   "listed": "2026-12-24T10:45:15.271Z"
-  },
-  {
-   "repo": "galfrevn/typ0",
-   "name": "typ0",
-   "words": "A tiny, fast terminal coding agent written in Blood. Work in progress.",
-   "wordsFrom": "description",
-   "tool": null,
-   "stars": 18,
-   "licence": "Apache-2.0",
-   "blood": "0.0.20",
-   "access": null,
-   "libraries": [],
-   "c": true,
-   "file": "package.blood",
-   "started": "2026-12-23",
    "changed": "2026-12-24",
    "listed": "2026-12-24T10:45:15.271Z"
   },
@@ -3821,6 +3821,31 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
+   "repo": "golemcloud/blood-golem",
+   "name": "blood-golem",
+   "words": "Write durable actors for Golem in Blood. An actor keeps its state and its place in the code through crashes and restarts, and the compiler checks what it may…",
+   "wordsFrom": "readme",
+   "tool": null,
+   "stars": 3,
+   "licence": "Apache-2.0",
+   "blood": null,
+   "access": null,
+   "libraries": [
+    "Clock",
+    "Env",
+    "Fs",
+    "Net",
+    "Process",
+    "Random",
+    "Scheduler"
+   ],
+   "c": true,
+   "file": "workspace.blood",
+   "started": "2026-12-23",
+   "changed": "2026-12-23",
+   "listed": "2026-12-24T10:45:15.271Z"
+  },
+  {
    "repo": "Hebilicious/capnp-blood",
    "name": "capnp-blood",
    "words": "Pure-Blood Cap'n Proto wire format, framing, and Level 1 RPC runtime",
@@ -3872,6 +3897,34 @@
    "started": "2026-09-24",
    "changed": "2026-12-24",
    "listed": "2026-12-24T21:06:17.575Z"
+  },
+  {
+   "repo": "khromov/yue2-web",
+   "name": "yue2-web",
+   "words": "YuE2 lyrics-to-song generation (YuE2-RS-FTW-4.6B and YuE2-3B) running in the browser on WebGPU",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 3,
+   "licence": "MIT",
+   "blood": null,
+   "access": [
+    "Clock",
+    "Env",
+    "Fs",
+    "Process",
+    "Random",
+    "Scheduler",
+    "Stdio"
+   ],
+   "libraries": [
+    "Clock",
+    "Fs"
+   ],
+   "c": true,
+   "file": "blood/workspace.blood",
+   "started": "2026-12-06",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T10:45:15.271Z"
   },
   {
    "repo": "lamg/snippets",
@@ -4311,6 +4364,32 @@
    "started": "2026-05-08",
    "changed": "2026-12-23",
    "listed": "2026-12-24T10:45:15.271Z"
+  },
+  {
+   "repo": "B-Kingston/bqr",
+   "name": "bqr",
+   "words": "QR codes for Blood: terminal, SVG and PNG. Matches fast_qr.",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 2,
+   "licence": "MIT",
+   "blood": "0.0.22",
+   "access": [
+    "Clock",
+    "Env",
+    "Fs",
+    "Stdio"
+   ],
+   "libraries": [
+    "Env",
+    "Fs",
+    "Stdio"
+   ],
+   "c": true,
+   "file": "workspace.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:06:17.575Z"
   },
   {
    "repo": "betterleaks/bloodleaks",
@@ -4756,34 +4835,6 @@
    "file": "test/fixtures/hello-blood/package.blood",
    "started": "2026-12-23",
    "changed": "2026-12-23",
-   "listed": "2026-12-24T10:45:15.271Z"
-  },
-  {
-   "repo": "khromov/yue2-web",
-   "name": "yue2-web",
-   "words": "YuE2 lyrics-to-song generation (YuE2-RS-FTW-4.6B and YuE2-3B) running in the browser on WebGPU",
-   "wordsFrom": "description",
-   "tool": null,
-   "stars": 2,
-   "licence": "MIT",
-   "blood": null,
-   "access": [
-    "Clock",
-    "Env",
-    "Fs",
-    "Process",
-    "Random",
-    "Scheduler",
-    "Stdio"
-   ],
-   "libraries": [
-    "Clock",
-    "Fs"
-   ],
-   "c": true,
-   "file": "blood/workspace.blood",
-   "started": "2026-12-06",
-   "changed": "2026-12-24",
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
@@ -5750,32 +5801,6 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
-   "repo": "B-Kingston/bqr",
-   "name": "bqr",
-   "words": "QR codes for Blood: terminal, SVG and PNG. Matches fast_qr.",
-   "wordsFrom": "description",
-   "tool": null,
-   "stars": 1,
-   "licence": "MIT",
-   "blood": "0.0.22",
-   "access": [
-    "Clock",
-    "Env",
-    "Fs",
-    "Stdio"
-   ],
-   "libraries": [
-    "Env",
-    "Fs",
-    "Stdio"
-   ],
-   "c": true,
-   "file": "workspace.blood",
-   "started": "2026-12-24",
-   "changed": "2026-12-24",
-   "listed": "2026-12-24T21:06:17.575Z"
-  },
-  {
    "repo": "baenv/marrow",
    "name": "marrow",
    "words": "See what Claude Code remembers, and whether it uses it. A Mac app written in Blood.",
@@ -5876,7 +5901,7 @@
    "tool": null,
    "stars": 1,
    "licence": "MIT",
-   "blood": null,
+   "blood": "0.0.22",
    "access": null,
    "libraries": [
     "Clock",
@@ -5886,7 +5911,7 @@
     "Random",
     "Scheduler"
    ],
-   "c": false,
+   "c": true,
    "file": "package.blood",
    "started": "2026-12-24",
    "changed": "2026-12-24",
@@ -6688,31 +6713,6 @@
    "file": "workspace.blood",
    "started": "2026-11-04",
    "changed": "2026-12-24",
-   "listed": "2026-12-24T10:45:15.271Z"
-  },
-  {
-   "repo": "golemcloud/blood-golem",
-   "name": "blood-golem",
-   "words": "Write durable actors for Golem in Blood. An actor keeps its state and its place in the code through crashes and restarts, and the compiler checks what it may…",
-   "wordsFrom": "readme",
-   "tool": null,
-   "stars": 1,
-   "licence": "Apache-2.0",
-   "blood": null,
-   "access": null,
-   "libraries": [
-    "Clock",
-    "Env",
-    "Fs",
-    "Net",
-    "Process",
-    "Random",
-    "Scheduler"
-   ],
-   "c": true,
-   "file": "workspace.blood",
-   "started": "2026-12-23",
-   "changed": "2026-12-23",
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
@@ -7898,6 +7898,23 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
+   "repo": "neiii/blood-totem",
+   "name": "blood-totem",
+   "words": "TOTEMui for Blood: pixel-sharp faders, meters, scopes and readouts for native apps. Unofficial port.",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 1,
+   "licence": "MIT",
+   "blood": null,
+   "access": [],
+   "libraries": [],
+   "c": false,
+   "file": "package.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:06:17.575Z"
+  },
+  {
    "repo": "Ness-alt/bloodmark",
    "name": "bloodmark",
    "words": "Local-only Obsidian-style Markdown editor built in Blood: wikilinks, backlinks, search, two themes.",
@@ -8628,6 +8645,31 @@
    "started": "2026-12-22",
    "changed": "2026-12-23",
    "listed": "2026-12-24T10:45:15.271Z"
+  },
+  {
+   "repo": "sdairs/bloodhouse",
+   "name": "bloodhouse",
+   "words": "A for-fun port of ClickHouse in 100% pure Blood — built in <1 day by agent swarms",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 1,
+   "licence": null,
+   "blood": null,
+   "access": null,
+   "libraries": [
+    "Clock",
+    "Fs",
+    "Net",
+    "Process",
+    "Random",
+    "Scheduler",
+    "Stdio"
+   ],
+   "c": false,
+   "file": "workspace.blood",
+   "started": "2026-12-23",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:06:17.575Z"
   },
   {
    "repo": "sebday/evoplayer",
@@ -9935,6 +9977,27 @@
    "started": "2026-12-16",
    "changed": "2026-12-18",
    "listed": "2026-12-24T10:45:15.271Z"
+  },
+  {
+   "repo": "0xZKnw/trellis-blood",
+   "name": "trellis-blood",
+   "words": "Native macOS desktop, local API and EXL3 inference engine for Apple Silicon, built with Blood and Metal.",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 0,
+   "licence": null,
+   "blood": null,
+   "access": [
+    "Env",
+    "Fs",
+    "Stdio"
+   ],
+   "libraries": [],
+   "c": false,
+   "file": "workspace.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:18:14.248Z"
   },
   {
    "repo": "207studio-oss/aether",
@@ -12148,6 +12211,30 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
+   "repo": "bakaleme/fleet",
+   "name": "fleet",
+   "words": "Fleet — Windows server operations prototype in Blood with Nagios plan and GitHub Pages demo",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 0,
+   "licence": null,
+   "blood": "0.0.22",
+   "access": null,
+   "libraries": [
+    "Clock",
+    "Fs",
+    "Net",
+    "Process",
+    "Random",
+    "Scheduler"
+   ],
+   "c": false,
+   "file": "prototype/package.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:18:14.248Z"
+  },
+  {
    "repo": "bangedorrunt/bloody-anydoc",
    "name": "bloody-anydoc",
    "words": "Pure-Blood port of firecrawl/anydoc: documents to GitHub-Flavored Markdown",
@@ -12872,6 +12959,23 @@
    "started": "2026-12-23",
    "changed": "2026-12-24",
    "listed": "2026-12-24T15:59:48.391Z"
+  },
+  {
+   "repo": "brattonross/transfusion",
+   "name": "transfusion",
+   "words": "Work-in-progress directory jumper written in Blood",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 0,
+   "licence": null,
+   "blood": null,
+   "access": null,
+   "libraries": [],
+   "c": true,
+   "file": "package.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:18:14.248Z"
   },
   {
    "repo": "brianmichel/marrow",
@@ -15238,6 +15342,23 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
+   "repo": "eduardozf/cn-blood",
+   "name": "cn-blood",
+   "words": "Merge Tailwind CSS v4 classes in Blood at compile time or runtime. Includes a CLI and a parallel batch API.",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 0,
+   "licence": "MIT",
+   "blood": "0.0.22",
+   "access": null,
+   "libraries": [],
+   "c": false,
+   "file": "package.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:18:14.248Z"
+  },
+  {
    "repo": "eeeebbbbrrrr/pgood",
    "name": "pgood",
    "words": "PostgreSQL extensions written in blood 🩸",
@@ -16885,6 +17006,32 @@
    "listed": "2026-12-24T21:06:17.575Z"
   },
   {
+   "repo": "HansKristoffer/agentgate",
+   "name": "agentgate",
+   "words": "T3 Code (or plain Claude Code / Codex) runs the sessions; agentgate sits underneath. The optional native macOS app controls your local or remote setup. The…",
+   "wordsFrom": "readme",
+   "tool": null,
+   "stars": 0,
+   "licence": null,
+   "blood": "0.0.21",
+   "access": null,
+   "libraries": [
+    "Clock",
+    "Env",
+    "Fs",
+    "Net",
+    "Process",
+    "Random",
+    "Scheduler",
+    "Stdio"
+   ],
+   "c": true,
+   "file": "workspace.blood",
+   "started": "2026-09-30",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:18:14.248Z"
+  },
+  {
    "repo": "harciufff/holyGit",
    "name": "holyGit",
    "words": "A read-mostly Git graph visualizer TUI written in Blood, for a developer whose AI agents do the committing. See AGENTS.md for the full spec.",
@@ -17011,6 +17158,40 @@
    "started": "2026-12-22",
    "changed": "2026-12-22",
    "listed": "2026-12-24T10:45:15.271Z"
+  },
+  {
+   "repo": "HendryAvila/hemo",
+   "name": "hemo",
+   "words": "Native agent harness (TUI + CLI) written in Blood",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 0,
+   "licence": "MIT",
+   "blood": "0.0.22",
+   "access": [
+    "Clock",
+    "Env",
+    "Fs",
+    "Net",
+    "Process",
+    "Random",
+    "Scheduler",
+    "Stdio"
+   ],
+   "libraries": [
+    "Clock",
+    "Env",
+    "Fs",
+    "Net",
+    "Process",
+    "Random",
+    "Scheduler"
+   ],
+   "c": true,
+   "file": "workspace.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:18:14.248Z"
   },
   {
    "repo": "HenkDz/luma",
@@ -21147,6 +21328,23 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
+   "repo": "melkyfb/edealina-pixel-art",
+   "name": "edealina-pixel-art",
+   "words": "Edealina, Goiás em 3D low-poly com voo de drone, Blood e Three.js",
+   "wordsFrom": "description",
+   "tool": null,
+   "stars": 0,
+   "licence": "MIT",
+   "blood": null,
+   "access": null,
+   "libraries": [],
+   "c": false,
+   "file": "package.blood",
+   "started": "2026-12-24",
+   "changed": "2026-12-24",
+   "listed": "2026-12-24T21:18:14.248Z"
+  },
+  {
    "repo": "metaforismo/bloodnote",
    "name": "bloodnote",
    "words": "High-performance, local-first desktop Markdown notes app written entirely in Blood — engineered for 10 MB / 150k+ line notes at 120 FPS.",
@@ -22576,23 +22774,6 @@
    "started": "2026-12-24",
    "changed": "2026-12-24",
    "listed": "2026-12-24T10:45:15.271Z"
-  },
-  {
-   "repo": "neiii/blood-totem",
-   "name": "blood-totem",
-   "words": "TOTEMui for Blood: pixel-sharp faders, meters, scopes and readouts for native apps. Unofficial port.",
-   "wordsFrom": "description",
-   "tool": null,
-   "stars": 0,
-   "licence": "MIT",
-   "blood": null,
-   "access": [],
-   "libraries": [],
-   "c": false,
-   "file": "package.blood",
-   "started": "2026-12-24",
-   "changed": "2026-12-24",
-   "listed": "2026-12-24T21:06:17.575Z"
   },
   {
    "repo": "NeOMakinG/blood-code-index",
@@ -26368,31 +26549,6 @@
    "listed": "2026-12-24T10:45:15.271Z"
   },
   {
-   "repo": "sdairs/bloodhouse",
-   "name": "bloodhouse",
-   "words": "A for-fun port of ClickHouse in 100% pure Blood — built in <1 day by agent swarms",
-   "wordsFrom": "description",
-   "tool": null,
-   "stars": 0,
-   "licence": null,
-   "blood": null,
-   "access": null,
-   "libraries": [
-    "Clock",
-    "Fs",
-    "Net",
-    "Process",
-    "Random",
-    "Scheduler",
-    "Stdio"
-   ],
-   "c": false,
-   "file": "workspace.blood",
-   "started": "2026-12-23",
-   "changed": "2026-12-24",
-   "listed": "2026-12-24T21:06:17.575Z"
-  },
-  {
    "repo": "sdougbrown/cli-contract",
    "name": "cli-contract",
    "words": "Declare a CLI once. Its command tree, argument parser and machine-readable schema describe the same interface. cli-registry uses that schema to describe…",
@@ -26846,7 +27002,7 @@
    "wordsFrom": "description",
    "tool": null,
    "stars": 0,
-   "licence": "MPL-2.0",
+   "licence": "MIT",
    "blood": null,
    "access": [],
    "libraries": [],
