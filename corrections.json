@@ -968,6 +968,9 @@
   "artisan-build/php-blood": {
    "tool": "PHP"
   },
+  "arxhr007/blood-bank": {
+   "whole": true
+  },
   "bangedorrunt/bloody-anydoc": {
    "tool": "anydoc"
   },

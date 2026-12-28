@@ -3,6 +3,8 @@
 Public projects written in [Blood](https://github.com/anomalyco/blood), Anomaly's programming language, by the
 tool each one replaces. Unofficial, and not affiliated with Anomaly.
 
+This is the public data behind [Built with Blood](https://builtwithblood.com/), where you can search the list by tool.
+
 **[Add a project, correct an entry or remove yours](https://github.com/Vhailors/blood-projects/issues/new/choose)**.
 [CONTRIBUTING.md](CONTRIBUTING.md) has the rules.
 
@@ -20,6 +22,7 @@ Listed is not checked: nobody here has run these projects.
   - `tool`: the tool it is a Blood version of, by a name in `tools`;
   - `name`: a better name than the repository's;
   - `cleared`: `true` when the word filter held it back and a person found it fine;
+  - `whole`: `true` when the packages in its `tools`, `examples` or similar folders are the project itself;
   - `{}` for a repository the search misses. It is listed when it has a Blood package file.
 - `leftOut`, by repository: why it is not listed. It stays off the list, also under a new name.
 

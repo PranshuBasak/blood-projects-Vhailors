@@ -8,9 +8,10 @@ Suggestions are read once a week. A change shows after the next daily update.
 
 ## What gets listed
 
-- The repository is public on GitHub, and is not a fork or a copy.
+- The repository is public on GitHub, and is not a fork or a copy, also not of Blood itself.
 - It holds a `package.blood` or `workspace.blood` file with `Package {` or `Workspace {`.
-- It is written in Blood, or says it is for Blood. A Blood sample inside another project does not count.
+- It is written in Blood, or says it is for Blood. A Blood sample or binding inside another
+  project does not count.
 - It is no cheat, no malware and no pirated copy.
 
 ## When a project counts as a Blood version of a tool
