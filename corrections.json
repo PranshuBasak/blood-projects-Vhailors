@@ -1,10 +1,50 @@
 {
- "readUntil": "2026-12-24T10:45:15.271Z",
+ "readUntil": "2026-12-29T04:58:40.835Z",
  "tools": [
+  {
+   "name": "Accessories",
+   "slug": "accessories",
+   "is": "a Minecraft mod that adds slots for accessories"
+  },
+  {
+   "name": "actionlint",
+   "slug": "actionlint",
+   "is": "a checker for GitHub Actions workflows"
+  },
+  {
+   "name": "Active Directory",
+   "slug": "active-directory",
+   "is": "Microsoft's directory of users and computers"
+  },
+  {
+   "name": "adelmonte/terminal",
+   "slug": "adelmonte-terminal",
+   "is": "a terminal for Wayland"
+  },
   {
    "name": "adk-rust",
    "slug": "adk-rust",
    "is": "a Rust framework for building AI agents"
+  },
+  {
+   "name": "AerosPanel",
+   "slug": "aerospanel",
+   "is": "a control panel for Linux servers"
+  },
+  {
+   "name": "agterm",
+   "slug": "agterm",
+   "is": "a Mac terminal for coding agents"
+  },
+  {
+   "name": "ahocorapy",
+   "slug": "ahocorapy",
+   "is": "a Python library for finding thousands of keywords in a text at once"
+  },
+  {
+   "name": "ahrs",
+   "slug": "ahrs",
+   "is": "a Python library for orientation from motion sensors"
   },
   {
    "name": "AI SDK",
@@ -12,9 +52,54 @@
    "is": "Vercel's TypeScript library for calling AI models"
   },
   {
+   "name": "AirLLM",
+   "slug": "airllm",
+   "is": "a Python library that runs large models in little memory"
+  },
+  {
+   "name": "Ajv",
+   "slug": "ajv",
+   "is": "a JSON Schema validator for JavaScript"
+  },
+  {
+   "name": "Allay Upgrades",
+   "slug": "allay-upgrades",
+   "is": "a Minecraft mod that makes allays easier to keep"
+  },
+  {
+   "name": "ALTCHA",
+   "slug": "altcha",
+   "is": "a captcha based on proof of work"
+  },
+  {
+   "name": "Alternate Current",
+   "slug": "alternate-current",
+   "is": "a Minecraft mod with faster redstone dust"
+  },
+  {
+   "name": "AltTab",
+   "slug": "alttab",
+   "is": "a window switcher for the Mac"
+  },
+  {
    "name": "Amazon S3",
    "slug": "s3",
    "is": "Amazon's object storage service"
+  },
+  {
+   "name": "anda",
+   "slug": "anda",
+   "is": "a library for programs built as graphs"
+  },
+  {
+   "name": "Antra",
+   "slug": "antra",
+   "is": "a music API server"
+  },
+  {
+   "name": "AnyDesk",
+   "slug": "anydesk",
+   "is": "a remote desktop program"
   },
   {
    "name": "anydoc",
@@ -32,6 +117,86 @@
    "is": "a columnar memory format and its libraries"
   },
   {
+   "name": "Apache Kafka",
+   "slug": "apache-kafka",
+   "is": "a server for streams of events"
+  },
+  {
+   "name": "Apache Tika",
+   "slug": "apache-tika",
+   "is": "a toolkit that reads text from many kinds of files"
+  },
+  {
+   "name": "apkanalyzer",
+   "slug": "apkanalyzer",
+   "is": "Google's tool for looking into Android apps"
+  },
+  {
+   "name": "AppleSkin",
+   "slug": "appleskin",
+   "is": "a Minecraft mod that shows what food restores"
+  },
+  {
+   "name": "apt-cache",
+   "slug": "apt-cache",
+   "is": "a Debian command that searches packages"
+  },
+  {
+   "name": "apt-mark",
+   "slug": "apt-mark",
+   "is": "a Debian command that marks packages"
+  },
+  {
+   "name": "apython",
+   "slug": "apython",
+   "is": "a Python interpreter written in assembly"
+  },
+  {
+   "name": "Ardia",
+   "slug": "ardia",
+   "is": "a web browser"
+  },
+  {
+   "name": "area (Python)",
+   "slug": "area-python",
+   "is": "a Python library for the area of a GeoJSON shape on the globe"
+  },
+  {
+   "name": "aria2",
+   "slug": "aria2",
+   "is": "a command-line download program"
+  },
+  {
+   "name": "Armor Poser",
+   "slug": "armor-poser",
+   "is": "a Minecraft mod for posing armor stands on a screen"
+  },
+  {
+   "name": "asciichartpy",
+   "slug": "asciichartpy",
+   "is": "a Python library for line charts in the terminal"
+  },
+  {
+   "name": "ast-grep",
+   "slug": "ast-grep",
+   "is": "a tool that searches code by its structure"
+  },
+  {
+   "name": "astral",
+   "slug": "astral",
+   "is": "a Python library for sunrise, sunset and the position of the sun"
+  },
+  {
+   "name": "Atuin",
+   "slug": "atuin",
+   "is": "a searchable shell history"
+  },
+  {
+   "name": "autoharness",
+   "slug": "autoharness",
+   "is": "a Claude Code plugin that proposes and tests skills"
+  },
+  {
    "name": "axiomhq/hyperloglog",
    "slug": "go-hyperloglog",
    "is": "a Go library that estimates how many different items a set holds"
@@ -42,9 +207,44 @@
    "is": "a Go library for object storage"
   },
   {
+   "name": "axios",
+   "slug": "axios",
+   "is": "an HTTP client for JavaScript"
+  },
+  {
+   "name": "axum",
+   "slug": "axum",
+   "is": "a web framework for Rust"
+  },
+  {
+   "name": "Azure Cosmos DB",
+   "slug": "azure-cosmos-db",
+   "is": "Microsoft's cloud database"
+  },
+  {
+   "name": "Backpacks!",
+   "slug": "backpacks",
+   "is": "a Minecraft mod with backpacks you can upgrade and dye"
+  },
+  {
    "name": "BaddieCore",
    "slug": "baddiecore",
    "is": "a headless CMS modelled on Sitecore"
+  },
+  {
+   "name": "balanced-match",
+   "slug": "balanced-match",
+   "is": "a JavaScript library that finds matching brackets"
+  },
+  {
+   "name": "bankai",
+   "slug": "bankai",
+   "is": "a task memory for AI agents"
+  },
+  {
+   "name": "Barman",
+   "slug": "barman",
+   "is": "a status bar for the Mac"
   },
   {
    "name": "Basalt",
@@ -52,9 +252,84 @@
    "is": "a program that runs AI models"
   },
   {
+   "name": "base36 (Python)",
+   "slug": "base36-python",
+   "is": "a Python library that writes whole numbers with the digits 0-9 and a-z"
+  },
+  {
+   "name": "base45 (Python)",
+   "slug": "base45-python",
+   "is": "a Python library for Base45, the text in health certificate QR codes"
+  },
+  {
+   "name": "base58 (Python)",
+   "slug": "base58-python",
+   "is": "a Python library for Base58 text, as in Bitcoin addresses"
+  },
+  {
+   "name": "base91 (Python)",
+   "slug": "base91-python",
+   "is": "a Python library that writes binary data as text with 91 characters"
+  },
+  {
+   "name": "Bash",
+   "slug": "bash",
+   "is": "the shell of most Linux systems"
+  },
+  {
+   "name": "Beads",
+   "slug": "beads",
+   "is": "an issue tracker for coding agents"
+  },
+  {
+   "name": "BEAM",
+   "slug": "beam",
+   "is": "the virtual machine of Erlang and Elixir"
+  },
+  {
    "name": "Beautiful Soup",
    "slug": "beautiful-soup",
    "is": "a Python library for reading and changing HTML"
+  },
+  {
+   "name": "bech32 (Python)",
+   "slug": "bech32-python",
+   "is": "a Python library for Bech32 text and segwit addresses, as in Bitcoin"
+  },
+  {
+   "name": "benchfmt",
+   "slug": "benchfmt",
+   "is": "a Go package for benchmark results"
+  },
+  {
+   "name": "Better Compressed Blocks",
+   "slug": "better-compressed-blocks",
+   "is": "a Minecraft mod of blocks packed into denser ones"
+  },
+  {
+   "name": "Better Lush Caves",
+   "slug": "better-lush-caves",
+   "is": "a Minecraft mod that adds plants to lush caves"
+  },
+  {
+   "name": "better-github-skill",
+   "slug": "better-github-skill",
+   "is": "a tool that shows pull requests to coding agents"
+  },
+  {
+   "name": "BetterF3",
+   "slug": "betterf3",
+   "is": "a Minecraft mod with a clearer debug screen"
+  },
+  {
+   "name": "Binaryen",
+   "slug": "binaryen",
+   "is": "a compiler toolkit and optimizer for WebAssembly"
+  },
+  {
+   "name": "binpacking",
+   "slug": "binpacking",
+   "is": "a Python library for dividing weights over bins"
   },
   {
    "name": "Binwalk",
@@ -67,6 +342,11 @@
    "is": "a command-line client for X"
   },
   {
+   "name": "Bitcoin Core",
+   "slug": "bitcoin-core",
+   "is": "the reference program of the Bitcoin network"
+  },
+  {
    "name": "bits-and-blooms/bitset",
    "slug": "go-bitset",
    "is": "a Go library for bitsets"
@@ -77,9 +357,39 @@
    "is": "a Go library for Bloom filters"
   },
   {
+   "name": "Bitwarden server",
+   "slug": "bitwarden-server",
+   "is": "the server of a password manager"
+  },
+  {
+   "name": "bleak",
+   "slug": "bleak",
+   "is": "a Python library for Bluetooth Low Energy"
+  },
+  {
+   "name": "Blender",
+   "slug": "blender",
+   "is": "a program for 3D models and animation"
+  },
+  {
+   "name": "Blink",
+   "slug": "blink",
+   "is": "the rendering engine of Chromium"
+  },
+  {
+   "name": "Block Outline Customizer",
+   "slug": "block-outline-customizer",
+   "is": "a Minecraft mod that styles the outline of the block you look at"
+  },
+  {
    "name": "Blood (1997)",
    "slug": "blood-1997-game",
    "is": "a first-person shooter by Monolith Productions"
+  },
+  {
+   "name": "blurhash (Python)",
+   "slug": "blurhash-python",
+   "is": "a Python library for short text placeholders for images"
   },
   {
    "name": "Bob",
@@ -87,9 +397,29 @@
    "is": "a 3D modelling and path tracing tool for AI agents"
   },
   {
+   "name": "bonsai",
+   "slug": "bonsai",
+   "is": "a tool for Git worktrees and phone simulators"
+  },
+  {
+   "name": "Boris",
+   "slug": "boris",
+   "is": "a compiler for publications made of linked notes"
+  },
+  {
    "name": "Box3D",
    "slug": "box3d",
    "is": "a 3D physics engine for games"
+  },
+  {
+   "name": "braceexpand",
+   "slug": "braceexpand",
+   "is": "a Python library for brace expansion as in Bash"
+  },
+  {
+   "name": "bs58",
+   "slug": "bs58",
+   "is": "a Rust library for Base58 text"
   },
   {
    "name": "btop",
@@ -97,14 +427,99 @@
    "is": "a system monitor for the terminal"
   },
   {
+   "name": "budoux",
+   "slug": "budoux",
+   "is": "a Python library for line breaks between phrases for Japanese, Chinese and Thai"
+  },
+  {
+   "name": "Building Gadgets 2",
+   "slug": "building-gadgets-2",
+   "is": "a Minecraft mod with gadgets that place many blocks"
+  },
+  {
+   "name": "Bun",
+   "slug": "bun",
+   "is": "a JavaScript runtime"
+  },
+  {
+   "name": "Burnable Cobwebs",
+   "slug": "burnable-cobwebs",
+   "is": "a Minecraft mod that lets fire burn cobwebs away"
+  },
+  {
+   "name": "burrmill",
+   "slug": "burrmill",
+   "is": "a local SQL engine for columns of data"
+  },
+  {
+   "name": "bzip2",
+   "slug": "bzip2",
+   "is": "a program that compresses files"
+  },
+  {
    "name": "CaDiCaL",
    "slug": "cadical",
    "is": "a SAT solver"
   },
   {
+   "name": "Caelestia CLI",
+   "slug": "caelestia-cli",
+   "is": "the command of the Caelestia desktop"
+  },
+  {
+   "name": "Calibre",
+   "slug": "calibre",
+   "is": "a program for managing e-books"
+  },
+  {
    "name": "Cap'n Proto",
    "slug": "capnproto",
    "is": "a data format and remote call system"
+  },
+  {
+   "name": "carun/wtmp",
+   "slug": "carun-wtmp",
+   "is": "a login history for Linux"
+  },
+  {
+   "name": "ccusage",
+   "slug": "ccusage",
+   "is": "a command that shows the token use of coding agents"
+  },
+  {
+   "name": "Cedar",
+   "slug": "cedar",
+   "is": "a language for access rules"
+  },
+  {
+   "name": "Ceiling Torch",
+   "slug": "ceiling-torch",
+   "is": "a Minecraft mod for placing torches under blocks"
+  },
+  {
+   "name": "Charles Proxy",
+   "slug": "charles-proxy",
+   "is": "a program that shows an app's web traffic"
+  },
+  {
+   "name": "Chat Sounds",
+   "slug": "chat-sounds",
+   "is": "a Minecraft mod that plays a sound for new chat lines"
+  },
+  {
+   "name": "Chatterbox",
+   "slug": "chatterbox",
+   "is": "a text-to-speech model"
+  },
+  {
+   "name": "chemparse",
+   "slug": "chemparse",
+   "is": "a Python library that reads chemical formulas"
+  },
+  {
+   "name": "chess (Python)",
+   "slug": "chess-python",
+   "is": "a Python library for the rules of chess: legal moves, check and checkmate"
   },
   {
    "name": "Chonkie",
@@ -117,9 +532,59 @@
    "is": "a library that makes audio fingerprints"
   },
   {
+   "name": "ci-info",
+   "slug": "ci-info",
+   "is": "a JavaScript library that detects CI services"
+  },
+  {
+   "name": "ClassicUO",
+   "slug": "classicuo",
+   "is": "a client for Ultima Online"
+  },
+  {
+   "name": "Claude Agent SDK",
+   "slug": "claude-agent-sdk",
+   "is": "a Python library for Claude Code agents"
+  },
+  {
+   "name": "claude-paint",
+   "slug": "claude-paint",
+   "is": "a paint engine driven by Lua scripts"
+  },
+  {
+   "name": "ClickHouse",
+   "slug": "clickhouse",
+   "is": "a column database for analytics"
+  },
+  {
+   "name": "ClientSort",
+   "slug": "clientsort",
+   "is": "a Minecraft mod for sorting inventories"
+  },
+  {
+   "name": "CLIProxyAPI",
+   "slug": "cliproxyapi",
+   "is": "a proxy that offers coding agents as an API"
+  },
+  {
+   "name": "cloc",
+   "slug": "cloc",
+   "is": "a program that counts lines of code"
+  },
+  {
    "name": "ClojureScript",
    "slug": "clojurescript",
    "is": "a compiler from Clojure to JavaScript"
+  },
+  {
+   "name": "Cloud Hypervisor",
+   "slug": "cloud-hypervisor",
+   "is": "a program that runs virtual machines in the cloud"
+  },
+  {
+   "name": "Clumps",
+   "slug": "clumps",
+   "is": "a Minecraft mod that groups experience orbs"
   },
   {
    "name": "cmatrix",
@@ -127,9 +592,94 @@
    "is": "a terminal screen of falling characters"
   },
   {
+   "name": "cobs (Python)",
+   "slug": "cobs-python",
+   "is": "a Python library for byte stuffing on serial links"
+  },
+  {
+   "name": "code2prompt",
+   "slug": "code2prompt",
+   "is": "a command that turns a codebase into one prompt"
+  },
+  {
+   "name": "codespell",
+   "slug": "codespell",
+   "is": "a command that fixes common misspellings in text files"
+  },
+  {
+   "name": "Codex Infinity",
+   "slug": "codex-infinity",
+   "is": "a coding agent based on Codex"
+  },
+  {
+   "name": "Codex Python SDK",
+   "slug": "codex-python-sdk",
+   "is": "a Python library for the Codex agent"
+  },
+  {
+   "name": "ColorBlindness",
+   "slug": "colorblindness",
+   "is": "a Minecraft mod with eight color blindness effects"
+  },
+  {
    "name": "colorlog",
    "slug": "colorlog",
    "is": "a Go library for readable logs"
+  },
+  {
+   "name": "colormath",
+   "slug": "colormath",
+   "is": "a Python library for how different two colours look"
+  },
+  {
+   "name": "colorthief",
+   "slug": "colorthief",
+   "is": "a Python library for the main colours of an image"
+  },
+  {
+   "name": "Combatlog",
+   "slug": "combatlog",
+   "is": "a Minecraft mod that punishes leaving during a fight"
+  },
+  {
+   "name": "ComfyUI",
+   "slug": "comfyui",
+   "is": "a program that makes images with AI in connected steps"
+  },
+  {
+   "name": "Command & Conquer: Red Alert",
+   "slug": "command-conquer-red-alert",
+   "is": "a strategy game from 1996"
+  },
+  {
+   "name": "commitlint",
+   "slug": "commitlint",
+   "is": "a checker for commit messages"
+  },
+  {
+   "name": "conc",
+   "slug": "conc",
+   "is": "a Go library for safer concurrency"
+  },
+  {
+   "name": "Construction Wand",
+   "slug": "construction-wand",
+   "is": "a Minecraft mod with wands that extend walls and floors"
+  },
+  {
+   "name": "content-disposition",
+   "slug": "content-disposition",
+   "is": "a JavaScript library for one HTTP header"
+  },
+  {
+   "name": "Contexts",
+   "slug": "contexts",
+   "is": "a window switcher for the Mac"
+  },
+  {
+   "name": "Controlling",
+   "slug": "controlling",
+   "is": "a Minecraft mod for searching key bindings"
   },
   {
    "name": "controlsys",
@@ -137,9 +687,79 @@
    "is": "a toolbox for control systems"
   },
   {
+   "name": "convertdate",
+   "slug": "convertdate",
+   "is": "a Python library for dates in the Hebrew, Islamic and other calendars"
+  },
+  {
+   "name": "Convex",
+   "slug": "convex",
+   "is": "a backend with a reactive database"
+  },
+  {
+   "name": "cookie-scoop",
+   "slug": "cookie-scoop",
+   "is": "a library that reads your own browser's cookies"
+  },
+  {
+   "name": "Cookiecutter",
+   "slug": "cookiecutter",
+   "is": "a command that makes projects from templates"
+  },
+  {
+   "name": "Cordis",
+   "slug": "cordis",
+   "is": "a plugin runtime for JavaScript programs"
+  },
+  {
+   "name": "CrabScape",
+   "slug": "crabscape",
+   "is": "a web browser for the Mac"
+  },
+  {
+   "name": "Cranelift",
+   "slug": "cranelift",
+   "is": "a compiler backend that makes machine code"
+  },
+  {
+   "name": "crccheck",
+   "slug": "crccheck",
+   "is": "a Python library for CRCs of any kind, by name or by parameters, and simple checksums"
+  },
+  {
+   "name": "crcmod",
+   "slug": "crcmod",
+   "is": "a Python library for checksums (CRC) with any polynomial of 8 to 64 bits"
+  },
+  {
+   "name": "Credo",
+   "slug": "credo",
+   "is": "a linter for Elixir code"
+  },
+  {
+   "name": "Creepy Decorations",
+   "slug": "creepy-decorations",
+   "is": "a Minecraft mod of horror decorations"
+  },
+  {
    "name": "cron (npm)",
    "slug": "node-cron",
    "is": "a JavaScript package that runs jobs on a schedule"
+  },
+  {
+   "name": "croniter",
+   "slug": "croniter",
+   "is": "a Python library for the times of a cron expression"
+  },
+  {
+   "name": "cronsim",
+   "slug": "cronsim",
+   "is": "a Python library for the times of a cron expression"
+  },
+  {
+   "name": "Crosshair Addons",
+   "slug": "crosshair-addons",
+   "is": "a Minecraft mod that puts small icons around the crosshair"
   },
   {
    "name": "Crucible",
@@ -152,9 +772,29 @@
    "is": "a set of command-line tools for CSV files"
   },
   {
+   "name": "cubiomes",
+   "slug": "cubiomes",
+   "is": "a library that predicts Minecraft worlds from their seed"
+  },
+  {
+   "name": "Cultural Delights",
+   "slug": "cultural-delights",
+   "is": "a Minecraft mod that adds dishes to Farmer's Delight"
+  },
+  {
    "name": "curl",
    "slug": "curl",
    "is": "a command-line tool for transferring data"
+  },
+  {
+   "name": "Customizable Elytra",
+   "slug": "customizable-elytra",
+   "is": "a Minecraft mod for dyeing and trimming elytra wings"
+  },
+  {
+   "name": "Cutter",
+   "slug": "cutter",
+   "is": "a program for reverse engineering"
   },
   {
    "name": "CyberChef",
@@ -162,9 +802,74 @@
    "is": "a web app for encoding, decoding and analysing data"
   },
   {
+   "name": "Cytra",
+   "slug": "cytra",
+   "is": "a runtime for actors that keep their state in S3"
+  },
+  {
+   "name": "DamageVignette",
+   "slug": "damagevignette",
+   "is": "a Minecraft mod that shows a vignette when you are hurt"
+  },
+  {
+   "name": "Dashboard (Minecraft mod)",
+   "slug": "dashboard-minecraft-mod",
+   "is": "a Minecraft mod with quick-pick wheels on the F3 key"
+  },
+  {
+   "name": "datadog-api",
+   "slug": "datadog-api",
+   "is": "a client library for the Datadog API"
+  },
+  {
    "name": "DataFusion Distributed",
    "slug": "datafusion-distributed",
    "is": "a library that spreads DataFusion queries over several machines"
+  },
+  {
+   "name": "DataGrip",
+   "slug": "datagrip",
+   "is": "a database app from JetBrains"
+  },
+  {
+   "name": "datasketch",
+   "slug": "datasketch",
+   "is": "a Python library for finding near-duplicates"
+  },
+  {
+   "name": "Days Played",
+   "slug": "days-played",
+   "is": "a Minecraft mod that shows the world's day number"
+  },
+  {
+   "name": "ddb",
+   "slug": "ddb",
+   "is": "a backup program that stores each file once"
+  },
+  {
+   "name": "DeathLog",
+   "slug": "deathlog",
+   "is": "a Minecraft mod that keeps a record of your deaths"
+  },
+  {
+   "name": "DeathPWN",
+   "slug": "deathpwn",
+   "is": "a helper for penetration tests"
+  },
+  {
+   "name": "Decorative Blocks",
+   "slug": "decorative-blocks",
+   "is": "a Minecraft mod of decorative blocks"
+  },
+  {
+   "name": "DeepSeek Harness",
+   "slug": "deepseek-harness",
+   "is": "a coding agent for DeepSeek models"
+  },
+  {
+   "name": "Delightful Froge",
+   "slug": "delightful-froge",
+   "is": "a Minecraft mod that adds a rare pink frog"
   },
   {
    "name": "desert",
@@ -172,9 +877,34 @@
    "is": "a serialization library whose formats can change over time"
   },
   {
+   "name": "Detail Armor Bar",
+   "slug": "detail-armor-bar",
+   "is": "a Minecraft mod that shows armor materials in the armor bar"
+  },
+  {
    "name": "detect-secrets",
    "slug": "detect-secrets",
    "is": "Yelp's tool that finds secrets in code"
+  },
+  {
+   "name": "detecta",
+   "slug": "detecta",
+   "is": "a Python library for peaks, onsets, repeated values and abrupt changes in a signal"
+  },
+  {
+   "name": "deuces",
+   "slug": "deuces",
+   "is": "a Python library for ranking poker hands of 5 to 7 cards"
+  },
+  {
+   "name": "deunicode",
+   "slug": "deunicode",
+   "is": "a Rust library that turns Unicode text into ASCII"
+  },
+  {
+   "name": "Diamond In The Rough",
+   "slug": "diamond-in-the-rough",
+   "is": "a Minecraft mod that turns obsidian into diamond ore"
   },
   {
    "name": "diff",
@@ -182,9 +912,69 @@
    "is": "a command-line tool that compares files"
   },
   {
+   "name": "diff-match-patch",
+   "slug": "diff-match-patch",
+   "is": "a library that compares and patches text"
+  },
+  {
+   "name": "difflib",
+   "slug": "difflib",
+   "is": "Python's module for comparing texts"
+  },
+  {
    "name": "Difftastic",
    "slug": "difftastic",
    "is": "a diff tool that understands syntax"
+  },
+  {
+   "name": "Disable End",
+   "slug": "disable-end",
+   "is": "a Minecraft mod with rules that stop new portals"
+  },
+  {
+   "name": "Disable Structures",
+   "slug": "disable-structures",
+   "is": "a Minecraft mod that stops chosen structures from generating"
+  },
+  {
+   "name": "DisarmTripwire",
+   "slug": "disarmtripwire",
+   "is": "a Minecraft mod for disarming tripwires with shears"
+  },
+  {
+   "name": "Disenchanter",
+   "slug": "disenchanter",
+   "is": "a Minecraft mod with a table that takes enchantments off items"
+  },
+  {
+   "name": "disktree",
+   "slug": "disktree",
+   "is": "a program that shows what fills a disk"
+  },
+  {
+   "name": "dms-rs",
+   "slug": "dms-rs",
+   "is": "a desktop shell for the Niri window manager"
+  },
+  {
+   "name": "DNA Calc",
+   "slug": "dna-calc",
+   "is": "a spreadsheet engine that works like Excel"
+  },
+  {
+   "name": "Docling",
+   "slug": "docling",
+   "is": "a tool that turns documents into data for AI"
+  },
+  {
+   "name": "doclint",
+   "slug": "doclint",
+   "is": "a checker for Markdown files"
+  },
+  {
+   "name": "Dolphin",
+   "slug": "dolphin",
+   "is": "an emulator for the GameCube and Wii"
   },
   {
    "name": "DOOM",
@@ -192,9 +982,39 @@
    "is": "a first-person shooter by id Software"
   },
   {
+   "name": "Door Knocking",
+   "slug": "door-knocking",
+   "is": "a Minecraft mod for knocking on doors"
+  },
+  {
    "name": "dotenv",
    "slug": "dotenv",
    "is": "a library that loads settings from .env files"
+  },
+  {
+   "name": "Douze",
+   "slug": "douze",
+   "is": "a static site generator"
+  },
+  {
+   "name": "dpkg",
+   "slug": "dpkg",
+   "is": "Debian's package manager"
+  },
+  {
+   "name": "Draconis++",
+   "slug": "draconis-plus-plus",
+   "is": "a command that shows system information"
+  },
+  {
+   "name": "Dramatic Doors",
+   "slug": "dramatic-doors",
+   "is": "a Minecraft mod of tall and short doors"
+  },
+  {
+   "name": "Drinking Flask",
+   "slug": "drinking-flask",
+   "is": "a Minecraft mod with a flask for several potions"
   },
   {
    "name": "Drizzle",
@@ -202,9 +1022,49 @@
    "is": "a TypeScript library for typed SQL"
   },
   {
+   "name": "Drop Confirm",
+   "slug": "drop-confirm",
+   "is": "a Minecraft mod that asks before you drop an item"
+  },
+  {
+   "name": "Drops Into Shulker",
+   "slug": "drops-into-shulker",
+   "is": "a Minecraft mod that puts what you pick up into a shulker box"
+  },
+  {
    "name": "DuckDB",
    "slug": "duckdb",
    "is": "an analytical database that runs inside your program"
+  },
+  {
+   "name": "Dumplings Delight",
+   "slug": "dumplings-delight",
+   "is": "a Minecraft mod that adds dumplings to Farmer's Delight"
+  },
+  {
+   "name": "dupeGuru",
+   "slug": "dupeguru",
+   "is": "a program that finds duplicate files"
+  },
+  {
+   "name": "Durability Notifier",
+   "slug": "durability-notifier",
+   "is": "a Minecraft mod that warns when a tool is about to break"
+  },
+  {
+   "name": "Durability Plus",
+   "slug": "durability-plus",
+   "is": "a Minecraft mod that shows durability in tooltips"
+  },
+  {
+   "name": "Dyed End",
+   "slug": "dyed-end",
+   "is": "a Minecraft mod of dyed End blocks"
+  },
+  {
+   "name": "Dynamite (Minecraft mod)",
+   "slug": "dynamite-minecraft-mod",
+   "is": "a Minecraft mod with throwable dynamite"
   },
   {
    "name": "Earcut",
@@ -212,9 +1072,164 @@
    "is": "a library that cuts polygons into triangles"
   },
   {
+   "name": "Easter's Delight",
+   "slug": "easters-delight",
+   "is": "a Minecraft mod of Easter eggs and sweets"
+  },
+  {
+   "name": "ebac-messenger",
+   "slug": "ebac-messenger",
+   "is": "a desktop client for Mattermost"
+  },
+  {
+   "name": "Effect Cluster",
+   "slug": "effect-cluster",
+   "is": "a TypeScript library for work spread over several servers"
+  },
+  {
+   "name": "Egg Generator",
+   "slug": "egg-generator",
+   "is": "a Minecraft mod with blocks that make eggs"
+  },
+  {
+   "name": "ego-browser",
+   "slug": "ego-browser",
+   "is": "a command that lets AI agents use a browser"
+  },
+  {
+   "name": "Elasticsearch",
+   "slug": "elasticsearch",
+   "is": "a search engine for large amounts of data"
+  },
+  {
+   "name": "Electron",
+   "slug": "electron",
+   "is": "a framework for desktop apps made with web pages"
+  },
+  {
+   "name": "Elevator Mod",
+   "slug": "elevator-mod",
+   "is": "a Minecraft mod with elevator blocks"
+  },
+  {
+   "name": "elm-effect-rs",
+   "slug": "elm-effect-rs",
+   "is": "a Rust library for effects and durable work"
+  },
+  {
+   "name": "Elytra Physics",
+   "slug": "elytra-physics",
+   "is": "a Minecraft mod that makes elytra wings move like a cape"
+  },
+  {
+   "name": "Elytra Pitch",
+   "slug": "elytra-pitch",
+   "is": "a Minecraft mod that shows the pitch of an elytra flight"
+  },
+  {
+   "name": "Elytra Recipe Vanilla Edition",
+   "slug": "elytra-recipe-vanilla-edition",
+   "is": "a Minecraft mod with a crafting recipe for the elytra"
+  },
+  {
+   "name": "Emc²",
+   "slug": "emc2",
+   "is": "a desktop email client"
+  },
+  {
+   "name": "Enchantment Disabler",
+   "slug": "enchantment-disabler",
+   "is": "a Minecraft mod for switching enchantments off"
+  },
+  {
    "name": "Ender IO",
    "slug": "ender-io",
    "is": "a Minecraft mod of machines and conduits"
+  },
+  {
+   "name": "Enquadre",
+   "slug": "enquadre",
+   "is": "a tool for screenshots and notes on them"
+  },
+  {
+   "name": "Epic Asset Manager",
+   "slug": "epic-asset-manager",
+   "is": "a Linux app for assets from the Epic Games Store"
+  },
+  {
+   "name": "ESP-IDF",
+   "slug": "esp-idf",
+   "is": "the development framework for ESP32 chips"
+  },
+  {
+   "name": "EverOS",
+   "slug": "everos",
+   "is": "a memory store for AI agents"
+  },
+  {
+   "name": "evo",
+   "slug": "evo",
+   "is": "a tool that runs scored experiments on a Git repository"
+  },
+  {
+   "name": "Excalidraw",
+   "slug": "excalidraw",
+   "is": "a whiteboard for hand-drawn diagrams"
+  },
+  {
+   "name": "EXP Counter",
+   "slug": "exp-counter",
+   "is": "a Minecraft mod that shows experience points as a number"
+  },
+  {
+   "name": "Explosive Enhancement",
+   "slug": "explosive-enhancement",
+   "is": "a Minecraft mod with better-looking explosions"
+  },
+  {
+   "name": "Extra Player Renderer",
+   "slug": "extra-player-renderer",
+   "is": "a Minecraft mod that draws your character on the HUD"
+  },
+  {
+   "name": "Fail2ban",
+   "slug": "fail2ban",
+   "is": "a service that blocks addresses after failed sign-ins"
+  },
+  {
+   "name": "Falling Leaves",
+   "slug": "falling-leaves",
+   "is": "a Minecraft mod that makes leaves fall from trees"
+  },
+  {
+   "name": "FanBar",
+   "slug": "fanbar",
+   "is": "a menu bar app for a Mac's temperatures and fans"
+  },
+  {
+   "name": "Farm 3x3",
+   "slug": "farm-3x3",
+   "is": "a Minecraft mod for harvesting crops nine at a time"
+  },
+  {
+   "name": "Farmer's Delight",
+   "slug": "farmers-delight",
+   "is": "a Minecraft mod of farming and cooking"
+  },
+  {
+   "name": "Farmer's Delight: Kacchi",
+   "slug": "farmers-delight-kacchi",
+   "is": "a Minecraft mod that adds kacchi biryani to Farmer's Delight"
+  },
+  {
+   "name": "fastdtw",
+   "slug": "fastdtw",
+   "is": "a Python library for aligning two time series of different speed"
+  },
+  {
+   "name": "fastfetch",
+   "slug": "fastfetch",
+   "is": "a command that shows system information"
   },
   {
    "name": "FastHTML",
@@ -222,9 +1237,19 @@
    "is": "a Python framework for HTML-first web apps"
   },
   {
+   "name": "fasthttp",
+   "slug": "fasthttp",
+   "is": "a fast HTTP library for Go"
+  },
+  {
    "name": "fazai",
    "slug": "fazai",
    "is": "a Linux tool that carries out spoken requests on your desktop"
+  },
+  {
+   "name": "fff",
+   "slug": "fff",
+   "is": "a fuzzy file finder"
   },
   {
    "name": "FFmpeg",
@@ -237,9 +1262,54 @@
    "is": "a framework for making videos with code"
   },
   {
+   "name": "ffuf",
+   "slug": "ffuf",
+   "is": "a web fuzzer for security tests"
+  },
+  {
+   "name": "FileHarbor",
+   "slug": "fileharbor",
+   "is": "a view of what fills a Windows disk"
+  },
+  {
+   "name": "filetype (Python)",
+   "slug": "filetype-python",
+   "is": "a Python library that tells a file's type from its first bytes"
+  },
+  {
+   "name": "Find Any File",
+   "slug": "find-any-file",
+   "is": "a file search app for the Mac"
+  },
+  {
+   "name": "Finder",
+   "slug": "finder",
+   "is": "the file manager of macOS"
+  },
+  {
+   "name": "Firecracker",
+   "slug": "firecracker",
+   "is": "a program that runs very small virtual machines"
+  },
+  {
    "name": "Firecrawl",
    "slug": "firecrawl",
    "is": "a service that turns websites into data for AI"
+  },
+  {
+   "name": "fish",
+   "slug": "fish",
+   "is": "a shell with suggestions built in"
+  },
+  {
+   "name": "Fishing Overhaul",
+   "slug": "fishing-overhaul",
+   "is": "a Minecraft mod that turns fishing into a timing game"
+  },
+  {
+   "name": "Fishing Real",
+   "slug": "fishing-real",
+   "is": "a Minecraft mod that pulls living fish out of the water"
   },
   {
    "name": "fkill",
@@ -247,9 +1317,34 @@
    "is": "a command-line tool that ends processes"
   },
   {
+   "name": "Fluid Functionalism",
+   "slug": "fluid-functionalism",
+   "is": "a set of interface components with fluid motion"
+  },
+  {
+   "name": "Flutter",
+   "slug": "flutter",
+   "is": "a toolkit for apps on several systems"
+  },
+  {
+   "name": "Foggy Border",
+   "slug": "foggy-border",
+   "is": "a Minecraft mod that hides the world border in fog"
+  },
+  {
+   "name": "Food Expansion: Reimagined",
+   "slug": "food-expansion-reimagined",
+   "is": "a Minecraft mod of extra foods"
+  },
+  {
    "name": "Forge",
    "slug": "forge",
    "is": "a program for playing Magic: The Gathering by its rules"
+  },
+  {
+   "name": "frame-rust",
+   "slug": "frame-rust",
+   "is": "a live wallpaper app"
   },
   {
    "name": "FreeHand",
@@ -257,14 +1352,49 @@
    "is": "Microsoft's harness for AI agents"
   },
   {
+   "name": "FreeRTOS",
+   "slug": "freertos",
+   "is": "an operating system for microcontrollers"
+  },
+  {
+   "name": "fuser",
+   "slug": "fuser",
+   "is": "a Rust library for file systems in user space"
+  },
+  {
+   "name": "FX",
+   "slug": "fx",
+   "is": "a small coding agent for the terminal"
+  },
+  {
+   "name": "fzf",
+   "slug": "fzf",
+   "is": "a fuzzy finder for the terminal"
+  },
+  {
    "name": "gCode",
    "slug": "gcode",
    "is": "a desktop app for coding agents"
   },
   {
+   "name": "GEOS",
+   "slug": "geos",
+   "is": "a C++ library for shapes on a map"
+  },
+  {
+   "name": "Gexi",
+   "slug": "gexi",
+   "is": "a terminal workspace for coding agents"
+  },
+  {
    "name": "gflow-rs",
    "slug": "gflow-rs",
    "is": "a command-line client for Google Flow"
+  },
+  {
+   "name": "Ghidra",
+   "slug": "ghidra",
+   "is": "a program for reverse engineering"
   },
   {
    "name": "GigaToken",
@@ -275,6 +1405,16 @@
    "name": "Git",
    "slug": "git",
    "is": "a version control system"
+  },
+  {
+   "name": "git-crypt",
+   "slug": "git-crypt",
+   "is": "a tool that encrypts chosen files in a Git repository"
+  },
+  {
+   "name": "git-filter-repo",
+   "slug": "git-filter-repo",
+   "is": "a tool for rewriting Git history"
   },
   {
    "name": "GitHub CLI",
@@ -292,9 +1432,24 @@
    "is": "a tool that finds secrets in Git repositories"
   },
   {
+   "name": "gleamunison",
+   "slug": "gleamunison",
+   "is": "a language runtime that stores code by its content"
+  },
+  {
    "name": "glibc",
    "slug": "glibc",
    "is": "the GNU C library"
+  },
+  {
+   "name": "glicko2",
+   "slug": "glicko2",
+   "is": "a Python library for Glicko-2 ratings of players"
+  },
+  {
+   "name": "Glitched Nova",
+   "slug": "glitched-nova",
+   "is": "a Mac app that runs coding agents side by side"
   },
   {
    "name": "GNOME Calculator",
@@ -307,9 +1462,19 @@
    "is": "the basic commands of a GNU system, such as cat and sort"
   },
   {
+   "name": "GNU Emacs",
+   "slug": "gnu-emacs",
+   "is": "a text editor that can be extended in Lisp"
+  },
+  {
    "name": "gocryptfs",
    "slug": "gocryptfs",
    "is": "an encrypted file system"
+  },
+  {
+   "name": "Google Code Search",
+   "slug": "google-code-search",
+   "is": "a tool that searches code with an index"
   },
   {
    "name": "Google Drive",
@@ -332,6 +1497,26 @@
    "is": "a WebGPU syntax lexer"
   },
   {
+   "name": "GPUI",
+   "slug": "gpui",
+   "is": "the interface library of the Zed editor"
+  },
+  {
+   "name": "Gradle",
+   "slug": "gradle",
+   "is": "a build tool for Java projects"
+  },
+  {
+   "name": "Granular Hunger",
+   "slug": "granular-hunger",
+   "is": "a Minecraft mod with a finer hunger bar"
+  },
+  {
+   "name": "Green Screen",
+   "slug": "green-screen",
+   "is": "a Minecraft mod of green screen blocks"
+  },
+  {
    "name": "grep",
    "slug": "grep",
    "is": "a command-line tool that searches text"
@@ -342,9 +1527,24 @@
    "is": "a command-line tool that makes JSON greppable"
   },
   {
+   "name": "Grove",
+   "slug": "grove",
+   "is": "a tool for Git worktrees across several repositories"
+  },
+  {
    "name": "gRPC",
    "slug": "grpc",
    "is": "a framework for remote calls"
+  },
+  {
+   "name": "Guarding",
+   "slug": "guarding",
+   "is": "a Minecraft mod for parrying with a shield"
+  },
+  {
+   "name": "GUI Time",
+   "slug": "gui-time",
+   "is": "a Minecraft mod that shows a clock on the screen"
   },
   {
    "name": "gzip",
@@ -352,9 +1552,19 @@
    "is": "a command-line tool that compresses files"
   },
   {
+   "name": "hadolint",
+   "slug": "hadolint",
+   "is": "a linter for Dockerfiles"
+  },
+  {
    "name": "HarfBuzz",
    "slug": "harfbuzz",
    "is": "a text shaping engine"
+  },
+  {
+   "name": "hashids (Python)",
+   "slug": "hashids-python",
+   "is": "a Python library for short text for database numbers"
   },
   {
    "name": "Haste",
@@ -362,9 +1572,29 @@
    "is": "a paste service, also known as hastebin"
   },
   {
+   "name": "haversine (Python)",
+   "slug": "haversine-python",
+   "is": "a Python library for the distance between two places on the globe"
+  },
+  {
    "name": "head",
    "slug": "head",
    "is": "a command-line tool that prints the first lines of a file"
+  },
+  {
+   "name": "Heartbond",
+   "slug": "heartbond",
+   "is": "a Minecraft mod for travel to whoever holds the other half of a heart"
+  },
+  {
+   "name": "Heaven Seven",
+   "slug": "heaven-seven",
+   "is": "a small demo program from 2000"
+  },
+  {
+   "name": "Heeler",
+   "slug": "heeler",
+   "is": "a time server written in Rust"
   },
   {
    "name": "Helix",
@@ -372,9 +1602,29 @@
    "is": "a modal terminal editor"
   },
   {
+   "name": "herdr",
+   "slug": "herdr",
+   "is": "a program that keeps terminals and coding agents running"
+  },
+  {
+   "name": "hexdump (Python)",
+   "slug": "hexdump-python",
+   "is": "a Python library for hex dumps with addresses and text, and back to bytes"
+  },
+  {
    "name": "hexyl",
    "slug": "hexyl",
    "is": "a hex viewer for the terminal"
+  },
+  {
+   "name": "High-Speed Rail",
+   "slug": "high-speed-rail",
+   "is": "a Minecraft mod for faster minecarts"
+  },
+  {
+   "name": "hilbertcurve",
+   "slug": "hilbertcurve",
+   "is": "a Python library for positions along a Hilbert curve, in any number of dimensions"
   },
   {
    "name": "HOMER",
@@ -382,9 +1632,84 @@
    "is": "a set of tools for analysing sequencing data"
   },
   {
+   "name": "Homing Ender Eye",
+   "slug": "homing-ender-eye",
+   "is": "a Minecraft mod that brings broken eyes of ender back"
+  },
+  {
+   "name": "hpack",
+   "slug": "hpack",
+   "is": "a Python library for compression of HTTP/2 headers"
+  },
+  {
+   "name": "hsluv (Python)",
+   "slug": "hsluv-python",
+   "is": "a Python library for colours with even lightness"
+  },
+  {
+   "name": "HT's TreeChop",
+   "slug": "hts-treechop",
+   "is": "a Minecraft mod for felling whole trees"
+  },
+  {
+   "name": "html2text",
+   "slug": "html2text",
+   "is": "a Python library that turns HTML into Markdown"
+  },
+  {
    "name": "htop",
    "slug": "htop",
    "is": "a process viewer for the terminal"
+  },
+  {
+   "name": "HTTPie",
+   "slug": "httpie",
+   "is": "a command-line HTTP client"
+  },
+  {
+   "name": "Hugging Face Tokenizers",
+   "slug": "hugging-face-tokenizers",
+   "is": "a library that splits text for language models"
+  },
+  {
+   "name": "humanfriendly",
+   "slug": "humanfriendly",
+   "is": "a Python library for file sizes and time spans that people can read"
+  },
+  {
+   "name": "humanize",
+   "slug": "humanize",
+   "is": "a Python library for numbers that people can read"
+  },
+  {
+   "name": "Husks Drop Sand",
+   "slug": "husks-drop-sand",
+   "is": "a Minecraft mod that makes husks drop sand"
+  },
+  {
+   "name": "HyperFrames",
+   "slug": "hyperframes",
+   "is": "a tool that turns HTML into videos"
+  },
+  {
+   "name": "hyphenate (Python)",
+   "slug": "hyphenate-python",
+   "is": "a Python library for hyphenation of English words"
+  },
+  {
+   "name": "I See What You Did There!",
+   "slug": "i-see-what-you-did-there",
+   "is": "a Minecraft mod that credits indirect kills to players"
+  },
+  {
+   "name": "Illager Invasion",
+   "slug": "illager-invasion",
+   "is": "a Minecraft mod that adds new illagers"
+  },
+  {
+   "name": "iLovePDF",
+   "slug": "ilovepdf",
+   "is": "a website with tools for PDF files"
   },
   {
    "name": "iMessage",
@@ -392,9 +1717,154 @@
    "is": "Apple's messaging app"
   },
   {
+   "name": "Improved Signs",
+   "slug": "improved-signs",
+   "is": "a Minecraft mod for signs that keep and copy their text"
+  },
+  {
+   "name": "Incantationem",
+   "slug": "incantationem",
+   "is": "a Minecraft mod of enchantments and curses"
+  },
+  {
+   "name": "Indra OCR",
+   "slug": "indra-ocr",
+   "is": "a program that reads text from pages"
+  },
+  {
+   "name": "Industrial Foregoing",
+   "slug": "industrial-foregoing",
+   "is": "a Minecraft mod of machines for farming and mobs"
+  },
+  {
+   "name": "Infinite Dragon Eggs",
+   "slug": "infinite-dragon-eggs",
+   "is": "a Minecraft mod that leaves an egg for every Ender Dragon"
+  },
+  {
+   "name": "inflect",
+   "slug": "inflect",
+   "is": "a Python library for numbers in words, plurals and ordinals"
+  },
+  {
+   "name": "inflection (Python)",
+   "slug": "inflection-python",
+   "is": "a Python library for plurals and CamelCase, as in Ruby on Rails"
+  },
+  {
+   "name": "Inmis",
+   "slug": "inmis",
+   "is": "a Minecraft mod of backpacks"
+  },
+  {
+   "name": "InstantJPDict",
+   "slug": "instantjpdict",
+   "is": "a pop-up Japanese dictionary"
+  },
+  {
    "name": "instantWM",
    "slug": "instantwm",
    "is": "a tiling window manager"
+  },
+  {
+   "name": "Integrated Dynamics",
+   "slug": "integrated-dynamics",
+   "is": "a Minecraft mod for automation with logic networks"
+  },
+  {
+   "name": "intelhex",
+   "slug": "intelhex",
+   "is": "a Python library for Intel HEX files for microcontrollers"
+  },
+  {
+   "name": "Internet Download Manager",
+   "slug": "internet-download-manager",
+   "is": "a download manager for Windows"
+  },
+  {
+   "name": "intervaltree",
+   "slug": "intervaltree",
+   "is": "a Python library for finding the intervals at a point or in a range"
+  },
+  {
+   "name": "Invoicely",
+   "slug": "invoicely",
+   "is": "an app for making invoices"
+  },
+  {
+   "name": "iroh",
+   "slug": "iroh",
+   "is": "a Rust library for direct connections between devices"
+  },
+  {
+   "name": "iso8601 (Python)",
+   "slug": "iso8601-python",
+   "is": "a Python library for reading ISO 8601 dates and times"
+  },
+  {
+   "name": "Item Signs",
+   "slug": "item-signs",
+   "is": "a Minecraft mod that shows items on signs"
+  },
+  {
+   "name": "J2ME-Loader",
+   "slug": "j2me-loader",
+   "is": "an Android app that runs old Java phone games"
+  },
+  {
+   "name": "jaconv",
+   "slug": "jaconv",
+   "is": "a Python library for Hiragana, katakana, half-width and full-width Japanese text"
+  },
+  {
+   "name": "jamo",
+   "slug": "jamo",
+   "is": "a Python library that splits Hangul syllables into letters"
+  },
+  {
+   "name": "jc",
+   "slug": "jc",
+   "is": "a command that turns the output of other commands into JSON"
+  },
+  {
+   "name": "jdatetime",
+   "slug": "jdatetime",
+   "is": "a Python library for Jalali (Persian) calendar dates"
+  },
+  {
+   "name": "jdcal",
+   "slug": "jdcal",
+   "is": "a Python library for Julian dates, as astronomers use them"
+  },
+  {
+   "name": "jellyfish",
+   "slug": "jellyfish",
+   "is": "a Python library for text distances and phonetic codes"
+  },
+  {
+   "name": "jenkspy",
+   "slug": "jenkspy",
+   "is": "a Python library for natural breaks, for example to colour a map"
+  },
+  {
+   "name": "jihchi/dify",
+   "slug": "jihchi-dify",
+   "is": "a command that compares two images pixel by pixel"
+  },
+  {
+   "name": "Jinja",
+   "slug": "jinja",
+   "is": "a template language for Python"
+  },
+  {
+   "name": "JiWER",
+   "slug": "jiwer",
+   "is": "a Python library that scores speech recognition"
+  },
+  {
+   "name": "jmespath.py",
+   "slug": "jmespath-py",
+   "is": "a Python library for querying JSON"
   },
   {
    "name": "JMeter",
@@ -402,9 +1872,44 @@
    "is": "Apache's load-testing tool"
   },
   {
+   "name": "jq",
+   "slug": "jq",
+   "is": "a command that queries JSON"
+  },
+  {
+   "name": "jscpd",
+   "slug": "jscpd",
+   "is": "a tool that finds copied code"
+  },
+  {
+   "name": "jsmin (Python)",
+   "slug": "jsmin-python",
+   "is": "a Python library for making JavaScript files smaller"
+  },
+  {
+   "name": "json5 (Python)",
+   "slug": "json5-python",
+   "is": "a Python library for reading JSON5, a looser form of JSON"
+  },
+  {
+   "name": "jsonpath-ng",
+   "slug": "jsonpath-ng",
+   "is": "a Python library for JSONPath queries"
+  },
+  {
    "name": "judgelint",
    "slug": "judgelint",
    "is": "a linter that asks AI models to judge code"
+  },
+  {
+   "name": "Jump Reset Indicator",
+   "slug": "jump-reset-indicator",
+   "is": "a Minecraft mod that rates the timing of a jump after a hit"
+  },
+  {
+   "name": "just",
+   "slug": "just",
+   "is": "a command runner for projects"
   },
   {
    "name": "Just Enough Items",
@@ -412,9 +1917,59 @@
    "is": "a Minecraft mod that shows items and recipes"
   },
   {
+   "name": "k9s",
+   "slug": "k9s",
+   "is": "a terminal interface for Kubernetes"
+  },
+  {
+   "name": "KaTeX",
+   "slug": "katex",
+   "is": "a JavaScript library that draws math"
+  },
+  {
+   "name": "kdtree (Python)",
+   "slug": "kdtree-python",
+   "is": "a Python library for finding the nearest points in space"
+  },
+  {
+   "name": "Keycloak",
+   "slug": "keycloak",
+   "is": "a server for sign-ins and user accounts"
+  },
+  {
+   "name": "KiCad",
+   "slug": "kicad",
+   "is": "a program for designing circuit boards"
+  },
+  {
+   "name": "KingKit",
+   "slug": "kingkit",
+   "is": "a Rust framework for desktop apps"
+  },
+  {
+   "name": "Kong Gateway",
+   "slug": "kong-gateway",
+   "is": "a gateway for APIs"
+  },
+  {
+   "name": "Kotlin compiler",
+   "slug": "kotlin-compiler",
+   "is": "the compiler of the Kotlin language"
+  },
+  {
    "name": "kube-rs",
    "slug": "kube-rs",
    "is": "a Rust client library for Kubernetes"
+  },
+  {
+   "name": "labrig",
+   "slug": "labrig",
+   "is": "a command that sets up iximiuz Labs playgrounds"
+  },
+  {
+   "name": "Ladybird",
+   "slug": "ladybird",
+   "is": "a web browser with an engine of its own"
   },
   {
    "name": "LangGraph",
@@ -422,14 +1977,64 @@
    "is": "a library for building AI agents as graphs"
   },
   {
+   "name": "Laravel",
+   "slug": "laravel",
+   "is": "a web framework for PHP"
+  },
+  {
    "name": "LaserIO",
    "slug": "laserio",
    "is": "a Minecraft mod that moves items by laser"
   },
   {
+   "name": "Lava Bucket Trash",
+   "slug": "lava-bucket-trash",
+   "is": "a Minecraft mod for throwing items away in a lava bucket"
+  },
+  {
+   "name": "Lava Turns Sand into Glass",
+   "slug": "lava-turns-sand-into-glass",
+   "is": "a Minecraft mod that turns sand beside lava into glass"
+  },
+  {
+   "name": "lazyjust",
+   "slug": "lazyjust",
+   "is": "a terminal interface for just"
+  },
+  {
+   "name": "Lean",
+   "slug": "lean",
+   "is": "a proof assistant and programming language"
+  },
+  {
+   "name": "Leech",
+   "slug": "leech",
+   "is": "a view of what fills a Windows disk"
+  },
+  {
    "name": "Lefthook",
    "slug": "lefthook",
    "is": "a Git hooks manager"
+  },
+  {
+   "name": "libjxl",
+   "slug": "libjxl",
+   "is": "a library for JPEG XL images"
+  },
+  {
+   "name": "libopus",
+   "slug": "libopus",
+   "is": "the library of the Opus audio format"
+  },
+  {
+   "name": "libphonenumber",
+   "slug": "libphonenumber",
+   "is": "Google's library for phone numbers"
+  },
+  {
+   "name": "librosa",
+   "slug": "librosa",
+   "is": "a Python library for analysing music and sound"
   },
   {
    "name": "libtorrent",
@@ -442,14 +2047,29 @@
    "is": "the reference library of the Wayland display protocol"
   },
   {
+   "name": "libwebp",
+   "slug": "libwebp",
+   "is": "Google's library for WebP images"
+  },
+  {
    "name": "Lightweight Charts",
    "slug": "lightweight-charts",
    "is": "TradingView's library for financial charts"
   },
   {
+   "name": "LingQ",
+   "slug": "lingq",
+   "is": "an app for learning languages by reading"
+  },
+  {
    "name": "Lingua",
    "slug": "lingua",
    "is": "a library that detects the language of a text"
+  },
+  {
+   "name": "LiteLLM",
+   "slug": "litellm",
+   "is": "a gateway to many language models"
   },
   {
    "name": "llama-swap",
@@ -462,9 +2082,49 @@
    "is": "a program that runs AI models on your own computer"
   },
   {
+   "name": "loadbearer",
+   "slug": "loadbearer",
+   "is": "a tool that sends jobs to your own computers"
+  },
+  {
+   "name": "lofty-rs",
+   "slug": "lofty-rs",
+   "is": "a Rust library for the tags of audio files"
+  },
+  {
+   "name": "logfmt (Python)",
+   "slug": "logfmt-python",
+   "is": "a Python library for log lines of key=value pairs, read and written"
+  },
+  {
+   "name": "Logical Zoom",
+   "slug": "logical-zoom",
+   "is": "a Minecraft mod with a zoom key"
+  },
+  {
    "name": "loq",
    "slug": "loq",
    "is": "a command-line tool that limits how long files get"
+  },
+  {
+   "name": "Lovable",
+   "slug": "lovable",
+   "is": "a service that builds apps from a chat"
+  },
+  {
+   "name": "ls",
+   "slug": "ls",
+   "is": "the command that lists files"
+  },
+  {
+   "name": "lsd",
+   "slug": "lsd",
+   "is": "a colorful ls command"
+  },
+  {
+   "name": "lttb",
+   "slug": "lttb",
+   "is": "a Python library that thins out time series for charts"
   },
   {
    "name": "Lua",
@@ -477,9 +2137,44 @@
    "is": "Roblox's typed version of Lua"
   },
   {
+   "name": "luhn (Python)",
+   "slug": "luhn-python",
+   "is": "a Python library for Luhn check digits, as on bank cards"
+  },
+  {
    "name": "Lumen",
    "slug": "lumen",
    "is": "a JavaScript engine written in Rust"
+  },
+  {
+   "name": "Lune",
+   "slug": "lune",
+   "is": "a runtime for Luau scripts"
+  },
+  {
+   "name": "lychee",
+   "slug": "lychee",
+   "is": "a checker for broken links"
+  },
+  {
+   "name": "lzstring (Python)",
+   "slug": "lzstring-python",
+   "is": "a Python library that compresses text into text"
+  },
+  {
+   "name": "macscope",
+   "slug": "macscope",
+   "is": "a system monitor for the Mac"
+  },
+  {
+   "name": "Margin",
+   "slug": "margin",
+   "is": "a notes scratchpad for the Mac that does the math"
+  },
+  {
+   "name": "markdownlint",
+   "slug": "markdownlint",
+   "is": "a linter for Markdown files"
   },
   {
    "name": "MarkItDown",
@@ -487,9 +2182,49 @@
    "is": "Microsoft's tool that turns files into Markdown"
   },
   {
+   "name": "MarkupSafe",
+   "slug": "markupsafe",
+   "is": "a Python library for escaping text for HTML"
+  },
+  {
+   "name": "MCP memory server",
+   "slug": "mcp-memory-server",
+   "is": "an MCP server that keeps a knowledge graph"
+  },
+  {
+   "name": "MCP reference servers",
+   "slug": "mcp-reference-servers",
+   "is": "the example servers of the Model Context Protocol"
+  },
+  {
+   "name": "mcplock",
+   "slug": "mcplock",
+   "is": "a tool that locks the versions of MCP servers"
+  },
+  {
+   "name": "MCSkin3D",
+   "slug": "mcskin3d",
+   "is": "an editor for Minecraft skins"
+  },
+  {
+   "name": "mdeditor-rs",
+   "slug": "mdeditor-rs",
+   "is": "a Markdown viewer and editor"
+  },
+  {
+   "name": "mdns-sd",
+   "slug": "mdns-sd",
+   "is": "a Rust library for finding services on the local network"
+  },
+  {
    "name": "mdoctor",
    "slug": "mdoctor",
    "is": "a health check and cleanup tool for macOS and Linux"
+  },
+  {
+   "name": "Meilisearch",
+   "slug": "meilisearch",
+   "is": "a search engine for apps and websites"
   },
   {
    "name": "Mekanism",
@@ -497,9 +2232,54 @@
    "is": "a Minecraft mod of machines and energy"
   },
   {
+   "name": "mercantile",
+   "slug": "mercantile",
+   "is": "a Python library for web map tiles"
+  },
+  {
+   "name": "merger",
+   "slug": "merger",
+   "is": "a command that mixes the lines of text files"
+  },
+  {
+   "name": "Mermaid CLI",
+   "slug": "mermaid-cli",
+   "is": "a command that draws Mermaid diagrams"
+  },
+  {
    "name": "Mesa",
    "slug": "mesa",
    "is": "a collection of open-source graphics drivers"
+  },
+  {
+   "name": "meshoptimizer",
+   "slug": "meshoptimizer",
+   "is": "a library that makes 3D meshes faster to draw"
+  },
+  {
+   "name": "Metaphone (Python)",
+   "slug": "metaphone-python",
+   "is": "a Python library for codes that match words that sound alike"
+  },
+  {
+   "name": "mgitstatus",
+   "slug": "mgitstatus",
+   "is": "a command that shows the state of many Git repositories"
+  },
+  {
+   "name": "Millet Delight",
+   "slug": "millet-delight",
+   "is": "a Minecraft mod that adds millet to Farmer's Delight"
+  },
+  {
+   "name": "mimetype",
+   "slug": "mimetype",
+   "is": "a Go library that tells a file's type from its content"
+  },
+  {
+   "name": "minbpe",
+   "slug": "minbpe",
+   "is": "a small byte-pair encoding tokenizer"
   },
   {
    "name": "Minecraft",
@@ -512,14 +2292,109 @@
    "is": "the program that hosts Minecraft worlds for several players"
   },
   {
+   "name": "MirrorCam",
+   "slug": "mirrorcam",
+   "is": "a camera window without borders"
+  },
+  {
+   "name": "mistune",
+   "slug": "mistune",
+   "is": "a Markdown parser for Python"
+  },
+  {
+   "name": "Mob Capturing Tool",
+   "slug": "mob-capturing-tool",
+   "is": "a Minecraft mod for picking up and moving mobs"
+  },
+  {
+   "name": "MobBossBars",
+   "slug": "mobbossbars",
+   "is": "a Minecraft mod that gives chosen mobs a boss bar"
+  },
+  {
+   "name": "Mod Menu",
+   "slug": "mod-menu",
+   "is": "a Minecraft mod that lists the installed mods"
+  },
+  {
+   "name": "model2vec-rs",
+   "slug": "model2vec-rs",
+   "is": "a Rust library for fast text embeddings"
+  },
+  {
    "name": "MongoDB",
    "slug": "mongodb",
    "is": "a document database"
   },
   {
+   "name": "Monita",
+   "slug": "monita",
+   "is": "a self-hosted uptime monitor"
+  },
+  {
+   "name": "Moonlight",
+   "slug": "moonlight",
+   "is": "a client for streaming games from your PC"
+  },
+  {
+   "name": "Motrix",
+   "slug": "motrix",
+   "is": "a download manager for the desktop"
+  },
+  {
+   "name": "Mouse Tweaks",
+   "slug": "mouse-tweaks",
+   "is": "a Minecraft mod that improves inventory dragging"
+  },
+  {
+   "name": "ms",
+   "slug": "ms",
+   "is": "a JavaScript library that turns time text into milliseconds"
+  },
+  {
+   "name": "munkres",
+   "slug": "munkres",
+   "is": "a Python library that assigns workers to jobs at the lowest cost"
+  },
+  {
+   "name": "MuseScore",
+   "slug": "musescore",
+   "is": "a program for writing sheet music"
+  },
+  {
+   "name": "Music Control",
+   "slug": "music-control",
+   "is": "a Minecraft mod for controlling the game's music"
+  },
+  {
    "name": "music-metadata",
    "slug": "music-metadata",
    "is": "a JavaScript library that reads the tags of audio files"
+  },
+  {
+   "name": "music-yoinker",
+   "slug": "music-yoinker",
+   "is": "a program that downloads music"
+  },
+  {
+   "name": "mvutensils",
+   "slug": "mvutensils",
+   "is": "a set of motion filters for VapourSynth"
+  },
+  {
+   "name": "Mycelium Engine",
+   "slug": "mycelium-engine",
+   "is": "a game engine for coding agents"
+  },
+  {
+   "name": "Mystical Agriculture",
+   "slug": "mystical-agriculture",
+   "is": "a Minecraft mod for growing resources as crops"
+  },
+  {
+   "name": "n8n Werk",
+   "slug": "n8n-werk",
+   "is": "a workspace for AI agents"
   },
   {
    "name": "nanoGPT",
@@ -532,14 +2407,84 @@
    "is": "a messaging system"
   },
   {
+   "name": "natsort",
+   "slug": "natsort",
+   "is": "a Python library for natural sort order, with a2 before a10"
+  },
+  {
+   "name": "nattop",
+   "slug": "nattop",
+   "is": "a process and system monitor for the terminal"
+  },
+  {
+   "name": "NetHack",
+   "slug": "nethack",
+   "is": "a dungeon game for the terminal"
+  },
+  {
+   "name": "New API",
+   "slug": "new-api",
+   "is": "a gateway to many AI services"
+  },
+  {
    "name": "Nix",
    "slug": "nix",
    "is": "a package manager with repeatable builds"
   },
   {
+   "name": "No Spawner",
+   "slug": "no-spawner",
+   "is": "a Minecraft mod that stops monster spawners"
+  },
+  {
+   "name": "nodemon",
+   "slug": "nodemon",
+   "is": "a command that restarts a program when its files change"
+  },
+  {
+   "name": "noise (Python)",
+   "slug": "noise-python",
+   "is": "a Python library for Perlin and simplex noise"
+  },
+  {
+   "name": "nolds",
+   "slug": "nolds",
+   "is": "a Python library for measures of time series such as entropy"
+  },
+  {
    "name": "Noodle",
    "slug": "noodle",
    "is": "a terminal client for Moodle"
+  },
+  {
+   "name": "noray",
+   "slug": "noray",
+   "is": "a connection server for games made with Godot"
+  },
+  {
+   "name": "Notion",
+   "slug": "notion",
+   "is": "a workspace for notes and documents"
+  },
+  {
+   "name": "npkill",
+   "slug": "npkill",
+   "is": "a command that finds and deletes node_modules folders"
+  },
+  {
+   "name": "npm",
+   "slug": "npm",
+   "is": "the package manager of Node.js"
+  },
+  {
+   "name": "num2words",
+   "slug": "num2words",
+   "is": "a Python library for numbers written as words"
+  },
+  {
+   "name": "Nuthatch",
+   "slug": "nuthatch",
+   "is": "a local indexer for Ethereum chains"
   },
   {
    "name": "OBS Studio",
@@ -562,9 +2507,124 @@
    "is": "a terminal coding agent"
   },
   {
+   "name": "Olaf",
+   "slug": "olaf",
+   "is": "an audio fingerprinting program"
+  },
+  {
+   "name": "Omactivity",
+   "slug": "omactivity",
+   "is": "a task manager for Omarchy"
+  },
+  {
+   "name": "omarchy-wizard-rs",
+   "slug": "omarchy-wizard-rs",
+   "is": "the questions of the Omarchy installer"
+  },
+  {
+   "name": "oMLX",
+   "slug": "omlx",
+   "is": "a server that runs AI models on a Mac"
+  },
+  {
+   "name": "omp-orch",
+   "slug": "omp-orch",
+   "is": "a command that runs several Oh My Pi agents"
+  },
+  {
+   "name": "OneShell",
+   "slug": "oneshell",
+   "is": "a shell that runs POSIX, Bash and Zsh scripts"
+  },
+  {
+   "name": "open-fpl-solver",
+   "slug": "open-fpl-solver",
+   "is": "a planner for Fantasy Premier League"
+  },
+  {
+   "name": "OpenCV",
+   "slug": "opencv",
+   "is": "a library for computer vision"
+  },
+  {
+   "name": "OpenEvolve",
+   "slug": "openevolve",
+   "is": "a tool that improves code by evolution with language models"
+  },
+  {
+   "name": "OpenFOAM",
+   "slug": "openfoam",
+   "is": "a set of programs that simulate fluids"
+  },
+  {
+   "name": "openhop",
+   "slug": "openhop",
+   "is": "a proxy"
+  },
+  {
+   "name": "openlocationcode",
+   "slug": "openlocationcode",
+   "is": "a Python library for plus codes, Google's codes for places"
+  },
+  {
+   "name": "OpenScreen",
+   "slug": "openscreen",
+   "is": "a screen recorder for product demos"
+  },
+  {
+   "name": "opensimplex (Python)",
+   "slug": "opensimplex-python",
+   "is": "a Python library for smooth noise for terrain and textures"
+  },
+  {
+   "name": "OpenStarbound",
+   "slug": "openstarbound",
+   "is": "an open version of the game Starbound's engine"
+  },
+  {
+   "name": "OpenTelemetry Collector",
+   "slug": "opentelemetry-collector",
+   "is": "a service that collects and forwards telemetry"
+  },
+  {
+   "name": "OpenTTD",
+   "slug": "openttd",
+   "is": "a transport business game"
+  },
+  {
+   "name": "OpenUI",
+   "slug": "openui",
+   "is": "a set of interface components for AI apps"
+  },
+  {
+   "name": "Optimal Eat",
+   "slug": "optimal-eat",
+   "is": "a Minecraft mod that eats one food per key press"
+  },
+  {
+   "name": "OptMem",
+   "slug": "optmem",
+   "is": "a memory for AI agents that only grows"
+  },
+  {
+   "name": "OrbStack",
+   "slug": "orbstack",
+   "is": "a Mac app that runs containers and Linux machines"
+  },
+  {
+   "name": "OrcaSlicer",
+   "slug": "orcaslicer",
+   "is": "a program that prepares models for 3D printing"
+  },
+  {
    "name": "Oxc Resolver",
    "slug": "oxc-resolver",
    "is": "a library that finds JavaScript modules"
+  },
+  {
+   "name": "packaging (Python)",
+   "slug": "packaging-python",
+   "is": "a Python library for package versions and names"
   },
   {
    "name": "Pandoc",
@@ -577,9 +2637,59 @@
    "is": "a build system"
   },
   {
+   "name": "parallel-disk-usage",
+   "slug": "parallel-disk-usage",
+   "is": "a command that shows what fills a disk"
+  },
+  {
+   "name": "Particle Rain",
+   "slug": "particle-rain",
+   "is": "a Minecraft mod that draws weather with particles"
+  },
+  {
+   "name": "Passive Mobs",
+   "slug": "passive-mobs",
+   "is": "a Minecraft mod that keeps mobs from attacking"
+  },
+  {
+   "name": "pathfinding (Python)",
+   "slug": "pathfinding-python",
+   "is": "a Python library for shortest paths on a grid, for example in games"
+  },
+  {
+   "name": "pathspec",
+   "slug": "pathspec",
+   "is": "a Python library that matches paths with .gitignore patterns"
+  },
+  {
    "name": "pdf-inspector",
    "slug": "pdf-inspector",
    "is": "Firecrawl's PDF reader"
+  },
+  {
+   "name": "Perfect Accuracy",
+   "slug": "perfect-accuracy",
+   "is": "a Minecraft mod that makes projectiles fly straight"
+  },
+  {
+   "name": "Pet Frogs and More",
+   "slug": "pet-frogs-and-more",
+   "is": "a Minecraft mod for petting animals"
+  },
+  {
+   "name": "Pet Owner",
+   "slug": "pet-owner",
+   "is": "a Minecraft mod that shows who owns a pet"
+  },
+  {
+   "name": "phonenumbers",
+   "slug": "phonenumbers",
+   "is": "a Python library for phone numbers"
+  },
+  {
+   "name": "PhotoCraft",
+   "slug": "photocraft",
+   "is": "an image editor written in Rust"
   },
   {
    "name": "PHP",
@@ -597,9 +2707,24 @@
    "is": "a terminal coding agent"
   },
   {
+   "name": "Pi Roam",
+   "slug": "pi-roam",
+   "is": "a web page for running coding agents on your computers"
+  },
+  {
+   "name": "picom",
+   "slug": "picom",
+   "is": "a window compositor for X11"
+  },
+  {
    "name": "PINTS",
    "slug": "pints",
    "is": "a tool that finds peaks in sequencing data"
+  },
+  {
+   "name": "Pion WebRTC",
+   "slug": "pion-webrtc",
+   "is": "a Go library for WebRTC"
   },
   {
    "name": "pip",
@@ -607,9 +2732,49 @@
    "is": "Python's package installer"
   },
   {
+   "name": "pipx",
+   "slug": "pipx",
+   "is": "a command that installs Python programs"
+  },
+  {
+   "name": "pixelmatch",
+   "slug": "pixelmatch",
+   "is": "a library that compares two screenshots"
+  },
+  {
+   "name": "PlayerLadder",
+   "slug": "playerladder",
+   "is": "a Minecraft mod for sitting on other players' heads"
+  },
+  {
+   "name": "Playwright",
+   "slug": "playwright",
+   "is": "a tool that tests web pages in real browsers"
+  },
+  {
    "name": "Pocket voice recorder",
    "slug": "pocket-voice-recorder",
    "is": "a voice recording tool written in Rust"
+  },
+  {
+   "name": "Pockets",
+   "slug": "pockets",
+   "is": "a Minecraft mod that gives leather pants pockets"
+  },
+  {
+   "name": "polyline (Python)",
+   "slug": "polyline-python",
+   "is": "a Python library for Google's compact text for a route"
+  },
+  {
+   "name": "Polymarket SDK",
+   "slug": "polymarket-sdk",
+   "is": "a library for the Polymarket prediction market"
+  },
+  {
+   "name": "Pomotroid",
+   "slug": "pomotroid",
+   "is": "a Pomodoro timer for the desktop"
   },
   {
    "name": "Pong",
@@ -617,9 +2782,119 @@
    "is": "a table tennis video game from 1972"
   },
   {
+   "name": "Postman",
+   "slug": "postman",
+   "is": "an app for testing APIs"
+  },
+  {
+   "name": "Potion Bar",
+   "slug": "potion-bar",
+   "is": "a Minecraft mod that shows status effects as bars"
+  },
+  {
+   "name": "Potion Cauldron",
+   "slug": "potion-cauldron",
+   "is": "a Minecraft mod for keeping potions in cauldrons"
+  },
+  {
+   "name": "PowerToys",
+   "slug": "powertoys",
+   "is": "a set of Microsoft tools for Windows"
+  },
+  {
+   "name": "ppdeep",
+   "slug": "ppdeep",
+   "is": "a Python library for fuzzy hashes that show how alike two files are"
+  },
+  {
+   "name": "pre-commit",
+   "slug": "pre-commit",
+   "is": "a manager for Git hooks"
+  },
+  {
+   "name": "ProjectE",
+   "slug": "projecte",
+   "is": "a Minecraft mod for turning items into other items by their value"
+  },
+  {
    "name": "ps",
    "slug": "ps",
    "is": "a command-line tool that lists processes"
+  },
+  {
+   "name": "Psychoscript",
+   "slug": "psychoscript",
+   "is": "a JavaScript engine"
+  },
+  {
+   "name": "py3dbp",
+   "slug": "py3dbp",
+   "is": "a Python library for packing boxes into bins in three dimensions"
+  },
+  {
+   "name": "pyaes",
+   "slug": "pyaes",
+   "is": "a Python library for AES encryption without other packages"
+  },
+  {
+   "name": "pyDes",
+   "slug": "pydes",
+   "is": "a Python library for the old ciphers DES and Triple DES"
+  },
+  {
+   "name": "pygeohash",
+   "slug": "pygeohash",
+   "is": "a Python library for geohashes, short codes for places"
+  },
+  {
+   "name": "pyjarowinkler",
+   "slug": "pyjarowinkler",
+   "is": "a Python library for Jaro and Jaro-Winkler similarity of two texts"
+  },
+  {
+   "name": "pymannkendall",
+   "slug": "pymannkendall",
+   "is": "a Python library that tests time series for a trend"
+  },
+  {
+   "name": "pymorton",
+   "slug": "pymorton",
+   "is": "a Python library for Morton codes (Z-order curve) for integers and coordinates"
+  },
+  {
+   "name": "pynmea2",
+   "slug": "pynmea2",
+   "is": "a Python library for reading GPS receivers (NMEA 0183)"
+  },
+  {
+   "name": "pypdf",
+   "slug": "pypdf",
+   "is": "a Python library for PDF files"
+  },
+  {
+   "name": "pyphen",
+   "slug": "pyphen",
+   "is": "a Python library for hyphenation"
+  },
+  {
+   "name": "pyphonetics",
+   "slug": "pyphonetics",
+   "is": "a Python library for Soundex and other codes for words that sound alike"
+  },
+  {
+   "name": "pypng",
+   "slug": "pypng",
+   "is": "a Python library for reading PNG files without Pillow"
+  },
+  {
+   "name": "pyquaternion",
+   "slug": "pyquaternion",
+   "is": "a Python library for rotations in space with quaternions"
+  },
+  {
+   "name": "pyscrypt",
+   "slug": "pyscrypt",
+   "is": "a Python library for scrypt, which turns a password into a key"
   },
   {
    "name": "pysheds",
@@ -627,14 +2902,129 @@
    "is": "a Python library for watersheds"
   },
   {
+   "name": "pyt3client",
+   "slug": "pyt3client",
+   "is": "a Python client for T3 Code"
+  },
+  {
+   "name": "pyteomics",
+   "slug": "pyteomics",
+   "is": "a Python library for peptide masses"
+  },
+  {
+   "name": "python-barcode",
+   "slug": "python-barcode",
+   "is": "a Python library for barcodes"
+  },
+  {
+   "name": "python-docx",
+   "slug": "python-docx",
+   "is": "a Python library for Word documents"
+  },
+  {
+   "name": "python-mimeparse",
+   "slug": "python-mimeparse",
+   "is": "a Python library for HTTP Accept headers"
+  },
+  {
+   "name": "python-slugify",
+   "slug": "python-slugify",
+   "is": "a Python library that turns text into slugs"
+  },
+  {
+   "name": "python-ulid",
+   "slug": "python-ulid",
+   "is": "a Python library for sortable unique identifiers (ULID)"
+  },
+  {
+   "name": "pytimeparse",
+   "slug": "pytimeparse",
+   "is": "a Python library that reads lengths of time such as 1h 32m"
+  },
+  {
+   "name": "PyTorch",
+   "slug": "pytorch",
+   "is": "a library for training neural networks"
+  },
+  {
+   "name": "qdx",
+   "slug": "qdx",
+   "is": "a client for many kinds of databases"
+  },
+  {
    "name": "qmd",
    "slug": "qmd",
    "is": "a search engine for your own notes"
   },
   {
+   "name": "qr-sampler",
+   "slug": "qr-sampler",
+   "is": "a token sampler that uses quantum random numbers"
+  },
+  {
+   "name": "qrcode (Python)",
+   "slug": "qrcode-python",
+   "is": "a Python library for QR codes"
+  },
+  {
+   "name": "Quake",
+   "slug": "quake",
+   "is": "a first-person shooter from 1996"
+  },
+  {
+   "name": "Quake III Arena",
+   "slug": "quake-iii-arena",
+   "is": "a first-person shooter from 1999"
+  },
+  {
+   "name": "QUANT",
+   "slug": "quant",
+   "is": "a set of small tools in the Windows tray"
+  },
+  {
+   "name": "QuickJS",
+   "slug": "quickjs",
+   "is": "a small JavaScript engine"
+  },
+  {
+   "name": "Quicksort (Minecraft mod)",
+   "slug": "quicksort-minecraft-mod",
+   "is": "a Minecraft mod that sorts items into nearby chests"
+  },
+  {
+   "name": "Quiver",
+   "slug": "quiver",
+   "is": "a notebook app for programmers"
+  },
+  {
+   "name": "Quiver (Minecraft mod)",
+   "slug": "quiver-minecraft-mod",
+   "is": "a Minecraft mod with a quiver for arrows"
+  },
+  {
+   "name": "Rain Should Extinguish Campfires",
+   "slug": "rain-should-extinguish-campfires",
+   "is": "a Minecraft mod that lets rain put campfires out"
+  },
+  {
+   "name": "Ramel",
+   "slug": "ramel",
+   "is": "a Minecraft mod that lets a dashing camel ram things"
+  },
+  {
+   "name": "ranger",
+   "slug": "ranger",
+   "is": "a file manager for the terminal"
+  },
+  {
    "name": "Ratatui",
    "slug": "ratatui",
    "is": "a Rust library for terminal interfaces"
+  },
+  {
+   "name": "rattle-tls",
+   "slug": "rattle-tls",
+   "is": "a TLS library written in Rattle"
   },
   {
    "name": "Raycast",
@@ -647,9 +3037,29 @@
    "is": "a library for making games"
   },
   {
+   "name": "rdp (Python)",
+   "slug": "rdp-python",
+   "is": "a Python library that draws the same line with fewer points"
+  },
+  {
    "name": "React Compiler",
    "slug": "react-compiler",
    "is": "a compiler that makes React apps faster"
+  },
+  {
+   "name": "react-icons",
+   "slug": "react-icons",
+   "is": "a set of icons for React"
+  },
+  {
+   "name": "Recast Navigation",
+   "slug": "recast-navigation",
+   "is": "a library that finds paths for game characters"
+  },
+  {
+   "name": "rectpack",
+   "slug": "rectpack",
+   "is": "a Python library that packs rectangles into larger ones"
   },
   {
    "name": "red",
@@ -672,6 +3082,16 @@
    "is": "a tool that publishes Rust packages from a pull request"
   },
   {
+   "name": "relembra",
+   "slug": "relembra",
+   "is": "a memory for AI agents"
+  },
+  {
+   "name": "reliquary-archiver",
+   "slug": "reliquary-archiver",
+   "is": "a tool that exports a player's relics from Honkai: Star Rail"
+  },
+  {
    "name": "Remix",
    "slug": "remix",
    "is": "a web framework"
@@ -682,9 +3102,24 @@
    "is": "a tool for making videos with React"
   },
   {
+   "name": "Repomix",
+   "slug": "repomix",
+   "is": "a command that packs a repository into one file for AI"
+  },
+  {
    "name": "RepoPrompt CE",
    "slug": "repoprompt-ce",
    "is": "a tool that prepares code for AI models"
+  },
+  {
+   "name": "RFTools Builder",
+   "slug": "rftools-builder",
+   "is": "a Minecraft mod with machines that build and mine"
+  },
+  {
+   "name": "Right Click Harvest",
+   "slug": "right-click-harvest",
+   "is": "a Minecraft mod for harvesting crops with a right click"
   },
   {
    "name": "rloc",
@@ -692,9 +3127,49 @@
    "is": "a tool that counts lines of code"
   },
   {
+   "name": "rofi-monitor-selector",
+   "slug": "rofi-monitor-selector",
+   "is": "a script that sets up several monitors"
+  },
+  {
+   "name": "roman (Python)",
+   "slug": "roman-python",
+   "is": "a Python library for Roman numerals"
+  },
+  {
+   "name": "RS-SDK",
+   "slug": "rs-sdk",
+   "is": "a kit for bots in a RuneScape-style game"
+  },
+  {
    "name": "rsusage",
    "slug": "rsusage",
    "is": "a tool that reports what coding agents cost"
+  },
+  {
+   "name": "rsync",
+   "slug": "rsync",
+   "is": "a program that copies files between computers"
+  },
+  {
+   "name": "Ruby on Rails",
+   "slug": "ruby-on-rails",
+   "is": "a web framework for Ruby"
+  },
+  {
+   "name": "Rune-Kit",
+   "slug": "rune-kit",
+   "is": "the component library of the Rune interface toolkit"
+  },
+  {
+   "name": "runstats",
+   "slug": "runstats",
+   "is": "a Python library for statistics of a stream of numbers"
+  },
+  {
+   "name": "RustBase",
+   "slug": "rustbase",
+   "is": "a backend on PostgreSQL with sign-ins and storage"
   },
   {
    "name": "rustcalc3",
@@ -707,9 +3182,94 @@
    "is": "a set of small exercises for learning Rust"
   },
   {
+   "name": "Rusty Kaspa",
+   "slug": "rusty-kaspa",
+   "is": "a Kaspa node written in Rust"
+  },
+  {
+   "name": "Rusty Teams",
+   "slug": "rusty-teams",
+   "is": "a Microsoft Teams client written in Rust"
+  },
+  {
+   "name": "sacreBLEU",
+   "slug": "sacrebleu",
+   "is": "a scorer for machine translation"
+  },
+  {
+   "name": "Safe Crystals",
+   "slug": "safe-crystals",
+   "is": "a Minecraft mod that stops misclicks with end crystals"
+  },
+  {
    "name": "safe_links",
    "slug": "safe-links",
    "is": "a tool that decodes Microsoft Safe Links addresses"
+  },
+  {
+   "name": "Sage Brush",
+   "slug": "sage-brush",
+   "is": "a Minecraft mod for brushing mobs"
+  },
+  {
+   "name": "SAHI",
+   "slug": "sahi",
+   "is": "a Python library that finds small objects in large pictures"
+  },
+  {
+   "name": "sap",
+   "slug": "sap",
+   "is": "a tool for instant copies of Git worktrees"
+  },
+  {
+   "name": "Saturated Eating",
+   "slug": "saturated-eating",
+   "is": "a Minecraft mod for eating until saturation is full"
+  },
+  {
+   "name": "say",
+   "slug": "say",
+   "is": "the macOS command that speaks text"
+  },
+  {
+   "name": "sbar",
+   "slug": "sbar",
+   "is": "a status bar for the Mac"
+  },
+  {
+   "name": "sborders",
+   "slug": "sborders",
+   "is": "a daemon that draws borders around Mac windows"
+  },
+  {
+   "name": "scikit-learn",
+   "slug": "scikit-learn",
+   "is": "a Python library for machine learning"
+  },
+  {
+   "name": "SciPy",
+   "slug": "scipy",
+   "is": "a Python library for scientific computing"
+  },
+  {
+   "name": "Screen Studio",
+   "slug": "screen-studio",
+   "is": "a screen recorder for the Mac"
+  },
+  {
+   "name": "Sculta",
+   "slug": "sculta",
+   "is": "a tool that turns scripts into 3D models"
+  },
+  {
+   "name": "Search Browser",
+   "slug": "search-browser",
+   "is": "a web browser for the Mac"
+  },
+  {
+   "name": "SearXNG",
+   "slug": "searxng",
+   "is": "a search engine that asks many others"
   },
   {
    "name": "sed",
@@ -717,9 +3277,44 @@
    "is": "a command-line tool that edits streams of text"
   },
   {
+   "name": "self_update",
+   "slug": "self-update",
+   "is": "a Rust library for programs that update themselves"
+  },
+  {
+   "name": "semver (Python)",
+   "slug": "semver-python",
+   "is": "a Python library for semantic version numbers"
+  },
+  {
+   "name": "Server Expansion",
+   "slug": "server-expansion",
+   "is": "a Minecraft mod that clears dropped items on a timer"
+  },
+  {
+   "name": "SessionTree",
+   "slug": "sessiontree",
+   "is": "an app that shows coding agent sessions as a tree"
+  },
+  {
+   "name": "SGL",
+   "slug": "sgl",
+   "is": "a set of libraries for making games in Rust"
+  },
+  {
+   "name": "shadcn/ui",
+   "slug": "shadcn-ui",
+   "is": "a set of interface components for React"
+  },
+  {
    "name": "ShareX",
    "slug": "sharex",
    "is": "a screenshot tool for Windows"
+  },
+  {
+   "name": "ShellCheck",
+   "slug": "shellcheck",
+   "is": "a linter for shell scripts"
   },
   {
    "name": "Sherlock",
@@ -727,9 +3322,54 @@
    "is": "a tool that looks up usernames on social networks"
   },
   {
+   "name": "shortuuid",
+   "slug": "shortuuid",
+   "is": "a Python library for short, readable UUIDs"
+  },
+  {
+   "name": "Shulker Box Tooltip",
+   "slug": "shulker-box-tooltip",
+   "is": "a Minecraft mod that previews what is in a shulker box"
+  },
+  {
    "name": "SignalR",
    "slug": "signalr",
    "is": "Microsoft's library for real-time web apps"
+  },
+  {
+   "name": "Silero VAD",
+   "slug": "silero-vad",
+   "is": "a model that detects speech in audio"
+  },
+  {
+   "name": "simhash (Python)",
+   "slug": "simhash-python",
+   "is": "a Python library that finds texts that are nearly the same"
+  },
+  {
+   "name": "similaritymeasures",
+   "slug": "similaritymeasures",
+   "is": "a Python library that measures how alike two curves are"
+  },
+  {
+   "name": "Simple Copy",
+   "slug": "simple-copy",
+   "is": "a Minecraft mod for copying enchanted books in an anvil"
+  },
+  {
+   "name": "SimpleDB",
+   "slug": "simpledb",
+   "is": "a small database for teaching"
+  },
+  {
+   "name": "simpleluckyblock",
+   "slug": "simpleluckyblock",
+   "is": "a Minecraft mod with a lucky block"
+  },
+  {
+   "name": "Skate",
+   "slug": "skate",
+   "is": "a personal key-value store for the terminal"
   },
   {
    "name": "skbd",
@@ -737,14 +3377,59 @@
    "is": "a keyboard shortcut daemon for macOS"
   },
   {
+   "name": "Skills CLI",
+   "slug": "skills-cli",
+   "is": "a command that installs skills for coding agents"
+  },
+  {
+   "name": "Small Items Mod",
+   "slug": "small-items-mod",
+   "is": "a Minecraft mod that resizes the item in your hand"
+  },
+  {
+   "name": "Smart Villagers Follow Emeralds",
+   "slug": "smart-villagers-follow-emeralds",
+   "is": "a Minecraft mod that makes villagers follow emeralds"
+  },
+  {
+   "name": "smartypants",
+   "slug": "smartypants",
+   "is": "a Python library for curly quotes and dashes in HTML"
+  },
+  {
    "name": "Smithay",
    "slug": "smithay",
    "is": "a Rust library for Wayland compositors"
   },
   {
-   "name": "Smithers",
-   "slug": "smithers",
-   "is": "a tool that runs workflows of AI agents"
+   "name": "Smooth",
+   "slug": "smooth",
+   "is": "a replacement for the Windows taskbar"
+  },
+  {
+   "name": "Snowball and Egg Knockback",
+   "slug": "snowball-and-egg-knockback",
+   "is": "a Minecraft mod that lets snowballs and eggs push players"
+  },
+  {
+   "name": "snowballstemmer",
+   "slug": "snowballstemmer",
+   "is": "a Python library for word stems for search"
+  },
+  {
+   "name": "Solid",
+   "slug": "solid",
+   "is": "a JavaScript library for user interfaces"
+  },
+  {
+   "name": "SolidCraft",
+   "slug": "solidcraft",
+   "is": "a program for 3D design of parts"
+  },
+  {
+   "name": "Sonarr",
+   "slug": "sonarr",
+   "is": "a program that finds and sorts TV series"
   },
   {
    "name": "Soong",
@@ -757,14 +3442,114 @@
    "is": "a command-line tool that sorts lines"
   },
   {
+   "name": "Spaceman",
+   "slug": "spaceman",
+   "is": "a tiling window manager for the Mac"
+  },
+  {
+   "name": "Sparkle",
+   "slug": "sparkle",
+   "is": "an update framework for Mac apps"
+  },
+  {
+   "name": "Spartan Shields",
+   "slug": "spartan-shields",
+   "is": "a Minecraft mod of shields in many materials"
+  },
+  {
+   "name": "Speed FOV Limiter",
+   "slug": "speed-fov-limiter",
+   "is": "a Minecraft mod that limits how speed changes the field of view"
+  },
+  {
+   "name": "speedwidget",
+   "slug": "speedwidget",
+   "is": "a network monitor for the Mac's menu bar"
+  },
+  {
+   "name": "spent",
+   "slug": "spent",
+   "is": "a tool that sends each API write at most once"
+  },
+  {
+   "name": "Spotify",
+   "slug": "spotify",
+   "is": "a music streaming app"
+  },
+  {
+   "name": "sqids (Python)",
+   "slug": "sqids-python",
+   "is": "a Python library for short text for numbers, the successor of Hashids"
+  },
+  {
+   "name": "SquirrelDisk",
+   "slug": "squirreldisk",
+   "is": "a program that shows what fills a disk"
+  },
+  {
+   "name": "srt (Python)",
+   "slug": "srt-python",
+   "is": "a Python library for SRT subtitles: read, sort and write"
+  },
+  {
    "name": "srtla_send",
    "slug": "srtla-send",
    "is": "a sender that bonds network connections for live video"
   },
   {
+   "name": "stags",
+   "slug": "stags",
+   "is": "a daemon that tags windows on a Mac"
+  },
+  {
+   "name": "Starship",
+   "slug": "starship",
+   "is": "a prompt for any shell"
+  },
+  {
+   "name": "Steam",
+   "slug": "steam",
+   "is": "a store and launcher for games"
+  },
+  {
+   "name": "Steam Remote Play",
+   "slug": "steam-remote-play",
+   "is": "Steam's way to play games from another computer"
+  },
+  {
+   "name": "Stitched Snow",
+   "slug": "stitched-snow",
+   "is": "a Minecraft mod that piles snow up in layers"
+  },
+  {
+   "name": "Stonecutter Damage",
+   "slug": "stonecutter-damage",
+   "is": "a Minecraft mod that makes stonecutters hurt"
+  },
+  {
+   "name": "Strata",
+   "slug": "strata",
+   "is": "a program that runs AI models too big for the graphics card"
+  },
+  {
    "name": "Streamlink",
    "slug": "streamlink",
    "is": "a tool that opens live streams in a video player"
+  },
+  {
+   "name": "subword-nmt",
+   "slug": "subword-nmt",
+   "is": "a Python library for word pieces for translation models"
+  },
+  {
+   "name": "Supabase",
+   "slug": "supabase",
+   "is": "a backend built on PostgreSQL"
+  },
+  {
+   "name": "Supercluster",
+   "slug": "supercluster",
+   "is": "a JavaScript library that groups points on a map"
   },
   {
    "name": "Superwhisper",
@@ -777,9 +3562,44 @@
    "is": "the compiler of the Svelte web framework"
   },
   {
+   "name": "svg.path (Python)",
+   "slug": "svg-path-python",
+   "is": "a Python library for reading, writing and measuring the paths of SVG images"
+  },
+  {
    "name": "SVGO",
    "slug": "svgo",
    "is": "a tool that makes SVG files smaller"
+  },
+  {
+   "name": "swalign",
+   "slug": "swalign",
+   "is": "a Python library that aligns DNA and protein sequences"
+  },
+  {
+   "name": "swm",
+   "slug": "swm",
+   "is": "a tiling window manager for the Mac"
+  },
+  {
+   "name": "syllapy",
+   "slug": "syllapy",
+   "is": "a Python library for counting the syllables of English words"
+  },
+  {
+   "name": "synforecast",
+   "slug": "synforecast",
+   "is": "a library for forecasting time series"
+  },
+  {
+   "name": "T3 Code",
+   "slug": "t3-code",
+   "is": "an app for working with coding agents"
+  },
+  {
+   "name": "T3OS",
+   "slug": "t3os",
+   "is": "a system that turns a phone into a worker for coding agents"
   },
   {
    "name": "Taffy",
@@ -787,9 +3607,49 @@
    "is": "a CSS layout engine written in Rust"
   },
   {
+   "name": "tailwind-merge",
+   "slug": "tailwind-merge",
+   "is": "a JavaScript library that merges Tailwind CSS classes"
+  },
+  {
+   "name": "TalkBubbles",
+   "slug": "talkbubbles",
+   "is": "a Minecraft mod that shows chat in bubbles above players"
+  },
+  {
+   "name": "talkmaster",
+   "slug": "talkmaster",
+   "is": "a renderer for podcast episodes written in PODML"
+  },
+  {
    "name": "tar",
    "slug": "tar",
    "is": "a command-line tool that packs files together"
+  },
+  {
+   "name": "tdigest (Python)",
+   "slug": "tdigest-python",
+   "is": "a Python library for percentiles of a stream of numbers"
+  },
+  {
+   "name": "Teleport Commands",
+   "slug": "teleport-commands",
+   "is": "a Minecraft mod with commands for homes and warps"
+  },
+  {
+   "name": "temperd",
+   "slug": "temperd",
+   "is": "a server for actors that keep their state"
+  },
+  {
+   "name": "TensorFold",
+   "slug": "tensorfold",
+   "is": "a program that runs AI models on a Mac"
+  },
+  {
+   "name": "TerminalTextEffects",
+   "slug": "terminaltexteffects",
+   "is": "a set of text animations for the terminal"
   },
   {
    "name": "Tern",
@@ -797,14 +3657,54 @@
    "is": "a PostgreSQL migration tool"
   },
   {
+   "name": "Teseo",
+   "slug": "teseo",
+   "is": "a PDF reader"
+  },
+  {
    "name": "Testcontainers",
    "slug": "testcontainers",
    "is": "a library that starts Docker containers for tests"
   },
   {
+   "name": "TeX Live",
+   "slug": "tex-live",
+   "is": "a distribution of the TeX typesetting system"
+  },
+  {
+   "name": "textdistance",
+   "slug": "textdistance",
+   "is": "a Python library for similarity of texts"
+  },
+  {
+   "name": "The Composable Architecture",
+   "slug": "the-composable-architecture",
+   "is": "a Swift library for the structure of apps"
+  },
+  {
+   "name": "The Lost Cities",
+   "slug": "the-lost-cities",
+   "is": "a Minecraft mod that generates ruined cities"
+  },
+  {
+   "name": "The One Probe",
+   "slug": "the-one-probe",
+   "is": "a Minecraft mod that shows what you are looking at"
+  },
+  {
    "name": "thefuck",
    "slug": "thefuck",
    "is": "a tool that corrects your last command"
+  },
+  {
+   "name": "thirtyfour",
+   "slug": "thirtyfour",
+   "is": "a Rust library for controlling web browsers"
+  },
+  {
+   "name": "three.js",
+   "slug": "three-js",
+   "is": "a JavaScript library for 3D graphics"
   },
   {
    "name": "tig",
@@ -817,9 +3717,84 @@
    "is": "OpenAI's tokenizer"
   },
   {
+   "name": "timeago",
+   "slug": "timeago",
+   "is": "a Python library that says how long ago something was"
+  },
+  {
+   "name": "Tinkers' Construct",
+   "slug": "tinkers-construct",
+   "is": "a Minecraft mod for building and changing tools"
+  },
+  {
+   "name": "tiny-ai-gateway",
+   "slug": "tiny-ai-gateway",
+   "is": "a small gateway to AI services"
+  },
+  {
+   "name": "tinysegmenter",
+   "slug": "tinysegmenter",
+   "is": "a Python library that splits Japanese text into words"
+  },
+  {
+   "name": "titlecase (Python)",
+   "slug": "titlecase-python",
+   "is": "a Python library for headlines in title case"
+  },
+  {
    "name": "TLA+ tools",
    "slug": "tla-plus",
    "is": "the tools that check TLA+ designs"
+  },
+  {
+   "name": "tldr Python client",
+   "slug": "tldr-python-client",
+   "is": "a command that shows short examples for other commands"
+  },
+  {
+   "name": "tmux",
+   "slug": "tmux",
+   "is": "a program that splits one terminal into many"
+  },
+  {
+   "name": "TNT Time",
+   "slug": "tnt-time",
+   "is": "a Minecraft mod that shows the seconds left above primed TNT"
+  },
+  {
+   "name": "TNTimer",
+   "slug": "tntimer",
+   "is": "a Minecraft mod with a countdown for primed TNT"
+  },
+  {
+   "name": "to-regex-range",
+   "slug": "to-regex-range",
+   "is": "a JavaScript library that turns number ranges into patterns"
+  },
+  {
+   "name": "Toggle Nametags",
+   "slug": "toggle-nametags",
+   "is": "a Minecraft mod with keys to hide name tags"
+  },
+  {
+   "name": "tokei",
+   "slug": "tokei",
+   "is": "a command that counts lines of code"
+  },
+  {
+   "name": "Tom's Simple Storage",
+   "slug": "toms-simple-storage",
+   "is": "a Minecraft mod for simple item storage"
+  },
+  {
+   "name": "toml (Python)",
+   "slug": "toml-python",
+   "is": "a Python library for reading TOML files"
+  },
+  {
+   "name": "Too Cheap!",
+   "slug": "too-cheap",
+   "is": "a Minecraft mod that removes the anvil's cost limit"
   },
   {
    "name": "toon-rs",
@@ -827,9 +3802,74 @@
    "is": "a Rust library for the TOON data format"
   },
   {
+   "name": "toposort (Python)",
+   "slug": "toposort-python",
+   "is": "a Python library that sorts items by what they depend on"
+  },
+  {
+   "name": "Torch Bandolier",
+   "slug": "torch-bandolier",
+   "is": "a Minecraft mod with a bandolier for torches"
+  },
+  {
+   "name": "Torchmaster",
+   "slug": "torchmaster",
+   "is": "a Minecraft mod with torches that keep monsters away"
+  },
+  {
+   "name": "TotemCounter",
+   "slug": "totemcounter",
+   "is": "a Minecraft mod that counts used totems"
+  },
+  {
+   "name": "TOTEMui",
+   "slug": "totemui",
+   "is": "a set of interface parts with faders, meters and scopes"
+  },
+  {
+   "name": "Trade Uses",
+   "slug": "trade-uses",
+   "is": "a Minecraft mod that shows how often a trade can still be used"
+  },
+  {
+   "name": "transforms3d",
+   "slug": "transforms3d",
+   "is": "a Python library for converting rotations in space"
+  },
+  {
+   "name": "trash-cli",
+   "slug": "trash-cli",
+   "is": "a command-line trash can"
+  },
+  {
    "name": "tree",
    "slug": "tree",
    "is": "a command-line tool that lists folders as a tree"
+  },
+  {
+   "name": "treys",
+   "slug": "treys",
+   "is": "a Python library for ranking poker hands of 5 to 7 cards"
+  },
+  {
+   "name": "tripy",
+   "slug": "tripy",
+   "is": "a Python library that splits a polygon into triangles"
+  },
+  {
+   "name": "Trofers",
+   "slug": "trofers",
+   "is": "a Minecraft mod with trophies for killed mobs"
+  },
+  {
+   "name": "tsnet",
+   "slug": "tsnet",
+   "is": "Tailscale's library for programs that join its network"
+  },
+  {
+   "name": "Tsuki",
+   "slug": "tsuki",
+   "is": "a video editor for Android"
   },
   {
    "name": "TsuruPDF",
@@ -842,9 +3882,19 @@
    "is": "a TLA+ model checker"
   },
   {
+   "name": "Turborepo",
+   "slug": "turborepo",
+   "is": "a build system for JavaScript monorepos"
+  },
+  {
    "name": "TypeScript compiler",
    "slug": "typescript-compiler",
    "is": "Microsoft's compiler for TypeScript"
+  },
+  {
+   "name": "Typo",
+   "slug": "typo",
+   "is": "a coding agent for the terminal"
   },
   {
    "name": "Typst",
@@ -857,9 +3907,64 @@
    "is": "a Go library that reads browser names"
   },
   {
+   "name": "uku's Armor HUD",
+   "slug": "ukus-armor-hud",
+   "is": "a Minecraft mod that shows your armor on the screen"
+  },
+  {
+   "name": "Unidecode",
+   "slug": "unidecode",
+   "is": "a Python library that turns Unicode text into ASCII"
+  },
+  {
+   "name": "unidiff",
+   "slug": "unidiff",
+   "is": "a Python library for reading unified diffs"
+  },
+  {
+   "name": "Unit",
+   "slug": "unit",
+   "is": "a visual programming system"
+  },
+  {
+   "name": "Unlit Campfire",
+   "slug": "unlit-campfire",
+   "is": "a Minecraft mod that makes campfires start unlit"
+  },
+  {
+   "name": "Unrestricted Enchanting",
+   "slug": "unrestricted-enchanting",
+   "is": "a Minecraft mod for combining more enchantments"
+  },
+  {
+   "name": "Unseaworthy",
+   "slug": "unseaworthy",
+   "is": "a Minecraft mod that wrecks boats on the ocean"
+  },
+  {
+   "name": "upiqr",
+   "slug": "upiqr",
+   "is": "a library that makes QR codes for UPI payments"
+  },
+  {
    "name": "urfave/cli",
    "slug": "urfave-cli",
    "is": "a Go library for command-line programs"
+  },
+  {
+   "name": "uritemplate",
+   "slug": "uritemplate",
+   "is": "a Python library for URI templates"
+  },
+  {
+   "name": "usbfluxd",
+   "slug": "usbfluxd",
+   "is": "a program that shares connected iOS devices over the network"
+  },
+  {
+   "name": "utm (Python)",
+   "slug": "utm-python",
+   "is": "a Python library for UTM map coordinates"
   },
   {
    "name": "uuix",
@@ -872,9 +3977,54 @@
    "is": "a Python package manager written in Rust"
   },
   {
+   "name": "V8",
+   "slug": "v8",
+   "is": "Google's JavaScript engine"
+  },
+  {
+   "name": "vaderSentiment",
+   "slug": "vadersentiment",
+   "is": "a Python library that tells whether a short text is positive or negative"
+  },
+  {
+   "name": "Valkey",
+   "slug": "valkey",
+   "is": "an open key-value store that began as a copy of Redis"
+  },
+  {
+   "name": "varint (Python)",
+   "slug": "varint-python",
+   "is": "a Python library for whole numbers in as few bytes as needed"
+  },
+  {
    "name": "VHS",
    "slug": "vhs",
    "is": "a tool that records terminal sessions from a script"
+  },
+  {
+   "name": "Victus",
+   "slug": "victus",
+   "is": "a Minecraft mod of special hearts"
+  },
+  {
+   "name": "vincenty (Python)",
+   "slug": "vincenty-python",
+   "is": "a Python library for the exact distance between two places"
+  },
+  {
+   "name": "Visible Offhand",
+   "slug": "visible-offhand",
+   "is": "a Minecraft mod that shows your empty off hand"
+  },
+  {
+   "name": "Visual Studio Code",
+   "slug": "visual-studio-code",
+   "is": "a code editor"
+  },
+  {
+   "name": "Visuality",
+   "slug": "visuality",
+   "is": "a Minecraft mod of small visual effects"
   },
   {
    "name": "Vite",
@@ -882,9 +4032,54 @@
    "is": "a development server and build tool for web apps"
   },
   {
+   "name": "Vulkan Loader",
+   "slug": "vulkan-loader",
+   "is": "the library that connects programs to Vulkan drivers"
+  },
+  {
+   "name": "Wandering Collector",
+   "slug": "wandering-collector",
+   "is": "a Minecraft mod for buying lost items back from traders"
+  },
+  {
+   "name": "Wasabi Wallet",
+   "slug": "wasabi-wallet",
+   "is": "a Bitcoin wallet for the desktop"
+  },
+  {
+   "name": "watchexec",
+   "slug": "watchexec",
+   "is": "a command that runs another one when files change"
+  },
+  {
+   "name": "wcwidth",
+   "slug": "wcwidth",
+   "is": "a Python library for the width of text in a terminal"
+  },
+  {
+   "name": "webcolors",
+   "slug": "webcolors",
+   "is": "a Python library for the colour names of the web"
+  },
+  {
+   "name": "websift",
+   "slug": "websift",
+   "is": "a tool that extracts the main content of a web page"
+  },
+  {
    "name": "wgpu",
    "slug": "wgpu",
    "is": "a graphics library written in Rust"
+  },
+  {
+   "name": "Whatfast",
+   "slug": "whatfast",
+   "is": "a desktop client for WhatsApp"
+  },
+  {
+   "name": "whatsapp-mcp",
+   "slug": "whatsapp-mcp",
+   "is": "an MCP server for WhatsApp messages"
   },
   {
    "name": "whatsapp-rust",
@@ -892,9 +4087,44 @@
    "is": "a WhatsApp library written in Rust"
   },
   {
+   "name": "Windows NT kernel",
+   "slug": "windows-nt-kernel",
+   "is": "the core of Windows"
+  },
+  {
+   "name": "Windows Task Manager",
+   "slug": "windows-task-manager",
+   "is": "the Windows app that shows running programs"
+  },
+  {
    "name": "WinRAR",
    "slug": "winrar",
    "is": "a Windows program for packing files"
+  },
+  {
+   "name": "Wireshark",
+   "slug": "wireshark",
+   "is": "a program that shows network traffic"
+  },
+  {
+   "name": "Wispr Flow",
+   "slug": "wispr-flow",
+   "is": "a voice typing app"
+  },
+  {
+   "name": "Withered Hearts",
+   "slug": "withered-hearts",
+   "is": "a Minecraft mod that shows which hearts the wither effect will take"
+  },
+  {
+   "name": "wlroots",
+   "slug": "wlroots",
+   "is": "a library for building Wayland compositors"
+  },
+  {
+   "name": "word2number",
+   "slug": "word2number",
+   "is": "a Python library that turns English number words into numbers"
   },
   {
    "name": "WordPress",
@@ -902,9 +4132,34 @@
    "is": "a content management system"
   },
   {
+   "name": "workers-rs",
+   "slug": "workers-rs",
+   "is": "a Rust library for Cloudflare Workers"
+  },
+  {
+   "name": "Wraith Waystones",
+   "slug": "wraith-waystones",
+   "is": "a Minecraft mod with waystones to travel between"
+  },
+  {
+   "name": "xmltodict",
+   "slug": "xmltodict",
+   "is": "a Python library that turns XML into dictionaries"
+  },
+  {
+   "name": "XP Tome",
+   "slug": "xp-tome",
+   "is": "a Minecraft mod with a book that stores experience"
+  },
+  {
    "name": "xsv",
    "slug": "xsv",
    "is": "a command-line tool for CSV files"
+  },
+  {
+   "name": "yamllint",
+   "slug": "yamllint",
+   "is": "a linter for YAML files"
   },
   {
    "name": "yamux",
@@ -912,14 +4167,49 @@
    "is": "HashiCorp's library for many streams over one connection"
   },
   {
+   "name": "Yoast SEO",
+   "slug": "yoast-seo",
+   "is": "a WordPress plugin for search engine optimization"
+  },
+  {
+   "name": "Yoke",
+   "slug": "yoke",
+   "is": "a coding agent"
+  },
+  {
+   "name": "You Were Slain",
+   "slug": "you-were-slain",
+   "is": "a Minecraft mod for a death screen of your own"
+  },
+  {
+   "name": "You're in Grave Danger",
+   "slug": "youre-in-grave-danger",
+   "is": "a Minecraft mod that keeps your items in a grave when you die"
+  },
+  {
+   "name": "yt-dlp",
+   "slug": "yt-dlp",
+   "is": "a command that downloads videos"
+  },
+  {
    "name": "ziggity",
    "slug": "ziggity",
    "is": "a terminal interface for Git written in Zig"
   },
   {
+   "name": "zinc64",
+   "slug": "zinc64",
+   "is": "a Commodore 64 emulator"
+  },
+  {
    "name": "zoxide",
    "slug": "zoxide",
    "is": "a smarter cd command"
+  },
+  {
+   "name": "zsh-autosuggestions",
+   "slug": "zsh-autosuggestions",
+   "is": "a Zsh plugin that suggests commands as you type"
   },
   {
    "name": "Zshot",
@@ -928,14 +4218,53 @@
   }
  ],
  "projects": {
+  "0xAHC/findanyfile": {
+   "tool": "Find Any File"
+  },
+  "0xMassi/blood-tls": {
+   "tool": "rattle-tls"
+  },
   "0xZKnw/blood-safetensors": {
    "cleared": true
+  },
+  "1GMedia/blood-rs-sdk": {
+   "tool": "RS-SDK"
+  },
+  "4dwaffle/bloody-teams": {
+   "tool": "Rusty Teams"
+  },
+  "7331/btmux": {
+   "tool": "tmux"
+  },
+  "74k1/lsb": {
+   "tool": "ls"
+  },
+  "aarochu/AirBlood": {
+   "tool": "AirLLM"
   },
   "adelmonte/bloodcryptfs": {
    "tool": "gocryptfs"
   },
+  "adelmonte/nattop-blood": {
+   "tool": "nattop"
+  },
+  "adelmonte/terminal-blood": {
+   "tool": "adelmonte/terminal"
+  },
+  "adirbenyossef/lovablood": {
+   "tool": "Lovable"
+  },
+  "adityuhkapoor/lune-blood": {
+   "tool": "Lune"
+  },
+  "adonm/blood-just": {
+   "tool": "just"
+  },
   "aewing/blood-runes": {
    "tool": "Svelte compiler"
+  },
+  "Aexylus/blood-icons": {
+   "tool": "react-icons"
   },
   "agnogad/bloodcraft": {
    "tool": "Minecraft server"
@@ -943,15 +4272,576 @@
   "agnogad/bloodeman": {
    "tool": "Lumen"
   },
+  "ahmed-dev25/bloodmcp": {
+   "tool": "MCP reference servers"
+  },
+  "ahmedsrea/dms-blood": {
+   "tool": "dms-rs"
+  },
+  "AhmetSIRIM/biopsy": {
+   "tool": "apkanalyzer"
+  },
+  "aintoniodev/teseo-blood": {
+   "tool": "Teseo"
+  },
+  "aintoniodev/ts-blood": {
+   "tool": "TypeScript compiler"
+  },
+  "ajensenwaud/artery": {
+   "tool": "TensorFold"
+  },
+  "AksharP5/cutboard-native": {
+   "tool": "Excalidraw"
+  },
   "akshat-OwO/bloodbath": {
    "tool": "Rustlings"
+  },
+  "alaeddine-13/diff-match-patch-blood": {
+   "tool": "diff-match-patch"
+  },
+  "alex-karo/blood-notes": {
+   "tool": "Obsidian"
+  },
+  "alexvresearch/blood-scipy": {
+   "tool": "SciPy"
+  },
+  "alexvresearch/blood-torch": {
+   "tool": "PyTorch"
+  },
+  "alexxuyang/balanced-match.blood": {
+   "tool": "balanced-match"
+  },
+  "alexxuyang/ci-info.blood": {
+   "tool": "ci-info"
+  },
+  "alexxuyang/content-disposition.blood": {
+   "tool": "content-disposition"
+  },
+  "alexxuyang/to-regex-range.blood": {
+   "tool": "to-regex-range"
+  },
+  "aliceisjustplaying/claude-paint-blood": {
+   "tool": "claude-paint"
+  },
+  "alistairreay/omactivity-blood": {
+   "tool": "Omactivity"
+  },
+  "allen-n/speedwidget-blood": {
+   "tool": "speedwidget"
   },
   "alvi-uiu/bloody": {
    "tool": "thefuck",
    "cleared": true
   },
+  "alvroble/bitcoin-blood": {
+   "tool": "Bitcoin Core"
+  },
+  "amadesclaire/clot": {
+   "tool": "Skate"
+  },
+  "amadesclaire/pulse": {
+   "tool": "Flutter"
+  },
+  "amrelhusseiny/openttd-blood": {
+   "tool": "OpenTTD"
+  },
   "andcross-studio/open-library": {
    "cleared": true
+  },
+  "andiasrafil/momiji": {
+   "tool": "bonsai"
+  },
+  "Angroys/ahocorapy-blood": {
+   "tool": "ahocorapy"
+  },
+  "Angroys/ahrs-blood": {
+   "tool": "ahrs"
+  },
+  "Angroys/area-blood": {
+   "tool": "area (Python)"
+  },
+  "Angroys/asciichartpy-blood": {
+   "tool": "asciichartpy"
+  },
+  "Angroys/astral-blood": {
+   "tool": "astral"
+  },
+  "Angroys/autoharness-blood": {
+   "tool": "autoharness"
+  },
+  "Angroys/base36-blood": {
+   "tool": "base36 (Python)"
+  },
+  "Angroys/base45-blood": {
+   "tool": "base45 (Python)"
+  },
+  "Angroys/base58-blood": {
+   "tool": "base58 (Python)"
+  },
+  "Angroys/base91-blood": {
+   "tool": "base91 (Python)"
+  },
+  "Angroys/bech32-blood": {
+   "tool": "bech32 (Python)"
+  },
+  "Angroys/binpacking-blood": {
+   "tool": "binpacking"
+  },
+  "Angroys/blurhash-blood": {
+   "tool": "blurhash (Python)"
+  },
+  "Angroys/braceexpand-blood": {
+   "tool": "braceexpand"
+  },
+  "Angroys/budoux-blood": {
+   "tool": "budoux"
+  },
+  "Angroys/chemparse-blood": {
+   "tool": "chemparse"
+  },
+  "Angroys/chess-blood": {
+   "tool": "chess (Python)"
+  },
+  "Angroys/cobs-blood": {
+   "tool": "cobs (Python)"
+  },
+  "Angroys/codespell-blood": {
+   "tool": "codespell"
+  },
+  "Angroys/colormath-blood": {
+   "tool": "colormath"
+  },
+  "Angroys/colorthief-blood": {
+   "tool": "colorthief"
+  },
+  "Angroys/commitlint-blood": {
+   "tool": "commitlint"
+  },
+  "Angroys/convertdate-blood": {
+   "tool": "convertdate"
+  },
+  "Angroys/cookiecutter-blood": {
+   "tool": "Cookiecutter"
+  },
+  "Angroys/crccheck-blood": {
+   "tool": "crccheck"
+  },
+  "Angroys/crcmod-blood": {
+   "tool": "crcmod"
+  },
+  "Angroys/croniter-blood": {
+   "tool": "croniter"
+  },
+  "Angroys/croniter-port-blood": {
+   "tool": "croniter"
+  },
+  "Angroys/cronsim-blood": {
+   "tool": "cronsim"
+  },
+  "Angroys/datasketch-blood": {
+   "tool": "datasketch"
+  },
+  "Angroys/detecta-blood": {
+   "tool": "detecta"
+  },
+  "Angroys/deuces-blood": {
+   "tool": "deuces"
+  },
+  "Angroys/diff-match-patch-blood": {
+   "tool": "diff-match-patch"
+  },
+  "Angroys/everos-blood": {
+   "tool": "EverOS"
+  },
+  "Angroys/evo-blood": {
+   "tool": "evo"
+  },
+  "Angroys/fanbar-blood": {
+   "tool": "FanBar"
+  },
+  "Angroys/fastdtw-blood": {
+   "tool": "fastdtw"
+  },
+  "Angroys/filetype-blood": {
+   "tool": "filetype (Python)"
+  },
+  "Angroys/git-crypt-blood": {
+   "tool": "git-crypt"
+  },
+  "Angroys/git-filter-repo-blood": {
+   "tool": "git-filter-repo"
+  },
+  "Angroys/glicko2-blood": {
+   "tool": "glicko2"
+  },
+  "Angroys/hashids-blood": {
+   "tool": "hashids (Python)"
+  },
+  "Angroys/haversine-blood": {
+   "tool": "haversine (Python)"
+  },
+  "Angroys/hexdump-blood": {
+   "tool": "hexdump (Python)"
+  },
+  "Angroys/hilbertcurve-blood": {
+   "tool": "hilbertcurve"
+  },
+  "Angroys/hpack-blood": {
+   "tool": "hpack"
+  },
+  "Angroys/hsluv-blood": {
+   "tool": "hsluv (Python)"
+  },
+  "Angroys/html2text-blood": {
+   "tool": "html2text"
+  },
+  "Angroys/httpie-blood": {
+   "tool": "HTTPie"
+  },
+  "Angroys/humanfriendly-blood": {
+   "tool": "humanfriendly"
+  },
+  "Angroys/humanize-blood": {
+   "tool": "humanize"
+  },
+  "Angroys/hyphenate-blood": {
+   "tool": "hyphenate (Python)"
+  },
+  "Angroys/inflect-blood": {
+   "tool": "inflect"
+  },
+  "Angroys/inflection-blood": {
+   "tool": "inflection (Python)"
+  },
+  "Angroys/intelhex-blood": {
+   "tool": "intelhex"
+  },
+  "Angroys/intervaltree-blood": {
+   "tool": "intervaltree"
+  },
+  "Angroys/iso8601-blood": {
+   "tool": "iso8601 (Python)"
+  },
+  "Angroys/jaconv-blood": {
+   "tool": "jaconv"
+  },
+  "Angroys/jamo-blood": {
+   "tool": "jamo"
+  },
+  "Angroys/jc-blood": {
+   "tool": "jc"
+  },
+  "Angroys/jdatetime-blood": {
+   "tool": "jdatetime"
+  },
+  "Angroys/jdcal-blood": {
+   "tool": "jdcal"
+  },
+  "Angroys/jellyfish-blood": {
+   "tool": "jellyfish"
+  },
+  "Angroys/jenkspy-blood": {
+   "tool": "jenkspy"
+  },
+  "Angroys/jiwer-blood": {
+   "tool": "JiWER"
+  },
+  "Angroys/jmespath-blood": {
+   "tool": "jmespath.py"
+  },
+  "Angroys/jsmin-blood": {
+   "tool": "jsmin (Python)"
+  },
+  "Angroys/json5-blood": {
+   "tool": "json5 (Python)"
+  },
+  "Angroys/jsonpath-ng-blood": {
+   "tool": "jsonpath-ng"
+  },
+  "Angroys/kdtree-blood": {
+   "tool": "kdtree (Python)"
+  },
+  "Angroys/logfmt-blood": {
+   "tool": "logfmt (Python)"
+  },
+  "Angroys/lttb-blood": {
+   "tool": "lttb"
+  },
+  "Angroys/luhn-blood": {
+   "tool": "luhn (Python)"
+  },
+  "Angroys/lzstring-blood": {
+   "tool": "lzstring (Python)"
+  },
+  "Angroys/markdownlint-blood": {
+   "tool": "markdownlint"
+  },
+  "Angroys/markupsafe-blood": {
+   "tool": "MarkupSafe"
+  },
+  "Angroys/mercantile-blood": {
+   "tool": "mercantile"
+  },
+  "Angroys/metaphone-blood": {
+   "tool": "Metaphone (Python)"
+  },
+  "Angroys/minbpe-blood": {
+   "tool": "minbpe"
+  },
+  "Angroys/mistune-blood": {
+   "tool": "mistune"
+  },
+  "Angroys/munkres-blood": {
+   "tool": "munkres"
+  },
+  "Angroys/natsort-blood": {
+   "tool": "natsort"
+  },
+  "Angroys/nodemon-blood": {
+   "tool": "nodemon"
+  },
+  "Angroys/noise-blood": {
+   "tool": "noise (Python)"
+  },
+  "Angroys/nolds-blood": {
+   "tool": "nolds"
+  },
+  "Angroys/num2words-blood": {
+   "tool": "num2words"
+  },
+  "Angroys/openevolve-blood": {
+   "tool": "OpenEvolve"
+  },
+  "Angroys/openlocationcode-blood": {
+   "tool": "openlocationcode"
+  },
+  "Angroys/opensimplex-blood": {
+   "tool": "opensimplex (Python)"
+  },
+  "Angroys/packaging-blood": {
+   "tool": "packaging (Python)"
+  },
+  "Angroys/pathfinding-blood": {
+   "tool": "pathfinding (Python)"
+  },
+  "Angroys/pathspec-blood": {
+   "tool": "pathspec"
+  },
+  "Angroys/phonenumbers-blood": {
+   "tool": "phonenumbers"
+  },
+  "Angroys/pixelmatch-blood": {
+   "tool": "pixelmatch"
+  },
+  "Angroys/polyline-blood": {
+   "tool": "polyline (Python)"
+  },
+  "Angroys/ppdeep-blood": {
+   "tool": "ppdeep"
+  },
+  "Angroys/pre-commit-blood": {
+   "tool": "pre-commit"
+  },
+  "Angroys/py3dbp-blood": {
+   "tool": "py3dbp"
+  },
+  "Angroys/pyaes-blood": {
+   "tool": "pyaes"
+  },
+  "Angroys/pydes-blood": {
+   "tool": "pyDes"
+  },
+  "Angroys/pygeohash-blood": {
+   "tool": "pygeohash"
+  },
+  "Angroys/pyjarowinkler-blood": {
+   "tool": "pyjarowinkler"
+  },
+  "Angroys/pymannkendall-blood": {
+   "tool": "pymannkendall"
+  },
+  "Angroys/pymorton-blood": {
+   "tool": "pymorton"
+  },
+  "Angroys/pynmea2-blood": {
+   "tool": "pynmea2"
+  },
+  "Angroys/pyphen-blood": {
+   "tool": "pyphen"
+  },
+  "Angroys/pyphonetics-blood": {
+   "tool": "pyphonetics"
+  },
+  "Angroys/pypng-blood": {
+   "tool": "pypng"
+  },
+  "Angroys/pyquaternion-blood": {
+   "tool": "pyquaternion"
+  },
+  "Angroys/pyscrypt-blood": {
+   "tool": "pyscrypt"
+  },
+  "Angroys/pyteomics-blood": {
+   "tool": "pyteomics"
+  },
+  "Angroys/python-barcode-blood": {
+   "tool": "python-barcode"
+  },
+  "Angroys/python-docx-blood": {
+   "tool": "python-docx"
+  },
+  "Angroys/python-mimeparse-blood": {
+   "tool": "python-mimeparse"
+  },
+  "Angroys/python-slugify-blood": {
+   "tool": "python-slugify"
+  },
+  "Angroys/python-ulid-blood": {
+   "tool": "python-ulid"
+  },
+  "Angroys/pytimeparse-blood": {
+   "tool": "pytimeparse"
+  },
+  "Angroys/qrcode-blood": {
+   "tool": "qrcode (Python)"
+  },
+  "Angroys/rdp-blood": {
+   "tool": "rdp (Python)"
+  },
+  "Angroys/rectpack-blood": {
+   "tool": "rectpack"
+  },
+  "Angroys/roman-blood": {
+   "tool": "roman (Python)"
+  },
+  "Angroys/runstats-blood": {
+   "tool": "runstats"
+  },
+  "Angroys/sacrebleu-blood": {
+   "tool": "sacreBLEU"
+  },
+  "Angroys/sacrebleu-port-blood": {
+   "tool": "sacreBLEU"
+  },
+  "Angroys/semver-blood": {
+   "tool": "semver (Python)"
+  },
+  "Angroys/shortuuid-blood": {
+   "tool": "shortuuid"
+  },
+  "Angroys/simhash-blood": {
+   "tool": "simhash (Python)"
+  },
+  "Angroys/similaritymeasures-blood": {
+   "tool": "similaritymeasures"
+  },
+  "Angroys/smartypants-blood": {
+   "tool": "smartypants"
+  },
+  "Angroys/snowballstemmer-blood": {
+   "tool": "snowballstemmer"
+  },
+  "Angroys/sqids-blood": {
+   "tool": "sqids (Python)"
+  },
+  "Angroys/srt-blood": {
+   "tool": "srt (Python)"
+  },
+  "Angroys/subword-nmt-blood": {
+   "tool": "subword-nmt"
+  },
+  "Angroys/svg.path-blood": {
+   "tool": "svg.path (Python)"
+  },
+  "Angroys/svgo-blood": {
+   "tool": "SVGO"
+  },
+  "Angroys/swalign-blood": {
+   "tool": "swalign"
+  },
+  "Angroys/syllapy-blood": {
+   "tool": "syllapy"
+  },
+  "Angroys/tdigest-blood": {
+   "tool": "tdigest (Python)"
+  },
+  "Angroys/textdistance-blood": {
+   "tool": "textdistance"
+  },
+  "Angroys/timeago-blood": {
+   "tool": "timeago"
+  },
+  "Angroys/tinysegmenter-blood": {
+   "tool": "tinysegmenter"
+  },
+  "Angroys/titlecase-blood": {
+   "tool": "titlecase (Python)"
+  },
+  "Angroys/tldr-blood": {
+   "tool": "tldr Python client"
+  },
+  "Angroys/toml-blood": {
+   "tool": "toml (Python)"
+  },
+  "Angroys/toposort-blood": {
+   "tool": "toposort (Python)"
+  },
+  "Angroys/transforms3d-blood": {
+   "tool": "transforms3d"
+  },
+  "Angroys/trash-cli-blood": {
+   "tool": "trash-cli"
+  },
+  "Angroys/treys-blood": {
+   "tool": "treys"
+  },
+  "Angroys/tripy-blood": {
+   "tool": "tripy"
+  },
+  "Angroys/unidecode-blood": {
+   "tool": "Unidecode"
+  },
+  "Angroys/unidiff-blood": {
+   "tool": "unidiff"
+  },
+  "Angroys/uritemplate-blood": {
+   "tool": "uritemplate"
+  },
+  "Angroys/usbfluxd-blood": {
+   "tool": "usbfluxd"
+  },
+  "Angroys/utm-blood": {
+   "tool": "utm (Python)"
+  },
+  "Angroys/vadersentiment-blood": {
+   "tool": "vaderSentiment"
+  },
+  "Angroys/varint-blood": {
+   "tool": "varint (Python)"
+  },
+  "Angroys/vincenty-blood": {
+   "tool": "vincenty (Python)"
+  },
+  "Angroys/vscode-blood": {
+   "tool": "Visual Studio Code"
+  },
+  "Angroys/wcwidth-blood": {
+   "tool": "wcwidth"
+  },
+  "Angroys/wcwidth-port-blood": {
+   "tool": "wcwidth"
+  },
+  "Angroys/webcolors-blood": {
+   "tool": "webcolors"
+  },
+  "Angroys/word2number-blood": {
+   "tool": "word2number"
+  },
+  "Angroys/xmltodict-blood": {
+   "tool": "xmltodict"
+  },
+  "Angroys/yamllint-blood": {
+   "tool": "yamllint"
   },
   "AnonJon/blood-yamux": {
    "tool": "yamux"
@@ -959,8 +4849,29 @@
   "aperturerobotics/blood-cli": {
    "tool": "urfave/cli"
   },
+  "aperturerobotics/BloodJS": {
+   "tool": "Psychoscript"
+  },
   "arazorda/mbl-csvkit": {
    "tool": "csvkit"
+  },
+  "ARBO-TEAM/arbo-monitor": {
+   "tool": "Monita"
+  },
+  "ArchimedesCrypto/bloodyui": {
+   "tool": "ComfyUI"
+  },
+  "argenkiwi/anda-blood": {
+   "tool": "anda"
+  },
+  "arhen/pi-blood": {
+   "tool": "Pi"
+  },
+  "arobida/bdtg": {
+   "tool": "ast-grep"
+  },
+  "arobida/m2v-bd": {
+   "tool": "model2vec-rs"
   },
   "Artemis-Development-Group/slice": {
    "tool": "Soong"
@@ -968,8 +4879,41 @@
   "artisan-build/php-blood": {
    "tool": "PHP"
   },
+  "artistso/shakespeare-soliloquies": {
+   "cleared": true
+  },
   "arxhr007/blood-bank": {
    "whole": true
+  },
+  "Aryan-Poonacha/hematex": {
+   "tool": "KaTeX"
+  },
+  "aryanranderiya/ccusage2": {
+   "tool": "ccusage"
+  },
+  "ascl00/merger-blood": {
+   "tool": "merger"
+  },
+  "ashutoshpw/blood-vm": {
+   "tool": "Firecracker"
+  },
+  "aswin402/bloody_voice": {
+   "tool": "Wispr Flow"
+  },
+  "atharva4567/smooth-blood": {
+   "tool": "Smooth"
+  },
+  "awesamarth/bloodify": {
+   "tool": "Spotify"
+  },
+  "AZGDO/blood-bzip2": {
+   "tool": "bzip2"
+  },
+  "AZGDO/PROJECTNORTH": {
+   "tool": "Windows NT kernel"
+  },
+  "BackplaneWorks/kicad-blood": {
+   "tool": "KiCad"
   },
   "bangedorrunt/bloody-anydoc": {
    "tool": "anydoc"
@@ -977,11 +4921,35 @@
   "bangedorrunt/bloody-bird": {
    "tool": "bird"
   },
+  "bangedorrunt/bloody-durable": {
+   "tool": "elm-effect-rs"
+  },
   "bangedorrunt/bloody-pdf-inspector": {
    "tool": "pdf-inspector"
   },
   "bangedorrunt/bloody-qmd": {
    "tool": "qmd"
+  },
+  "BaptisteGarcin/bloodle": {
+   "tool": "Gradle"
+  },
+  "beichenmc/beichenmc": {
+   "tool": "Minecraft server"
+  },
+  "benclmnt/BloodScore": {
+   "tool": "MuseScore"
+  },
+  "bernajaber/BloodyWerk": {
+   "tool": "n8n Werk"
+  },
+  "BerriAI/litellm-blood": {
+   "tool": "LiteLLM"
+  },
+  "bethropolis/bgrun": {
+   "cleared": true
+  },
+  "bharathvaj-ganesan/blood-gateway": {
+   "tool": "tiny-ai-gateway"
   },
   "bhavnicksm/bigatoken": {
    "tool": "GigaToken"
@@ -989,14 +4957,83 @@
   "bhavnicksm/bonkie": {
    "tool": "Chonkie"
   },
+  "bigx333/glitched-blood": {
+   "tool": "Glitched Nova"
+  },
+  "bikinmotion/bloodmotion": {
+   "tool": "HyperFrames"
+  },
+  "bilalbayram/siren": {
+   "tool": "Mermaid CLI"
+  },
+  "Blankeos/noray-blood": {
+   "tool": "noray"
+  },
   "blockgameentity/Bloodclaat": {
    "cleared": true
+  },
+  "blood-grimoire/blood-measure": {
+   "cleared": true
+  },
+  "blood-grimoire/blood-tap": {
+   "cleared": true
+  },
+  "blood-stack/banger": {
+   "tool": "ranger"
+  },
+  "blood-stack/beam": {
+   "tool": "picom"
+  },
+  "blood-stack/brash": {
+   "tool": "fish"
+  },
+  "bloodhq/mimetype": {
+   "tool": "mimetype"
+  },
+  "bloodhq/quickjs": {
+   "tool": "QuickJS"
+  },
+  "bloodports/polymarket-sdk": {
+   "tool": "Polymarket SDK"
+  },
+  "BlusceLabs/Ferrum": {
+   "tool": "Pi"
+  },
+  "bunkerlab-net/bloodoath": {
+   "tool": "Credo"
+  },
+  "bunkerlab-net/hemlock": {
+   "tool": "Keycloak"
+  },
+  "BURN43/systo": {
+   "tool": "Turborepo"
+  },
+  "bwplotka/benchfmt.blood": {
+   "tool": "benchfmt"
+  },
+  "c17r/sheaf": {
+   "tool": "Quiver"
+  },
+  "cabrinha/vial": {
+   "tool": "OpenTelemetry Collector"
   },
   "cagatayldzz/bcode": {
    "tool": "gCode"
   },
+  "Canepro/labrig-blood": {
+   "tool": "labrig"
+  },
+  "cashil-dev/olaf-blood": {
+   "tool": "Olaf"
+  },
+  "caspiano/blood-cloc": {
+   "tool": "cloc"
+  },
   "celeroncoder/blood-gpu-lexer": {
    "tool": "gpu-lexer"
+  },
+  "chester-hill-solutions/Bloodscape": {
+   "tool": "CrabScape"
   },
   "chhoumann/blood-pong": {
    "tool": "Pong"
@@ -1004,17 +5041,47 @@
   "chiefautism/bloody-octra-litenote": {
    "tool": "Octra Lite Node"
   },
+  "chris9154/witness": {
+   "tool": "Chatterbox"
+  },
+  "chrisjohnleah/whatsapp-mcp-blood": {
+   "tool": "whatsapp-mcp"
+  },
   "chrx3/vlad": {
    "cleared": true
+  },
+  "cinderflaer/bloody-doom": {
+   "tool": "DOOM"
   },
   "claudiumio/tsurupdf-blood": {
    "tool": "TsuruPDF"
   },
+  "codebam/bloodbird": {
+   "tool": "Ladybird"
+  },
   "codebam/vein": {
    "tool": "Smithay"
   },
+  "CodeRitzy/Blood2Prompt": {
+   "tool": "code2prompt"
+  },
+  "ComplexOW/projecte-blood": {
+   "tool": "ProjectE"
+  },
+  "Coobyk/aria2-blood": {
+   "tool": "aria2"
+  },
+  "Coobyk/bastion": {
+   "cleared": true
+  },
   "Coobyk/btree": {
    "tool": "tree"
+  },
+  "Coobyk/emc2-blood": {
+   "tool": "Emc²"
+  },
+  "Coobyk/Motrix": {
+   "tool": "Motrix"
   },
   "Coobyk/rsusage-blood": {
    "tool": "rsusage"
@@ -1028,8 +5095,23 @@
   "cvpcasada/fkill-blood": {
    "tool": "fkill"
   },
+  "Dafenxz0/blooddesk": {
+   "tool": "AnyDesk"
+  },
+  "dakixr/byoke": {
+   "tool": "Yoke"
+  },
   "dallas-ng/bsoup": {
    "tool": "Beautiful Soup"
+  },
+  "Daniel-Fuerst/LARP": {
+   "cleared": true
+  },
+  "Daniel-Nikoulchine/epic-asset-manager-blood": {
+   "tool": "Epic Asset Manager"
+  },
+  "danielgtmn/bloodbank": {
+   "tool": "Azure Cosmos DB"
   },
   "darbyjack/bloodbin": {
    "tool": "Haste"
@@ -1037,17 +5119,80 @@
   "darshanlarekal/freeblood": {
    "tool": "FreeHand"
   },
+  "davedbase/plasma": {
+   "tool": "Solid"
+  },
+  "davidofsky/music-bloinker": {
+   "tool": "music-yoinker"
+  },
+  "dazacode/bloodcn": {
+   "tool": "shadcn/ui"
+  },
+  "Deadmafiya/deathpwn": {
+   "tool": "DeathPWN"
+  },
+  "debianmaster/kong-blood": {
+   "tool": "Kong Gateway"
+  },
   "DECRUX9812/bframes": {
    "tool": "fframes"
   },
   "DECRUX9812/bob-blood": {
    "tool": "Bob"
   },
+  "Deepam02/bloodvm": {
+   "tool": "Firecracker"
+  },
+  "DeepanshuMishraa/blood-studio": {
+   "tool": "Screen Studio"
+  },
   "Den1zzDev/bliggity": {
    "tool": "ziggity"
   },
   "Den1zzDev/qr.den1zz.dev": {
    "cleared": true
+  },
+  "DevModee/Aeros-Panel-Blood": {
+   "tool": "AerosPanel"
+  },
+  "dhruvkelawala/BloodProxy": {
+   "tool": "CLIProxyAPI"
+  },
+  "dimonb/agterm-blood": {
+   "tool": "agterm"
+  },
+  "dinhtungdu/blood-roam": {
+   "tool": "Pi Roam"
+  },
+  "distortriver/libphonenumber.blood": {
+   "tool": "libphonenumber"
+  },
+  "DivanEzadinMuhammadAmin/blood-mcp": {
+   "tool": "MCP memory server"
+  },
+  "dl-alexandre/bloom": {
+   "tool": "BEAM"
+  },
+  "DmarshalTU/bloodorrent": {
+   "cleared": true
+  },
+  "DnaCalc/BloodCell": {
+   "tool": "DNA Calc"
+  },
+  "donpimponnousacondom-afk/qooked": {
+   "tool": "Quake"
+  },
+  "dperrera/blood-plasma": {
+   "tool": "Fluid Functionalism"
+  },
+  "drawmeanelephant/boris-blood": {
+   "tool": "Boris"
+  },
+  "driftwright/cedar-blood": {
+   "tool": "Cedar"
+  },
+  "drobson03/hemocount": {
+   "tool": "tokei"
   },
   "drobson03/hemodiff": {
    "tool": "Difftastic"
@@ -1058,11 +5203,41 @@
   "dsebban/rpce-blood": {
    "tool": "RepoPrompt CE"
   },
+  "DwieDave/biroh": {
+   "tool": "iroh"
+  },
+  "dylanfetch/doclint-blood": {
+   "tool": "doclint"
+  },
+  "dynodevv/BOOM": {
+   "tool": "DOOM"
+  },
+  "ebac-online/ebachat-blood": {
+   "tool": "ebac-messenger"
+  },
+  "ebastos/plasmin": {
+   "cleared": true
+  },
+  "echohtp/blood58": {
+   "tool": "bs58"
+  },
   "edmundmiller/bloodhomer": {
    "tool": "HOMER"
   },
   "edmundmiller/bloodpints": {
    "tool": "PINTS"
+  },
+  "eduardozf/cn-blood": {
+   "tool": "tailwind-merge"
+  },
+  "eiei114/bloodmoon": {
+   "tool": "Moonlight"
+  },
+  "emmachase/blood-rqa": {
+   "tool": "reliquary-archiver"
+  },
+  "Entelligence-AI/blood-difflib": {
+   "tool": "difflib"
   },
   "ericjuta/omb": {
    "tool": "oh-my-pi"
@@ -1073,8 +5248,24 @@
   "evalexpr/bloodshot": {
    "tool": "VHS"
   },
+  "everr-labs/opentelemetry-collector-blood": {
+   "tool": "OpenTelemetry Collector"
+  },
+  "ezdemo/magpie-image-safety": {
+   "cleared": true
+  },
+  "facundoPri/margin-blood": {
+   "tool": "Margin"
+  },
   "fcoury/red-blood-libs": {
    "tool": "red"
+  },
+  "fefo-p/laravel-blood": {
+   "tool": "Laravel",
+   "cleared": true
+  },
+  "Fel-2/blood-bt": {
+   "cleared": true
   },
   "FelineStateMachine/bsed": {
    "tool": "sed"
@@ -1082,11 +5273,398 @@
   "FilipLjubic/tla-blood": {
    "tool": "ttla"
   },
+  "filipnyquist/bloodfuzzer": {
+   "tool": "ffuf"
+  },
+  "flarialmc/bludra": {
+   "tool": "Ghidra"
+  },
+  "fondpeacecrazy/bloodsearch": {
+   "tool": "Meilisearch"
+  },
+  "founderplus-labs/pdu-blood": {
+   "tool": "parallel-disk-usage"
+  },
+  "FrancescoXX/rust-to-blood": {
+   "cleared": true
+  },
+  "francoleff/seek": {
+   "tool": "Search Browser"
+  },
+  "franleplant/cytra-blood": {
+   "tool": "Cytra"
+  },
+  "funabab/jasm": {
+   "tool": "J2ME-Loader"
+  },
   "FuturixAI-and-Quantum-Works/bloody-secrets": {
    "tool": "detect-secrets"
   },
+  "G9Pedro/marrow-allayupgrades": {
+   "tool": "Allay Upgrades"
+  },
+  "G9Pedro/marrow-armorposer": {
+   "tool": "Armor Poser"
+  },
+  "G9Pedro/marrow-betterlushcaves": {
+   "tool": "Better Lush Caves"
+  },
+  "G9Pedro/marrow-blockoutlinecustomizer": {
+   "tool": "Block Outline Customizer"
+  },
+  "G9Pedro/marrow-burnablecobwebs": {
+   "tool": "Burnable Cobwebs"
+  },
+  "G9Pedro/marrow-ceilingtorch": {
+   "tool": "Ceiling Torch"
+  },
+  "G9Pedro/marrow-chatsounds": {
+   "tool": "Chat Sounds"
+  },
+  "G9Pedro/marrow-colorblindness": {
+   "tool": "ColorBlindness"
+  },
+  "G9Pedro/marrow-combatlog": {
+   "tool": "Combatlog"
+  },
+  "G9Pedro/marrow-compblocks": {
+   "tool": "Better Compressed Blocks"
+  },
+  "G9Pedro/marrow-creepydecorations": {
+   "tool": "Creepy Decorations"
+  },
+  "G9Pedro/marrow-crosshairaddons": {
+   "tool": "Crosshair Addons"
+  },
+  "G9Pedro/marrow-culturaldelights": {
+   "tool": "Cultural Delights"
+  },
+  "G9Pedro/marrow-customizableelytra": {
+   "tool": "Customizable Elytra"
+  },
+  "G9Pedro/marrow-damagevignette": {
+   "tool": "DamageVignette"
+  },
+  "G9Pedro/marrow-dashboard": {
+   "tool": "Dashboard (Minecraft mod)"
+  },
+  "G9Pedro/marrow-daysplayed": {
+   "tool": "Days Played"
+  },
+  "G9Pedro/marrow-deathlog": {
+   "tool": "DeathLog"
+  },
+  "G9Pedro/marrow-delightfulfroge": {
+   "tool": "Delightful Froge"
+  },
+  "G9Pedro/marrow-detailarmorbar": {
+   "tool": "Detail Armor Bar"
+  },
+  "G9Pedro/marrow-disableend": {
+   "tool": "Disable End"
+  },
+  "G9Pedro/marrow-disablestructures": {
+   "tool": "Disable Structures"
+  },
+  "G9Pedro/marrow-disarmtripwire": {
+   "tool": "DisarmTripwire"
+  },
+  "G9Pedro/marrow-disenchanter": {
+   "tool": "Disenchanter"
+  },
+  "G9Pedro/marrow-doorknocking": {
+   "tool": "Door Knocking"
+  },
+  "G9Pedro/marrow-dramaticdoors": {
+   "tool": "Dramatic Doors"
+  },
+  "G9Pedro/marrow-drinkingflask": {
+   "tool": "Drinking Flask"
+  },
+  "G9Pedro/marrow-dropconfirm": {
+   "tool": "Drop Confirm"
+  },
+  "G9Pedro/marrow-dropsintoshulker": {
+   "tool": "Drops Into Shulker"
+  },
+  "G9Pedro/marrow-dumplingsdelight": {
+   "tool": "Dumplings Delight"
+  },
+  "G9Pedro/marrow-durabilitynotifier": {
+   "tool": "Durability Notifier"
+  },
+  "G9Pedro/marrow-durabilityplus": {
+   "tool": "Durability Plus"
+  },
+  "G9Pedro/marrow-dyedend": {
+   "tool": "Dyed End"
+  },
+  "G9Pedro/marrow-dynamite": {
+   "tool": "Dynamite (Minecraft mod)"
+  },
+  "G9Pedro/marrow-eastersdelight": {
+   "tool": "Easter's Delight"
+  },
+  "G9Pedro/marrow-eclipsebackpacks": {
+   "tool": "Backpacks!"
+  },
+  "G9Pedro/marrow-egggenerator": {
+   "tool": "Egg Generator"
+  },
+  "G9Pedro/marrow-elevatormod": {
+   "tool": "Elevator Mod"
+  },
+  "G9Pedro/marrow-elytraphysics": {
+   "tool": "Elytra Physics"
+  },
+  "G9Pedro/marrow-elytrapitch": {
+   "tool": "Elytra Pitch"
+  },
+  "G9Pedro/marrow-elytrarecipevanilla": {
+   "tool": "Elytra Recipe Vanilla Edition"
+  },
+  "G9Pedro/marrow-enchantmentdisabler": {
+   "tool": "Enchantment Disabler"
+  },
+  "G9Pedro/marrow-expcounter": {
+   "tool": "EXP Counter"
+  },
+  "G9Pedro/marrow-explosiveenhancement": {
+   "tool": "Explosive Enhancement"
+  },
+  "G9Pedro/marrow-extraplayerrender": {
+   "tool": "Extra Player Renderer"
+  },
+  "G9Pedro/marrow-farm3x3": {
+   "tool": "Farm 3x3"
+  },
+  "G9Pedro/marrow-fishingoverhaul": {
+   "tool": "Fishing Overhaul"
+  },
+  "G9Pedro/marrow-fishingreal": {
+   "tool": "Fishing Real"
+  },
+  "G9Pedro/marrow-foggyborder": {
+   "tool": "Foggy Border"
+  },
+  "G9Pedro/marrow-foodexpansion": {
+   "tool": "Food Expansion: Reimagined"
+  },
+  "G9Pedro/marrow-frogpetting": {
+   "tool": "Pet Frogs and More"
+  },
+  "G9Pedro/marrow-granularhunger": {
+   "tool": "Granular Hunger"
+  },
+  "G9Pedro/marrow-greenscreen": {
+   "tool": "Green Screen"
+  },
+  "G9Pedro/marrow-guarding": {
+   "tool": "Guarding"
+  },
+  "G9Pedro/marrow-guitime": {
+   "tool": "GUI Time"
+  },
+  "G9Pedro/marrow-heartbond": {
+   "tool": "Heartbond"
+  },
+  "G9Pedro/marrow-highspeedrail": {
+   "tool": "High-Speed Rail"
+  },
+  "G9Pedro/marrow-homingendereye": {
+   "tool": "Homing Ender Eye"
+  },
+  "G9Pedro/marrow-husksdropsand": {
+   "tool": "Husks Drop Sand"
+  },
+  "G9Pedro/marrow-illagerinvasion": {
+   "tool": "Illager Invasion"
+  },
+  "G9Pedro/marrow-improvedsigns": {
+   "tool": "Improved Signs"
+  },
+  "G9Pedro/marrow-incantationem": {
+   "tool": "Incantationem"
+  },
+  "G9Pedro/marrow-infinitedragoneggs": {
+   "tool": "Infinite Dragon Eggs"
+  },
+  "G9Pedro/marrow-iseewhatyoudidthere": {
+   "tool": "I See What You Did There!"
+  },
+  "G9Pedro/marrow-itemsigns": {
+   "tool": "Item Signs"
+  },
+  "G9Pedro/marrow-jumpresetindicator": {
+   "tool": "Jump Reset Indicator"
+  },
+  "G9Pedro/marrow-kacchi": {
+   "tool": "Farmer's Delight: Kacchi"
+  },
+  "G9Pedro/marrow-lavabuckettrash": {
+   "tool": "Lava Bucket Trash"
+  },
+  "G9Pedro/marrow-lavaglass": {
+   "tool": "Lava Turns Sand into Glass"
+  },
+  "G9Pedro/marrow-milletdelight": {
+   "tool": "Millet Delight"
+  },
+  "G9Pedro/marrow-mobbossbars": {
+   "tool": "MobBossBars"
+  },
+  "G9Pedro/marrow-mobcapturingtool": {
+   "tool": "Mob Capturing Tool"
+  },
+  "G9Pedro/marrow-musiccontrol": {
+   "tool": "Music Control"
+  },
+  "G9Pedro/marrow-nospawner": {
+   "tool": "No Spawner"
+  },
+  "G9Pedro/marrow-obsidiandiamonds": {
+   "tool": "Diamond In The Rough"
+  },
+  "G9Pedro/marrow-optimaleat": {
+   "tool": "Optimal Eat"
+  },
+  "G9Pedro/marrow-passivemobs": {
+   "tool": "Passive Mobs"
+  },
+  "G9Pedro/marrow-perfectaccuracy": {
+   "tool": "Perfect Accuracy"
+  },
+  "G9Pedro/marrow-petowner": {
+   "tool": "Pet Owner"
+  },
+  "G9Pedro/marrow-playerladder": {
+   "tool": "PlayerLadder"
+  },
+  "G9Pedro/marrow-pockets": {
+   "tool": "Pockets"
+  },
+  "G9Pedro/marrow-potionbar": {
+   "tool": "Potion Bar"
+  },
+  "G9Pedro/marrow-potioncauldron": {
+   "tool": "Potion Cauldron"
+  },
+  "G9Pedro/marrow-quicksort": {
+   "tool": "Quicksort (Minecraft mod)"
+  },
+  "G9Pedro/marrow-ramel": {
+   "tool": "Ramel"
+  },
+  "G9Pedro/marrow-rsec": {
+   "tool": "Rain Should Extinguish Campfires"
+  },
+  "G9Pedro/marrow-safecrystals": {
+   "tool": "Safe Crystals"
+  },
+  "G9Pedro/marrow-sagebrush": {
+   "tool": "Sage Brush"
+  },
+  "G9Pedro/marrow-saturatedeating": {
+   "tool": "Saturated Eating"
+  },
+  "G9Pedro/marrow-serverexpansion": {
+   "tool": "Server Expansion"
+  },
+  "G9Pedro/marrow-simplecopy": {
+   "tool": "Simple Copy"
+  },
+  "G9Pedro/marrow-simpleluckyblock": {
+   "tool": "simpleluckyblock"
+  },
+  "G9Pedro/marrow-simplequiver": {
+   "tool": "Quiver (Minecraft mod)"
+  },
+  "G9Pedro/marrow-smallitemsmod": {
+   "tool": "Small Items Mod"
+  },
+  "G9Pedro/marrow-smartvillagers": {
+   "tool": "Smart Villagers Follow Emeralds"
+  },
+  "G9Pedro/marrow-snowballknockback": {
+   "tool": "Snowball and Egg Knockback"
+  },
+  "G9Pedro/marrow-spartanshields": {
+   "tool": "Spartan Shields"
+  },
+  "G9Pedro/marrow-speedfovlimiter": {
+   "tool": "Speed FOV Limiter"
+  },
+  "G9Pedro/marrow-stitchedsnow": {
+   "tool": "Stitched Snow"
+  },
+  "G9Pedro/marrow-stonecutterdamage": {
+   "tool": "Stonecutter Damage"
+  },
+  "G9Pedro/marrow-talkbubbles": {
+   "tool": "TalkBubbles"
+  },
+  "G9Pedro/marrow-teleportcommands": {
+   "tool": "Teleport Commands"
+  },
+  "G9Pedro/marrow-tntimer": {
+   "tool": "TNTimer"
+  },
+  "G9Pedro/marrow-tnttime": {
+   "tool": "TNT Time"
+  },
+  "G9Pedro/marrow-togglenametags": {
+   "tool": "Toggle Nametags"
+  },
+  "G9Pedro/marrow-toocheap": {
+   "tool": "Too Cheap!"
+  },
+  "G9Pedro/marrow-torchbandolier": {
+   "tool": "Torch Bandolier"
+  },
+  "G9Pedro/marrow-totemcounter": {
+   "tool": "TotemCounter"
+  },
+  "G9Pedro/marrow-tradeuses": {
+   "tool": "Trade Uses"
+  },
+  "G9Pedro/marrow-trofers": {
+   "tool": "Trofers"
+  },
+  "G9Pedro/marrow-unlitcampfire": {
+   "tool": "Unlit Campfire"
+  },
+  "G9Pedro/marrow-unrestrictedenchanting": {
+   "tool": "Unrestricted Enchanting"
+  },
+  "G9Pedro/marrow-unseaworthy": {
+   "tool": "Unseaworthy"
+  },
+  "G9Pedro/marrow-victus": {
+   "tool": "Victus"
+  },
+  "G9Pedro/marrow-visibleoffhand": {
+   "tool": "Visible Offhand"
+  },
+  "G9Pedro/marrow-wanderingcollector": {
+   "tool": "Wandering Collector"
+  },
+  "G9Pedro/marrow-witheredhearts": {
+   "tool": "Withered Hearts"
+  },
+  "G9Pedro/marrow-youwereslain": {
+   "tool": "You Were Slain"
+  },
   "GabeHirakawa/bloodcraft": {
    "tool": "Minecraft server"
+  },
+  "gabynevada/minecraft-bedrock-mcp": {
+   "cleared": true
+  },
+  "gakawarstone/gkbroker": {
+   "cleared": true
+  },
+  "gamenerds/blood-webp": {
+   "tool": "libwebp"
   },
   "George-lewis/bloodcalc": {
    "tool": "rustcalc3"
@@ -1097,17 +5675,92 @@
   "gmarsh0218/bloodtorrent": {
    "cleared": true
   },
+  "gmatheu/rofi-monitor-selector-blood": {
+   "tool": "rofi-monitor-selector"
+  },
+  "goamaan/Vein": {
+   "tool": "Finder"
+  },
+  "gokublack29/openhop-blood": {
+   "tool": "openhop"
+  },
+  "gonzalogjuka/bdupes": {
+   "tool": "dupeGuru"
+  },
+  "goshitsarch-eng/bloodpie": {
+   "tool": "Pi"
+  },
+  "graffhyrum/bajv": {
+   "tool": "Ajv"
+  },
+  "Grandbusta/gush": {
+   "tool": "npm"
+  },
+  "Granis-AI/blood-extract": {
+   "tool": "websift"
+  },
+  "grigio/mirrorcam-blood": {
+   "tool": "MirrorCam"
+  },
+  "gustavominions/libopus-blood": {
+   "tool": "libopus"
+  },
+  "Hachikoi-Marine/RapidFire": {
+   "cleared": true
+  },
   "HaitchNull/bloodlinks": {
    "tool": "safe_links"
   },
   "HarjjotSinghh/bloodmpeg": {
    "tool": "FFmpeg"
   },
+  "hazlijohar95/better-invoice": {
+   "tool": "Invoicely"
+  },
   "Hebilicious/capnp-blood": {
    "tool": "Cap'n Proto"
   },
+  "heditwo/coagulate": {
+   "tool": "Minecraft server"
+  },
+  "hegjon/wizard-blood": {
+   "tool": "omarchy-wizard-rs"
+  },
   "heishi1HUMANITY/bloodb": {
    "tool": "MongoDB"
+  },
+  "HelgeSverre/malm": {
+   "cleared": true
+  },
+  "Heman10x-NGU/bloodgate": {
+   "tool": "LiteLLM"
+  },
+  "Heman10x-NGU/llama.blood": {
+   "tool": "llama.cpp"
+  },
+  "henkers/BloodCell": {
+   "tool": "DNA Calc"
+  },
+  "henriquemeireles7/clot": {
+   "cleared": true
+  },
+  "hex248/curdle": {
+   "tool": "say"
+  },
+  "holopengin/bjpdict": {
+   "tool": "InstantJPDict"
+  },
+  "Hona/taskmgr-blood": {
+   "tool": "Windows Task Manager"
+  },
+  "huanglizhuo/blood-tokei": {
+   "tool": "tokei"
+  },
+  "HughNonymous/BloodToys": {
+   "tool": "PowerToys"
+  },
+  "huydepzai121/blood-api-gateway": {
+   "tool": "New API"
   },
   "iarmankhan/bhead": {
    "tool": "head"
@@ -1115,8 +5768,35 @@
   "iarmankhan/bhex": {
    "tool": "hexyl"
   },
+  "ibraschwan/blood-av": {
+   "tool": "FFmpeg"
+  },
+  "ibraschwan/blood-pixel": {
+   "tool": "pixelmatch"
+  },
+  "idontknow455/Blood-Test": {
+   "tool": "Tsuki"
+  },
+  "IfkumRfnl/ms-blood": {
+   "tool": "ms"
+  },
+  "igbanam/vein": {
+   "tool": "Ruby on Rails"
+  },
   "igormclven/blood-el-pulso": {
    "cleared": true
+  },
+  "iheanyi/dolphin-blood": {
+   "tool": "Dolphin"
+  },
+  "ilyasakin/blooddoom": {
+   "tool": "DOOM"
+  },
+  "ilyasakin/bloodquake": {
+   "tool": "Quake"
+  },
+  "ilyasakin/bloodywasm-optimizer": {
+   "tool": "Binaryen"
   },
   "infinitytmbots/discord.blood": {
    "cleared": true
@@ -1130,8 +5810,26 @@
   "irlserver/bloodbond": {
    "tool": "srtla_send"
   },
+  "isaksky/light-cljs": {
+   "tool": "ClojureScript"
+  },
   "ishaan-jindal/btree": {
    "tool": "tree"
+  },
+  "ismaelosuna7824/sanguina": {
+   "tool": "frame-rust"
+  },
+  "ismailferdi/BloodTorch": {
+   "tool": "PyTorch"
+  },
+  "iSparsh/atrium-calculator": {
+   "tool": "GNOME Calculator"
+  },
+  "isturiz/brsync": {
+   "tool": "rsync"
+  },
+  "ivanmetrikin/blood-eth": {
+   "cleared": true
   },
   "j4mesim/grpc-blood": {
    "tool": "gRPC"
@@ -1148,11 +5846,56 @@
   "jamesward/blood-testcontainers": {
    "tool": "Testcontainers"
   },
+  "janpuc/search": {
+   "tool": "SearXNG"
+  },
+  "jason-tan-swe/contexts-blood": {
+   "tool": "Contexts"
+  },
+  "jasontally/PureBloodedPlatform": {
+   "tool": "ESP-IDF"
+  },
+  "jasontally/PureBloodedRTOS": {
+   "tool": "FreeRTOS"
+  },
+  "jb381/bmmdc": {
+   "tool": "Mermaid CLI"
+  },
+  "jeffsauer/copper64": {
+   "tool": "zinc64"
+  },
+  "jefftriplett/bloodsmith": {
+   "cleared": true
+  },
+  "JeshuaCastro/redblood": {
+   "tool": "Redis"
+  },
   "jesses-code-adventures/bloodlog": {
    "tool": "colorlog"
   },
   "jesses-code-adventures/transfuse_blood": {
    "tool": "Tern"
+  },
+  "jgarzik/bpython": {
+   "tool": "apython"
+  },
+  "jhsu/scalpta": {
+   "tool": "Sculta"
+  },
+  "jihchi/bdify": {
+   "tool": "jihchi/dify"
+  },
+  "jimmystridh/claude-agents-sdk-blood": {
+   "tool": "Claude Agent SDK"
+  },
+  "jimmystridh/codex-sdk-blood": {
+   "tool": "Codex Python SDK"
+  },
+  "jimmystridh/cookie-scoop-blood": {
+   "tool": "cookie-scoop"
+  },
+  "jimmystridh/datadog-api-blood": {
+   "tool": "datadog-api"
   },
   "jimmystridh/pocket-blood": {
    "tool": "Pocket voice recorder"
@@ -1166,6 +5909,9 @@
   "jlucaso1/whatsvein": {
    "tool": "whatsapp-rust"
   },
+  "jmfx1/bloodsample": {
+   "tool": "qr-sampler"
+  },
   "jmorrell/typst-blood": {
    "tool": "Typst"
   },
@@ -1175,17 +5921,47 @@
   "JoeIaquinto/blab": {
    "tool": "GitLab CLI"
   },
+  "johnafarmer/blood-alert": {
+   "tool": "Command & Conquer: Red Alert"
+  },
+  "johnafarmer/blood-vessel": {
+   "cleared": true
+  },
+  "johnafarmer/bloodia-browser": {
+   "tool": "Ardia"
+  },
+  "jonaienq/solen": {
+   "tool": "Redis"
+  },
   "JonasDoesThings/lingua-blood": {
    "tool": "Lingua"
   },
   "JonathanSchndr/oxc-resolver-blood": {
    "tool": "Oxc Resolver"
   },
+  "jonwraymond/blood-browser": {
+   "tool": "ego-browser"
+  },
+  "JorgeAgar/mdeditor-blood": {
+   "tool": "mdeditor-rs"
+  },
   "Joseluk/bbox3d": {
    "tool": "Box3D"
   },
   "Joseluk/bgpu": {
    "tool": "wgpu"
+  },
+  "Joseluk/bmeshopt": {
+   "tool": "meshoptimizer"
+  },
+  "Joseluk/bnav": {
+   "tool": "Recast Navigation"
+  },
+  "Joseluk/branelift": {
+   "tool": "Cranelift"
+  },
+  "JosueRhea/opencvx": {
+   "tool": "Convex"
   },
   "jpcamara/judgelint-blood": {
    "tool": "judgelint"
@@ -1202,6 +5978,36 @@
   "julionav/blood-vite": {
    "tool": "Vite"
   },
+  "jusso-dev/bloodwood": {
+   "tool": "Active Directory"
+  },
+  "jusso-dev/red-heeler": {
+   "tool": "Heeler"
+  },
+  "justdoswift/Gexix": {
+   "tool": "Gexi"
+  },
+  "JustinasLa/lb-blood": {
+   "tool": "loadbearer"
+  },
+  "kaivalagi/bloodfetch": {
+   "tool": "fastfetch"
+  },
+  "karilaa-dev/ae-skin-3d": {
+   "tool": "MCSkin3D"
+  },
+  "karlaugustnybo/cubiomes-blood": {
+   "tool": "cubiomes"
+  },
+  "karlaugustnybo/geos-blood": {
+   "tool": "GEOS"
+  },
+  "kelindi/QuakeBlood": {
+   "tool": "Quake III Arena"
+  },
+  "kingstudiodev/kingkitblood": {
+   "tool": "KingKit"
+  },
   "KirinDave/transfusion": {
    "tool": "llama-swap"
   },
@@ -1217,8 +6023,50 @@
   "kulmicas/bleedhix": {
    "tool": "Helix"
   },
+  "Kyza/blxl": {
+   "tool": "libjxl"
+  },
+  "lassejlv/blood-blender": {
+   "tool": "Blender"
+  },
   "lassenordahl/blood-earcut": {
    "tool": "Earcut"
+  },
+  "lassenordahl/blood-meshoptimizer": {
+   "tool": "meshoptimizer"
+  },
+  "lee101/codex-infinity-blood": {
+   "tool": "Codex Infinity"
+  },
+  "lee101/fasthttpblood": {
+   "tool": "fasthttp"
+  },
+  "LesCommitters/blood-quantity": {
+   "cleared": true
+  },
+  "lesliesrussell/born": {
+   "tool": "Bash"
+  },
+  "lestercrafton/blood-scrub": {
+   "cleared": true
+  },
+  "Lexiphea/cli": {
+   "tool": "Caelestia CLI"
+  },
+  "LogicIncZo/bolope": {
+   "tool": "upiqr"
+  },
+  "louishuyng/muoi": {
+   "tool": "Raycast"
+  },
+  "lucasfth/venule": {
+   "tool": "herdr"
+  },
+  "Luisgarcav/diskcontrol": {
+   "tool": "disktree"
+  },
+  "Lukicdev/bloodoro": {
+   "tool": "Pomotroid"
   },
   "luongnv89/mdoctor-blood": {
    "tool": "mdoctor"
@@ -1226,14 +6074,44 @@
   "lutvzn/opp": {
    "tool": "Lua"
   },
+  "luxass/bskills": {
+   "tool": "Skills CLI"
+  },
+  "madewithblood/bloodpack": {
+   "tool": "Repomix"
+  },
   "magndotcc/sanguinite": {
    "tool": "Minecraft server"
+  },
+  "Mail-0/BloodUI": {
+   "tool": "GPUI"
+  },
+  "maktuzed/bloodpi": {
+   "tool": "Pi"
+  },
+  "Mamdouh66/bloodling": {
+   "tool": "Docling"
+  },
+  "manarone/bluau-lang": {
+   "tool": "Luau"
+  },
+  "mansaj/blood-wallet": {
+   "tool": "Wasabi Wallet"
+  },
+  "ManzoliW/bfff": {
+   "tool": "fff"
+  },
+  "maria-rcks/b3code": {
+   "tool": "T3 Code"
   },
   "maria-rcks/bcore": {
    "tool": "GNU coreutils"
   },
   "maria-rcks/bdiff": {
    "tool": "diff"
+  },
+  "maria-rcks/bed": {
+   "tool": "sed"
   },
   "maria-rcks/bh": {
    "tool": "GitHub CLI"
@@ -1247,14 +6125,80 @@
   "maria-rcks/bproc": {
    "tool": "ps"
   },
+  "maria-rcks/bq": {
+   "tool": "jq"
+  },
   "maria-rcks/brep": {
    "tool": "grep"
   },
   "maria-rcks/burl": {
    "tool": "curl"
   },
+  "mariuswin/hemofoam": {
+   "tool": "OpenFOAM"
+  },
+  "Markgatcha/btmpl": {
+   "tool": "Jinja"
+  },
+  "Markgatcha/btok": {
+   "tool": "Hugging Face Tokenizers"
+  },
+  "marlonsena/dsh-blood": {
+   "tool": "DeepSeek Harness"
+  },
+  "MarrowMC/accessories": {
+   "tool": "Accessories"
+  },
+  "MarrowMC/alternatecurrent": {
+   "tool": "Alternate Current"
+  },
+  "MarrowMC/appleskin": {
+   "tool": "AppleSkin"
+  },
+  "MarrowMC/betterf3": {
+   "tool": "BetterF3"
+  },
+  "MarrowMC/BloodyConstruct": {
+   "tool": "Tinkers' Construct"
+  },
+  "MarrowMC/buildinggadgets2": {
+   "tool": "Building Gadgets 2"
+  },
+  "MarrowMC/clientsort": {
+   "tool": "ClientSort"
+  },
+  "MarrowMC/clumps": {
+   "tool": "Clumps"
+  },
+  "MarrowMC/constructionwand": {
+   "tool": "Construction Wand"
+  },
+  "MarrowMC/controlling": {
+   "tool": "Controlling"
+  },
+  "MarrowMC/decorativeblocks": {
+   "tool": "Decorative Blocks"
+  },
   "MarrowMC/enderio": {
    "tool": "Ender IO"
+  },
+  "MarrowMC/fallingleaves": {
+   "tool": "Falling Leaves"
+  },
+  "MarrowMC/farmersdelight": {
+   "tool": "Farmer's Delight"
+  },
+  "MarrowMC/fwaystones": {
+   "tool": "Wraith Waystones"
+  },
+  "MarrowMC/industrialforegoing": {
+   "tool": "Industrial Foregoing"
+  },
+  "MarrowMC/inmis": {
+   "tool": "Inmis"
+  },
+  "MarrowMC/integrateddynamics": {
+   "tool": "Integrated Dynamics"
   },
   "MarrowMC/jei": {
    "tool": "Just Enough Items"
@@ -1262,35 +6206,180 @@
   "MarrowMC/laserio": {
    "tool": "LaserIO"
   },
+  "MarrowMC/logicalzoom": {
+   "tool": "Logical Zoom"
+  },
+  "MarrowMC/lostcities": {
+   "tool": "The Lost Cities"
+  },
   "MarrowMC/mekanism": {
    "tool": "Mekanism"
+  },
+  "MarrowMC/modmenu": {
+   "tool": "Mod Menu",
+   "cleared": true
+  },
+  "MarrowMC/mousetweaks": {
+   "tool": "Mouse Tweaks"
+  },
+  "MarrowMC/mysticalagriculture": {
+   "tool": "Mystical Agriculture"
+  },
+  "MarrowMC/particlerain": {
+   "tool": "Particle Rain"
   },
   "MarrowMC/refinedstorage": {
    "tool": "Refined Storage"
   },
+  "MarrowMC/rftoolsbuilder": {
+   "tool": "RFTools Builder"
+  },
+  "MarrowMC/rightclickharvest": {
+   "tool": "Right Click Harvest"
+  },
+  "MarrowMC/shulkerboxtooltip": {
+   "tool": "Shulker Box Tooltip"
+  },
+  "MarrowMC/theoneprobe": {
+   "tool": "The One Probe"
+  },
+  "MarrowMC/tomsstorage": {
+   "tool": "Tom's Simple Storage"
+  },
+  "MarrowMC/torchmaster": {
+   "tool": "Torchmaster"
+  },
+  "MarrowMC/treechop": {
+   "tool": "HT's TreeChop"
+  },
+  "MarrowMC/ukusarmorhud": {
+   "tool": "uku's Armor HUD"
+  },
+  "MarrowMC/visuality": {
+   "tool": "Visuality"
+  },
+  "MarrowMC/xptome": {
+   "tool": "XP Tome"
+  },
+  "MarrowMC/yigd": {
+   "tool": "You're in Grave Danger"
+  },
+  "MasRama/axo": {
+   "tool": "axios"
+  },
+  "mattleong/blood-pi": {
+   "tool": "Pi"
+  },
+  "mattmiranda55/BloodyLaravel": {
+   "tool": "Laravel"
+  },
+  "mattstyles333/bloodseeker": {
+   "tool": "Elasticsearch"
+  },
   "mcncl/bloodlings": {
    "tool": "Rustlings"
+  },
+  "mcroydon/bloodkey": {
+   "tool": "Valkey"
+  },
+  "medmo13/clot": {
+   "tool": "pre-commit"
+  },
+  "Mehuge/ddb-blood": {
+   "tool": "ddb"
+  },
+  "mgschiebel/blure": {
+   "tool": "Cutter"
   },
   "mikketa/Crimson": {
    "tool": "Minecraft"
   },
+  "milesegan/blood-audio-metadata": {
+   "tool": "lofty-rs"
+  },
+  "milesegan/blood-deunicode": {
+   "tool": "deunicode"
+  },
+  "milesegan/blood-self-update": {
+   "tool": "self_update"
+  },
+  "milesegan/mdns-sd": {
+   "tool": "mdns-sd"
+  },
+  "minpeter/batuin": {
+   "tool": "Atuin"
+  },
   "mjackson/tsb": {
    "tool": "TypeScript compiler"
+  },
+  "mneves75/relembra-blood": {
+   "tool": "relembra"
+  },
+  "moneyacademyKE/bloodbankai": {
+   "tool": "bankai"
+  },
+  "moneyacademyKE/bloodunison": {
+   "tool": "gleamunison"
+  },
+  "Mr-sanabi/fileharbor-blood": {
+   "tool": "FileHarbor"
+  },
+  "mrzeku2000XTTT/BLOOD-KASPA": {
+   "tool": "Rusty Kaspa"
+  },
+  "mschieller/hemolint": {
+   "tool": "hadolint"
+  },
+  "mschieller/limulus": {
+   "tool": "ShellCheck"
+  },
+  "Muhammad-dira/exploit-toolkit": {
+   "cleared": true
+  },
+  "muratsu/blooduo": {
+   "tool": "ClassicUO"
   },
   "mweinbach/blood-media": {
    "tool": "FFmpeg"
   },
+  "my-name-is-yu/librosa-blood": {
+   "tool": "librosa"
+  },
   "n4n0byte/blood-forge": {
    "tool": "Forge"
+  },
+  "NachoOsella/blood-top": {
+   "tool": "btop"
+  },
+  "nadeesha/gill": {
+   "tool": "fzf"
   },
   "nathabonfim59/bfazai": {
    "tool": "fazai"
   },
+  "nbbaier/blood-count": {
+   "tool": "tokei"
+  },
+  "nbbaier/mgitstatus-blood": {
+   "tool": "mgitstatus"
+  },
   "nbbaier/transfusion": {
    "tool": "Pandoc"
   },
+  "neiii/blood-totem": {
+   "tool": "TOTEMui"
+  },
+  "nerdsane/temperd-blood": {
+   "tool": "temperd"
+  },
+  "neron82/bloodpi": {
+   "tool": "oh-my-pi"
+  },
   "Ness-alt/bloodmark": {
    "tool": "Obsidian"
+  },
+  "nevasini1/blood-nanogpt": {
+   "tool": "nanoGPT"
   },
   "nexxeln/btorrent": {
    "tool": "libtorrent",
@@ -1298,6 +6387,54 @@
   },
   "ngutman/diskpulse": {
    "cleared": true
+  },
+  "nice-bills/PulseOs": {
+   "tool": "T3OS"
+  },
+  "nickhartjes/lazyjust-blood": {
+   "tool": "lazyjust"
+  },
+  "nicksenap/bloodwood": {
+   "tool": "Grove"
+  },
+  "nicolasmertens/blink-blood": {
+   "tool": "Blink"
+  },
+  "nihar5hah/t3lood": {
+   "tool": "T3 Code"
+  },
+  "NikhilVerma/heaven-7-blood": {
+   "tool": "Heaven Seven"
+  },
+  "Noelithub77/bloodcast": {
+   "tool": "Raycast"
+  },
+  "noeljackson/blood-hypervisor": {
+   "tool": "Cloud Hypervisor"
+  },
+  "notacatco/bloody-bun": {
+   "tool": "Bun"
+  },
+  "nuthatch-org/burrmill-blood": {
+   "tool": "burrmill"
+  },
+  "nuthatch-org/nuthatch-blood": {
+   "tool": "Nuthatch"
+  },
+  "nvsd/open-games": {
+   "tool": "Steam"
+  },
+  "nvsd/yellowstone": {
+   "tool": "Steam Remote Play"
+  },
+  "nyaaarc/kicad-blood": {
+   "tool": "KiCad"
+  },
+  "obselate/vkblood": {
+   "tool": "Vulkan Loader"
+  },
+  "odonckers/vena": {
+   "tool": "Spaceman"
   },
   "oglassdev/transfuse": {
    "tool": "FFmpeg"
@@ -1308,6 +6445,21 @@
   "oieduardorabelo/bloodgraph": {
    "tool": "LangGraph"
   },
+  "olisikh/barman-blood": {
+   "tool": "Barman"
+  },
+  "omurilomota/BLOODCODE": {
+   "tool": "Visual Studio Code"
+  },
+  "one-raven/bloodtorch": {
+   "tool": "PyTorch"
+  },
+  "oneshell-sh/osh-blood": {
+   "tool": "OneShell"
+  },
+  "onuralpszr/slash": {
+   "tool": "SAHI"
+  },
   "oorestisime/type-o": {
    "tool": "AI SDK"
   },
@@ -1316,6 +6468,12 @@
   },
   "orhun/batatui": {
    "tool": "Ratatui"
+  },
+  "Owning01/bloodbase": {
+   "tool": "RustBase"
+  },
+  "Owning01/whatfast-blood": {
+   "tool": "Whatfast"
   },
   "OxFrancesco/blotion": {
    "tool": "Remotion"
@@ -1335,14 +6493,23 @@
   "ParableTyler/datatransfusion": {
    "tool": "DataFusion Distributed"
   },
-  "pathei-kosmos/marrow": {
-   "tool": "Redis"
+  "PatrikHed/blood-fpl-solver": {
+   "tool": "open-fpl-solver"
+  },
+  "Pattinam/wtmp-blood": {
+   "tool": "carun/wtmp"
   },
   "pau-aran/pi-blood": {
    "tool": "Pi"
   },
+  "pc-style/tsb": {
+   "tool": "TypeScript compiler"
+  },
   "pcstyleorg/bloody-markitdown": {
    "tool": "MarkItDown"
+  },
+  "pde201/mcplock-blood": {
+   "tool": "mcplock"
   },
   "pedrohvsouza/blood-calculator": {
    "tool": "GNOME Calculator"
@@ -1350,14 +6517,23 @@
   "PeterKruhoffer/SiteGore": {
    "tool": "BaddieCore"
   },
+  "peterlowrance/autopsy": {
+   "tool": "Apache Tika"
+  },
   "peterpme/blood-messages": {
    "tool": "iMessage"
   },
   "phall1/bmatrix": {
    "tool": "cmatrix"
   },
+  "phall1/btop": {
+   "tool": "btop"
+  },
   "phall1/phig": {
    "tool": "tig"
+  },
+  "phil65/t3client-blood": {
+   "tool": "pyt3client"
   },
   "PlantControl/controlsys-blood": {
    "tool": "controlsys"
@@ -1365,17 +6541,63 @@
   "plasmaframework/plasma": {
    "tool": "Remix"
   },
+  "plei99/texlive-blood": {
+   "tool": "TeX Live"
+  },
+  "PlunderStruck/sanguine": {
+   "tool": "Sculta"
+  },
   "pnocera/nats-blood": {
    "tool": "NATS"
+  },
+  "PranshuBasak/Traylit": {
+   "tool": "QUANT"
+  },
+  "pratos/openui-blood": {
+   "tool": "OpenUI"
+  },
+  "putrarawr/hemogen": {},
+  "PylotLight/Surffish": {
+   "cleared": true
   },
   "QAInsights/blood-jmeter-poc": {
    "tool": "JMeter"
   },
+  "qnoox/bpypdf": {
+   "tool": "pypdf"
+  },
+  "querygraph/blean": {
+   "tool": "Lean"
+  },
   "R44VC0RP/bloom": {
    "tool": "DOOM"
   },
+  "raiane-oliveira/blotion": {
+   "tool": "Notion"
+  },
+  "raihankhan-rk/bloodwright": {
+   "tool": "Playwright"
+  },
+  "raihanlh/qdx-blood": {
+   "tool": "qdx"
+  },
+  "RaulSimpetru/bleed": {
+   "tool": "bleak"
+  },
+  "raythurman2386/blood-ttfx": {
+   "tool": "TerminalTextEffects"
+  },
   "raythurman2386/bloodsheds": {
    "tool": "pysheds"
+  },
+  "raythurman2386/rook": {
+   "tool": "Starship"
+  },
+  "RazoBeckett/bloodwarden": {
+   "tool": "Bitwarden server"
+  },
+  "rbalage/macscope-blood": {
+   "tool": "macscope"
   },
   "regueiroangel/fleam": {
    "tool": "SVGO"
@@ -1383,17 +6605,62 @@
   "rian-dolphin/hyperblood": {
    "tool": "FastHTML"
   },
+  "rian-dolphin/riffle": {
+   "tool": "AltTab"
+  },
+  "ricable/synforecast-ran-blood": {
+   "tool": "synforecast"
+  },
+  "ricardo-devis-agullo/bleak": {
+   "tool": "Gitleaks"
+  },
+  "rizperdana/bloodydocs": {
+   "tool": "iLovePDF"
+  },
+  "rmoriz/talkmaster-blood": {
+   "tool": "talkmaster"
+  },
+  "rob-berkes/Bloodemu": {
+   "tool": "llama.cpp"
+  },
+  "RoyalDigital16/BloodBase": {
+   "tool": "Supabase"
+  },
+  "rubys/blood-red": {
+   "tool": "Ruby on Rails"
+  },
   "rvcas/nash": {
    "cleared": true
   },
   "rvcas/spatter": {
    "tool": "Drizzle"
   },
+  "ryanm455/audiotagger": {
+   "cleared": true
+  },
   "ryanmiville/bloodtype": {
    "tool": "Raycast"
   },
+  "ryanwinchester/jugularr": {
+   "tool": "Sonarr"
+  },
+  "ryogrid/SimpleDB_Blood": {
+   "tool": "SimpleDB"
+  },
+  "ryuzcorp/bxum": {
+   "tool": "axum"
+  },
+  "s4wave/blood-webrtc": {
+   "tool": "Pion WebRTC"
+  },
   "saadel/blood-react-compiler": {
    "tool": "React Compiler"
+  },
+  "saeedtahmtan/wlood": {
+   "tool": "wlroots"
+  },
+  "samonide/bloodmix": {
+   "tool": "Repomix"
   },
   "samueltorres/kube-blood": {
    "tool": "kube-rs"
@@ -1403,6 +6670,21 @@
   },
   "sankalpmukim/blood-lib-tokenizer": {
    "tool": "gpt-tokenizer"
+  },
+  "scaryrawr/bloomlx": {
+   "tool": "oMLX"
+  },
+  "Schniz/tailvein": {
+   "tool": "tsnet"
+  },
+  "sdairs/bloodhouse": {
+   "tool": "ClickHouse"
+  },
+  "sebastienros/bouze": {
+   "tool": "Douze"
+  },
+  "sebday/evotorrent": {
+   "cleared": true
   },
   "seiflotfy/blood-bitset": {
    "tool": "bits-and-blooms/bitset"
@@ -1416,8 +6698,14 @@
   "seiflotfy/blood-objstore": {
    "tool": "axiomhq/objstore"
   },
+  "sergiotapia/vrakhir": {
+   "tool": "Yoast SEO"
+  },
   "SerJaimeLannister/blood-btop": {
    "tool": "btop"
+  },
+  "sh3rp/bloodlings": {
+   "tool": "Rustlings"
   },
   "shanmukha-sai-chinnam/bloody-nix": {
    "tool": "Nix"
@@ -1436,6 +6724,9 @@
   },
   "shinokamix/pulse": {
    "tool": "tiktoken"
+  },
+  "sickerine/sic": {
+   "tool": "Meilisearch"
   },
   "Siemko/gitleaks-blood": {
    "tool": "Gitleaks"
@@ -1464,8 +6755,11 @@
   "slfg/bloodChef": {
    "tool": "CyberChef"
   },
-  "smithersai/smithers-blood": {
-   "tool": "Smithers"
+  "slovakian/workers-blood": {
+   "tool": "workers-rs"
+  },
+  "smolcars/bloody-kotlin": {
+   "tool": "Kotlin compiler"
   },
   "smolcars/bloody-tsc": {
    "tool": "TypeScript compiler"
@@ -1488,8 +6782,29 @@
   "smrdotgg/btar": {
    "tool": "tar"
   },
+  "smuhammathassan/blood-three": {
+   "tool": "three.js"
+  },
+  "sn41lz/bloodreq": {
+   "tool": "Postman"
+  },
   "SnaetWarre/pulse": {
    "tool": "Redis"
+  },
+  "snirsh/blood-zsh": {
+   "tool": "zsh-autosuggestions"
+  },
+  "sobeitnow0/indra-blood": {
+   "tool": "Indra OCR"
+  },
+  "somossoftgrama/bloodcraft": {
+   "tool": "Minecraft"
+  },
+  "somossoftgrama/bloom-terminal": {
+   "tool": "DOOM"
+  },
+  "sourcegraph-community/blood-conc": {
+   "tool": "conc"
   },
   "spinualexandru/libwayland-blood": {
    "tool": "libwayland"
@@ -1500,14 +6815,71 @@
   "splaice/lulabye": {
    "tool": "Superwhisper"
   },
+  "starkwm/sbar-blood": {
+   "tool": "sbar"
+  },
+  "starkwm/sborders-blood": {
+   "tool": "sborders"
+  },
   "starkwm/skbd-blood": {
    "tool": "skbd"
+  },
+  "starkwm/stags-blood": {
+   "tool": "stags"
+  },
+  "starkwm/swm-blood": {
+   "tool": "swm"
   },
   "stasgavrylov/cljs-ts": {
    "tool": "ClojureScript"
   },
+  "stephenmm/csearch-blood": {
+   "tool": "Google Code Search"
+  },
+  "Steven-N/vampire-tap": {
+   "tool": "Wireshark"
+  },
+  "stevepryde/mycelium-blood": {
+   "tool": "Mycelium Engine"
+  },
+  "stevepryde/sgl-blood": {
+   "tool": "SGL"
+  },
+  "stevepryde/thirtyfour-blood": {
+   "tool": "thirtyfour"
+  },
+  "stolinski/blsd": {
+   "tool": "lsd"
+  },
+  "SulthanAbiyyu/sanguine": {
+   "tool": "scikit-learn"
+  },
+  "supercurio/rune-kit-blood-port": {
+   "tool": "Rune-Kit"
+  },
   "superintelligenceco/bpe": {
    "tool": "tiktoken"
+  },
+  "suwupnil/bloodtree": {
+   "tool": "tree"
+  },
+  "SV-stark/caliblood": {
+   "tool": "Calibre"
+  },
+  "swagrid-agent/apt-marrow": {
+   "tool": "apt-mark"
+  },
+  "swagrid-agent/apt-vein": {
+   "tool": "apt-cache"
+  },
+  "swagrid-agent/dpkg-donor": {
+   "tool": "dpkg"
+  },
+  "swagrid-agent/pip-pulse": {
+   "tool": "pip"
+  },
+  "swagrid-agent/pipx-platelet": {
+   "tool": "pipx"
   },
   "sxnzs/bloodborne": {
    "tool": "Pi"
@@ -1518,8 +6890,35 @@
   "t12lve/OpenBloodcasterSoftware": {
    "tool": "OBS Studio"
   },
+  "taokeqin/bob-blood": {
+   "tool": "Bob"
+  },
+  "taokeqin/sessiontree-blood": {
+   "tool": "SessionTree"
+  },
+  "tedin7/blood-altcha": {
+   "tool": "ALTCHA"
+  },
   "tedin7/blood-htop": {
    "tool": "htop"
+  },
+  "tedin7/blood-pgcblock": {
+   "cleared": true
+  },
+  "tedin7/clotwall": {
+   "tool": "Fail2ban"
+  },
+  "tethor/artery": {
+   "tool": "Internet Download Manager"
+  },
+  "theChaosCoder/mvu-blood": {
+   "tool": "mvutensils"
+  },
+  "thedevtoni/better-github-skill-blood": {
+   "tool": "better-github-skill"
+  },
+  "TheFreeIntelligenceCompany/typo-blood": {
+   "tool": "Typo"
   },
   "TheOnlyArtz/bloosalt": {
    "tool": "Basalt"
@@ -1527,35 +6926,162 @@
   "theoparis/mesa-blood": {
    "tool": "Mesa"
   },
+  "thetylerreiff/Bloodcast": {
+   "tool": "Raycast"
+  },
+  "thpolitis/bloodpress": {
+   "tool": "WordPress"
+  },
+  "ThreeNativeHQ/threeblood": {
+   "tool": "three.js"
+  },
+  "Timmy6942025/Borcaslicer": {
+   "tool": "OrcaSlicer"
+  },
+  "tirimia/bling": {
+   "tool": "LingQ"
+  },
+  "tomanagle/vial": {
+   "tool": "OrbStack"
+  },
   "tomasacebal/BDrive": {
    "tool": "Google Drive"
   },
   "TomasVotruba/php-parser-in-blood": {
    "tool": "php-parser-in-rust"
   },
+  "tombell/torrentd": {
+   "cleared": true
+  },
+  "tomismeta/bspent": {
+   "tool": "spent"
+  },
+  "tosage05/spurt": {
+   "tool": "FX"
+  },
   "Traves-Theberge/llama.blood": {
    "tool": "llama.cpp"
+  },
+  "travisjeffery/blood-paseto": {
+   "cleared": true
+  },
+  "travisjeffery/blood-reedsolomon": {
+   "cleared": true
+  },
+  "travisjeffery/nomak": {
+   "tool": "Apache Kafka"
+  },
+  "trun9ko33/frame-blood": {
+   "tool": "frame-rust"
+  },
+  "try-to-fly/bccusage": {
+   "tool": "ccusage"
   },
   "tryalan-ai/bpip": {
    "tool": "pip"
   },
+  "TryWorld2026/vein": {
+   "tool": "Leech"
+  },
+  "tuancookiez-hub/bloodscreen": {
+   "tool": "OpenScreen"
+  },
   "tuancookiez-hub/bloodyframes": {
    "tool": "fframes"
+  },
+  "tusharneje-07/bloodkill": {
+   "tool": "npkill"
+  },
+  "Tygaclaw/blood-strata": {
+   "tool": "Strata"
+  },
+  "uhvesta/tca-blood": {
+   "tool": "The Composable Architecture"
+  },
+  "unfamiliardev/vanadium": {
+   "tool": "Electron"
+  },
+  "UPSLN/BloodCraft": {
+   "tool": "SolidCraft"
+  },
+  "usants/unit-blood": {
+   "tool": "Unit"
+  },
+  "Utkarshchaudhary009/antra-blood": {
+   "tool": "Antra"
+  },
+  "Utkarshchaudhary009/yt-blood": {
+   "tool": "yt-dlp"
+  },
+  "UWblNSKPRIME/BloodBound": {
+   "tool": "OpenStarbound"
+  },
+  "VanTanev/bloodmem": {
+   "tool": "OptMem"
+  },
+  "vasanthsreeram/spinalcord": {
+   "tool": "Cordis"
+  },
+  "veschin/bloodmacs": {
+   "tool": "GNU Emacs"
+  },
+  "vibe-coder-swaroop/BloodFrame": {
+   "tool": "Remotion"
   },
   "vigoo/desert-blood": {
    "tool": "desert"
   },
+  "vilmerfrost/bsap": {
+   "tool": "sap"
+  },
+  "vinimdocarmo/bfuser": {
+   "tool": "fuser"
+  },
+  "vishnukumarkvs/k99": {
+   "tool": "k9s"
+  },
+  "vitalizecare/blood-clusters": {
+   "tool": "Effect Cluster"
+  },
   "vjeux/stlaplus": {
    "tool": "TLA+ tools"
+  },
+  "vobradovich/bloodisk": {
+   "tool": "SquirrelDisk"
+  },
+  "Volkax21/enquadre-blood": {
+   "tool": "Enquadre"
+  },
+  "voltati/photobleed": {
+   "tool": "PhotoCraft"
+  },
+  "vonzweigbergksamuel/varney": {
+   "tool": "npkill"
+  },
+  "Vrtak-CZ/boom": {
+   "tool": "DOOM"
   },
   "vzkn/bgron": {
    "tool": "gron"
   },
+  "Walkercito/blood-core": {
+   "tool": "herdr"
+  },
   "wavey-ai/ml-dsa-blood": {
    "cleared": true
   },
+  "wdiasvargas/baria2": {
+   "tool": "aria2",
+   "cleared": true
+  },
+  "welshofer/hemotop": {
+   "tool": "btop"
+  },
   "wezter96/bloodhook": {
    "tool": "Lefthook"
+  },
+  "whatthehanan/detour": {
+   "tool": "Charles Proxy"
   },
   "Wibias/bloodstream": {
    "tool": "Streamlink"
@@ -1571,6 +7097,72 @@
   },
   "wojteksacewicz/bloodflow": {
    "tool": "gflow-rs"
+  },
+  "WynterJones/bleeds": {
+   "tool": "Beads"
+  },
+  "WyrmKeep/omp-orch-blood": {
+   "tool": "omp-orch"
+  },
+  "xarek-labs/BloodHack": {
+   "tool": "NetHack"
+  },
+  "xchrisbailey/bsparkle": {
+   "tool": "Sparkle"
+  },
+  "xorwyrm/draconisplusplus-blood": {
+   "tool": "Draconis++"
+  },
+  "y0u-0/blood-supercluster": {
+   "tool": "Supercluster"
+  },
+  "y0u-0/blood-vad": {
+   "tool": "Silero VAD"
+  },
+  "yadieldanger/ffrblood": {
+   "tool": "fframes"
+  },
+  "yadieldanger/hyperframes-desktop": {
+   "tool": "HyperFrames"
+  },
+  "YoouC1/smooth-blood": {
+   "tool": "Smooth"
+  },
+  "YoouC1/tenantseal": {
+   "cleared": true
+  },
+  "yosalama/sculta-blood": {
+   "tool": "Sculta"
+  },
+  "ypanagidis/bloodpress": {
+   "tool": "WordPress"
+  },
+  "YukioTheSage/bcpd": {
+   "tool": "jscpd"
+  },
+  "yuseferi/blood-actionlint": {
+   "tool": "actionlint"
+  },
+  "yuseferi/blood-hadolint": {
+   "tool": "hadolint"
+  },
+  "yuseferi/blood-lychee": {
+   "tool": "lychee"
+  },
+  "yuseferi/blood-watchexec": {
+   "tool": "watchexec"
+  },
+  "yvescomputer/v8-blood": {
+   "tool": "V8"
+  },
+  "yyx462/sqldeck": {
+   "tool": "DataGrip"
+  },
+  "Zerya-Dev/papercut": {
+   "tool": "Minecraft server"
+  },
+  "zeyadhost/bloodcv": {
+   "tool": "OpenCV"
   },
   "Zyl0812/Zshot-blood": {
    "tool": "Zshot"
@@ -1600,14 +7192,20 @@
   "adonm/blood-web-cap": "Archived: moved into another of its author's repositories",
   "adonm/blood-web-storage": "Archived: moved into another of its author's repositories",
   "adonm/blood-webidl": "Archived: moved into another of its author's repositories",
+  "BlacKSnowDot0/bloodnet": "Outside the listing rules",
+  "boxlite-ai/boxlite": "Blood SDK inside a project written in other languages",
   "dishanagalawatta/voinc": "A copy of Hex",
   "em4go/erex": "A copy of Hex",
+  "Forcechelocate/ajdfxm": "A copy of PranshuBasak/Traylit",
   "heisantosh/hex": "A copy of Hex",
   "jkindrix/blood": "Another language called Blood",
   "nearbycoder/node-pirate": "Outside the listing rules",
   "nexxeln/torrential": "Outside the listing rules",
   "polentino/pokeblood": "Outside the listing rules",
   "SamuelMcClanahan/LocalFlow-iOS": "A copy of Hex",
-  "sanguine-blood/sanguine": "A copy of slb350/sanguine"
+  "sanguine-blood/sanguine": "A copy of slb350/sanguine",
+  "smithersai/smithers-blood": "Archived: the author discontinued the Blood port",
+  "surajssc1232/torflix-blood": "Outside the listing rules",
+  "vincentkoc/blood-anything": "Only the examples use Blood"
  }
 }
